@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: Freedesktop-SDK Developers
+# SPDX-License-Identifier: MIT
+
+# Select composefs as the root backend for bootc.
+[composefs]
+enabled = true

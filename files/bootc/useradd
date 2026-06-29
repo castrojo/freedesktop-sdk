@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: Freedesktop-SDK Developers
+# SPDX-License-Identifier: MIT
+
+GROUP=100
+INACTIVE=-1
+EXPIRE=
+SHELL=/bin/bash
+SKEL=/etc/skel
+CREATE_MAIL_SPOOL=no
+
+# The composefs root is read-only and /home is a symlink to /var/home.
+# Use the real path so mounts under home directories land on /var
+# rather than going through the symlink.
+HOME=/var/home

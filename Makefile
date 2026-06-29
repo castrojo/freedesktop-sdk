@@ -473,7 +473,8 @@ export-oci:
 	             oci/sdk-oci.bst \
 	             oci/debug-oci.bst \
 	             oci/flatpak-oci.bst \
-	             oci/toolbox-oci.bst
+	             oci/toolbox-oci.bst \
+	             oci/bootc-oci.bst
 	set -e; \
 	for name in platform sdk debug flatpak toolbox; do \
 	  $(BST) artifact checkout "oci/$${name}-oci.bst" --tar "$${name}-oci.tar"; \
@@ -492,6 +493,72 @@ test-oci:
 			podman run --rm $$IMAGE sh --version; \
 		fi; \
 	fi
+
+IMAGE_NAME := fdsdk
+IMAGE_TAG := latest
+OCI_DIR := oci/bootc-oci
+
+build-bootc:
+	rm -rf $(OCI_DIR)
+	$(BST) build oci/bootc-oci.bst
+	$(BST) artifact checkout oci/bootc-oci.bst
+
+# Needs an intermediate image for now
+# https://github.com/bootc-dev/bootc/issues/1703
+# The Containerfile has no RUN step: buildah overlay-mounts the build context
+# for RUN, which fails on the CI runners. Lint runs in a plain container.
+package-bootc: build-bootc
+	@set -eu; \
+	image_id=$$(podman pull -q oci:$(OCI_DIR)); \
+	context=$$(mktemp -d); \
+	trap 'rm -rf "$$context"' EXIT; \
+	printf 'FROM %s\n' "$$image_id" > "$$context/Containerfile"; \
+	podman build --squash-all -t $(IMAGE_NAME):$(IMAGE_TAG) "$$context"
+	podman run --rm $(IMAGE_NAME):$(IMAGE_TAG) bootc container lint || true
+
+BOOTC_DISK := bootable.raw
+BOOTC_OVMF_VARS := $(VM_CHECKOUT_ROOT)/bootc_efi_vars.fd
+ifeq ($(ARCH),aarch64)
+BOOTC_CONSOLE := ttyAMA0
+else
+BOOTC_CONSOLE := ttyS0
+endif
+
+install-bootc: package-bootc
+	rm -f $(BOOTC_DISK)
+	fallocate -l 30G $(BOOTC_DISK)
+
+	podman run --rm --privileged \
+		--pid=host \
+		--ipc=host \
+		--security-opt label=type:unconfined_t \
+		-v /dev:/dev \
+		-v /var/lib/containers:/var/lib/containers \
+		-v "$$PWD:/output" \
+		$(IMAGE_NAME):$(IMAGE_TAG) \
+		bootc install to-disk \
+			--source-imgref containers-storage:localhost/$(IMAGE_NAME):$(IMAGE_TAG) \
+			--generic-image \
+			--via-loopback /output/$(BOOTC_DISK) \
+			--filesystem "ext4" \
+			--wipe \
+			--composefs-backend \
+			--bootloader systemd \
+			--karg systemd.firstboot=no \
+			--karg console=$(BOOTC_CONSOLE)
+
+run-bootc: $(OVMF_CODE) $(OVMF_VARS_TEMPLATE)
+	cp "$(OVMF_VARS_TEMPLATE)" "$(BOOTC_OVMF_VARS)"
+	@[ -w /dev/kvm ] || echo "warning: /dev/kvm not available, falling back to TCG (slow)" >&2
+	$(QEMU)							\
+	    $(subst accel=kvm,accel=kvm:tcg,$(QEMU_COMMON_ARGS))	\
+	    -drive if=pflash,format=raw,unit=0,file=$(OVMF_CODE),readonly=on	\
+	    -drive if=pflash,format=raw,unit=1,file=$(BOOTC_OVMF_VARS)	\
+	    $(QEMU_NET_ARGS)					\
+	    -drive file=$(BOOTC_DISK),format=raw,if=virtio
+
+test-bootc: install-bootc
+	utils/test_minimal_system.py command "$(MAKE) run-bootc"
 
 define OSTREE_GPG_CONFIG
 Key-Type: DSA

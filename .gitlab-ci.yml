@@ -397,6 +397,15 @@ app_ppc64le:
   rules:
   - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
 
+bootc_vm_aarch64:
+  extends:
+    - .builder-aarch64
+  stage: vm
+  script:
+    - make test-bootc
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+
 desktop_systemd_vm_aarch64:
   extends:
     - .minimal_test

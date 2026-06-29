@@ -17,6 +17,7 @@ runtimes/
 .flatpak-builder/
 app/
 runtime/
+oci/
 sbom-reports/
 secure-version.yml
 *.log
@@ -24,6 +25,7 @@ secure-version.yml
 # Buildstream checkouts
 checkout/
 source-checkout/
+bootable.raw
 
 libs.json
 
