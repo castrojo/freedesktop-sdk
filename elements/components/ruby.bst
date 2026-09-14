@@ -22,6 +22,9 @@ variables:
     --disable-rpath
 
 sources:
-- kind: tar
-  url: tar_https:cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.xz
-  ref: 1537f7a6003c436546ecab6b48b6e7725a9af2328f45a8af7f42f41c5df90ab8
+- kind: anitya
+  project-id: 4223
+  url: tar_https:cache.ruby-lang.org/pub/ruby/{major}.{minor}/ruby-{version}.tar.xz
+  ref:
+    version: 4.0.10
+    sha256sum: 1537f7a6003c436546ecab6b48b6e7725a9af2328f45a8af7f42f41c5df90ab8
