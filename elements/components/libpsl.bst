@@ -10,6 +10,17 @@ depends:
 - components/libidn2.bst
 - components/libunistring.bst
 
+variables:
+  conf-local: >-
+    --with-psl-distfile=%{datadir}/publicsuffix/public_suffix_list.dafsa
+
+config:
+  install-commands:
+    (>):
+    - |
+      mkdir -p "%{install-root}%{datadir}/publicsuffix"
+      python3 %{build-root}/src/psl-make-dafsa --output-format=binary %{build-root}/list/public_suffix_list.dat "%{install-root}%{datadir}/publicsuffix/public_suffix_list.dafsa"
+
 public:
   bst:
     split-rules:
