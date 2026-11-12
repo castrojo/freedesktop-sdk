@@ -330,7 +330,7 @@ else
 	utils/spdx-vuln-report.py ${SPDX_SBOM_DIR}/components.spdx.json 	-o ${SPDX_SBOM_DIR}/components-vulns.md.html
 endif
 
-generate-all-spdx: generate-spdx-vuln-reports spdx-manifest markdown-manifest-spdx
+generate-all-spdx: generate-spdx-vuln-reports spdx-manifest markdown-manifest-spdx sbomber-manifest-spdx
 
 collect-manifest:
 	rm -rf sdk-manifest/
@@ -356,6 +356,11 @@ markdown-manifest-spdx: generate-spdx-sbom-reports
 	utils/spdxtomd.py ${SPDX_SBOM_DIR}/platform.spdx.json
 	utils/spdxtomd.py ${SPDX_SBOM_DIR}/sdk.spdx.json
 	utils/spdxtomd.py ${SPDX_SBOM_DIR}/components.spdx.json
+
+sbomber-manifest-spdx: generate-spdx-sbom-reports
+	python3 -m sbomber ${SPDX_SBOM_DIR}/platform.spdx.json --no-radar --scope --scope-depth 2 --output ${SPDX_SBOM_DIR}/platform
+	python3 -m sbomber ${SPDX_SBOM_DIR}/sdk.spdx.json --no-radar --scope --scope-depth 2 --output ${SPDX_SBOM_DIR}/sdk
+	python3 -m sbomber ${SPDX_SBOM_DIR}/components.spdx.json --no-radar --scope --scope-depth 2 --output ${SPDX_SBOM_DIR}/component
 
 url-manifest:
 	python3 utils/url_manifest.py release-url-manifest/url-manifest-no-mirrors.json \
