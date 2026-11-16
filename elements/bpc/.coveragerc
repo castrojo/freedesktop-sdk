@@ -1,0 +1,15 @@
+[run]
+concurrency = multiprocessing
+include =
+  *buildstream_plugins_community/elements/*
+  *buildstream_plugins_community/sources/*
+  *buildstream_plugins_community/sourcemirrors/*
+
+[report]
+show_missing = True
+precision = 2
+
+[paths]
+buildstream_plugins_community =
+    src/buildstream_plugins_community/
+    */site-packages/buildstream_plugins_community/

@@ -1,0 +1,284 @@
+[build-system]
+requires      = ["setuptools>=45.0", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "buildstream-plugins-community"
+description = "A collection of community-maintained plugins for BuildStream 2"
+readme = "README.rst"
+requires-python = ">= 3.11"
+license = {text = "LGPL-2.1-or-later"}
+authors = [
+    {name = "The BuildStream Community Contributors"},
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Plugins",
+    "Intended Audience :: Developers",
+    "Operating System :: POSIX",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Build Tools",
+]
+dynamic = ["version"]
+
+dependencies = [
+    "buildstream>=2.0",
+]
+
+[project.optional-dependencies]
+# Plugin specific dependencies
+anitya = ["requests"]
+element_overlay = ["ruamel.yaml"]
+pypi = [ "packaging" ]
+deb = ["arpy"]
+httpfetcher = ["requests"]
+git = ["dulwich>=0.24.0"]
+cargo2 = ["tomlkit", "dulwich>=0.24.0"]
+
+[project.urls]
+Documentation = "https://buildstream.gitlab.io/buildstream-plugins-community/"
+Homepage      = "https://buildstream.gitlab.io/buildstream-plugins-community/"
+Repository    = "https://gitlab.com/BuildStream/buildstream-plugins-community"
+
+[tool.setuptools_scm]
+
+[tool.distutils.bdist_wheel]
+universal = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+# Development dependencies
+lint = ["ruff>=0.16.6"]
+test = [
+    "pyftpdlib>=2.2.0",
+    "pytest >= 6.0.1",
+    "pytest-datafiles >= 3.0",
+    "pytest-env>=1.1.5",
+    "pytest-xdist",
+    "tox>=4.30.3",
+]
+docs = [
+    "sphinx >= 1.8.5",
+    # sphinx_rtd_theme < 0.4.2 breaks search functionality for Sphinx >= 1.8
+    "sphinx_rtd_theme >= 0.4.2",
+]
+all = [
+    { include-group = "docs" },
+    { include-group = "lint" },
+    { include-group = "test" },
+]
+
+######################################
+#         Project Entry Points       #
+######################################
+
+[project.entry-points."buildstream.plugins.elements"]
+bazel_build         = "buildstream_plugins_community.elements.bazel_build"
+bazelize            = "buildstream_plugins_community.elements.bazelize"
+cargo               = "buildstream_plugins_community.elements.cargo"
+check_forbidden     = "buildstream_plugins_community.elements.check_forbidden"
+collect_integration = "buildstream_plugins_community.elements.collect_integration"
+collect_manifest    = "buildstream_plugins_community.elements.collect_manifest"
+dpkg_build          = "buildstream_plugins_community.elements.dpkg_build"
+dpkg_deploy         = "buildstream_plugins_community.elements.dpkg_deploy"
+fastbootBootImage   = "buildstream_plugins_community.elements.fastboot_bootimg"
+fastbootExt4Image   = "buildstream_plugins_community.elements.fastboot_ext4"
+flatpak_image       = "buildstream_plugins_community.elements.flatpak_image"
+flatpak_repo        = "buildstream_plugins_community.elements.flatpak_repo"
+makemaker           = "buildstream_plugins_community.elements.makemaker"
+modulebuild         = "buildstream_plugins_community.elements.modulebuild"
+oci                 = "buildstream_plugins_community.elements.oci"
+pyproject           = "buildstream_plugins_community.elements.pyproject"
+qmake               = "buildstream_plugins_community.elements.qmake"
+snap_image          = "buildstream_plugins_community.elements.snap_image"
+tar_element         = "buildstream_plugins_community.elements.tar_element"
+x86image            = "buildstream_plugins_community.elements.x86image"
+
+[project.entry-points."buildstream.plugins.sources"]
+anitya          = "buildstream_plugins_community.sources.anitya"
+bazel_file      = "buildstream_plugins_community.sources.bazel_file"
+bazel_source    = "buildstream_plugins_community.sources.bazel_source"
+cargo2          = "buildstream_plugins_community.sources.cargo2"
+cpan            = "buildstream_plugins_community.sources.cpan"
+deb             = "buildstream_plugins_community.sources.deb"
+gen_cargo_lock  = "buildstream_plugins_community.sources.gen_cargo_lock"
+git_module      = "buildstream_plugins_community.sources.git_module"
+git_repo        = "buildstream_plugins_community.sources.git_repo"
+git_tag         = "buildstream_plugins_community.sources.git_tag"
+gnu             = "buildstream_plugins_community.sources.gnu"
+element_overlay = "buildstream_plugins_community.sources.element_overlay"
+meson_wrap_git  = "buildstream_plugins_community.sources.meson_submodule_wrap"
+npm             = "buildstream_plugins_community.sources.npm"
+ostree          = "buildstream_plugins_community.sources.ostree"
+patch_queue     = "buildstream_plugins_community.sources.patch_queue"
+pnpm            = "buildstream_plugins_community.sources.pnpm"
+pypi            = "buildstream_plugins_community.sources.pypi"
+quilt           = "buildstream_plugins_community.sources.quilt"
+zip             = "buildstream_plugins_community.sources.zip"
+
+[project.entry-points."buildstream.plugins.sourcemirrors"]
+fake_mirror       = "buildstream_plugins_community.sourcemirrors.fake_mirror"
+gitlab_lfs_mirror = "buildstream_plugins_community.sourcemirrors.gitlab_lfs_mirror"
+simple_mirror     = "buildstream_plugins_community.sourcemirrors.simple_mirror"
+
+[project.entry-points."buildstream.tests.source_plugins"]
+buildstream_plugins_community = "buildstream_plugins_community.testutils"
+
+[tool.ruff]
+line-length = 79
+
+[tool.ruff.lint]
+extend-select = [
+    "FURB",     # Suggest more idiomatic Python patterns
+    "I",        # Sort imports properly
+    "PL",        # Pylint
+    "RET",      # Good return practices
+    "SIM",      # Common simplification rules
+    "TC",       # Enforce importing certain types in a TYPE_CHECKING block
+    "TID",      # Some good import practices
+    "W",        # PyCodeStyle warnings
+]
+ignore = [
+    "PLR2004",  # Magic values
+    "PLR0911",  # Too many return statements
+    "PLR0912",  # Too many branches
+    "PLR0913",  # Too many arguments in function def
+    "PLR0915",   # Too many statements
+    "PLR0917",   # Too many positional arguments
+]
+
+######################################
+#         Config for tox             #
+######################################
+
+[tool.tox]
+requires = ["tox>=4.60.2"]
+envlist = [
+    # Default list of environments to run when calling tox with no arguments
+    { product = [
+        ["test"],
+        { prefix = "py3.", start = 10, stop = 14 },
+        ["bst"],
+        { bst_version = [ "2.5.0", "master"]}
+    ]}
+]
+skip_missing_interpreters = true
+
+[tool.tox.env_run_base]
+description = "Base environment for running commands with bst {factor:bst_version:2.5.0}"
+commands = [[ { replace = "posargs", extend = true } ]]
+wheel = true
+wheel_pep517 = true
+extras = [
+    "pypi",
+    "deb",
+    "httpfetcher",
+    "git",
+    "cargo2",
+]
+dependency_groups = [ "test" ]
+deps = [
+    "git+https://github.com/apache/buildstream@{factor:bst_version:2.5.0}"
+]
+passenv = [
+    "BST_FORCE_BACKEND",
+    "BST_FORCE_SANDBOX",
+    "GI_TYPELIB_PATH",
+    "INTEGRATION_CACHE",
+    "http_proxy",
+    "HTTP_PROXY",
+    "https_proxy",
+    "HTTPS_PROXY",
+    "no_proxy",
+    "NO_PROXY",
+    "PYTEST_*",
+    "REMOTE_EXECUTION_SERVICE",
+    "SOURCE_CACHE_SERVICE",
+    "SSL_CERT_FILE",
+]
+
+[tool.tox.env_base.test]
+description = "Run pytest with {factor:py_version} and bst {factor:bst_version}"
+factors = [
+    { py_version = { prefix = "py3.", start = 10, stop = 15 }},
+    ["bst"],
+    { bst_version = { values = [ "2.5.0", "2.6.0", "2.7.0", "2.8.0", "master"], default = "2.5.0"} }
+]
+commands = [
+    ["bst", "--version"],
+    ["pytest", "--basetemp", "{envtmpdir}", { replace = "posargs", extend = true }]
+]
+setenv.XDG_CACHE_HOME = "{envtmpdir}/cache"
+setenv.XDG_CONFIG_HOME = "{envtmpdir}/config"
+setenv.XDG_DATA_HOME = "{envtmpdir}/share"
+allowlist_externals = [ "mv", "mkdir"]
+
+[tool.tox.env.lint]
+description = "Run linter"
+deps = [ "{[tool.tox.env_run_base]deps}", "pylint-gitlab" ]
+commands = [[
+    "ruff",
+    "check",
+    "--exit-zero",
+    { replace = "posargs", default = ["src", "tests"], extend = true }
+]]
+dependency_groups = [ "lint", "test"]
+
+
+[tool.tox.env.format]
+description = "Format the python files"
+deps = [] # We don't need buildstream for formatting
+commands = [[ "ruff", "format", "src", "tests"]]
+dependency_groups = [ "lint"]
+
+[tool.tox.env.format-check]
+description = "Check formatting is correct without applying the changes"
+deps = [] # We don't need buildstream for formatting
+commands = [[ "ruff", "format",  "--diff", "src", "tests" ]]
+dependency_groups = [ "lint" ]
+
+[tool.tox.env.docs]
+description = "Generate the documentation"
+commands = [["make", "-C", "doc"]]
+dependency_groups = [ "docs" ]
+passenv = [
+    "BST_FORCE_SESSION_REBUILD",
+    "BST_SOURCE_CACHE",
+    "HOME",
+    "LANG",
+    "LC_ALL",
+]
+allowlist_externals = [ "make" ]
+
+######################################
+#       Config for pytest            #
+######################################
+[tool.pytest]
+addopts = ["--verbose", "--basetemp", "./tmp"]
+testpaths = ["tests"]
+norecursedirs = ["tests/integration/project", "integration-cache", "tmp", "__pycache__", ".eggs"]
+python_files = [ "tests/*.py" ] # Notice this line is different to main repo
+pep8maxlinelength = 119
+markers = [
+    "integration: run test only if --integration option is specified",
+    "datafiles: share datafiles in tests",
+]
+pep8ignore = [
+  "* E129",
+  "* E125",
+  "doc/source/conf.py ALL",
+  "tmp/* ALL",
+  "*/lib/python3* ALL",
+  "*/bin/* ALL",
+  ".eggs/* ALL",
+]
+env = [
+  "D:BST_TEST_SUITE=True"
+]

@@ -1,0 +1,5 @@
+variables:
+  message: "%{target-message}"
+build-depends:
+  (>):
+  - new-depend.bst

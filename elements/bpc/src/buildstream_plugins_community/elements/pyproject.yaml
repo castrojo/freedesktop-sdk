@@ -1,0 +1,30 @@
+variables:
+  # Python binary to use
+  python: python -P
+  # Standard arguments to use when building
+  build-args: "--no-isolation --wheel --outdir %{dist-dir} %{build-args-local}"
+  # Set this variable to add additional arguments to the standard set
+  build-args-local: ""
+  # Where the built package is stored
+  dist-dir: "%{build-root}/dist"
+
+config:
+  # Commands for building the pyproject package
+  #
+  build-commands:
+  - |
+    %{python} -mbuild %{build-args} .
+
+  # Commands for installing the software into a
+  # destination folder
+  #
+  install-commands:
+  - |
+    %{python} -minstaller %{dist-dir}/*.whl --destdir %{install-root}
+
+  # Commands for stripping debugging information out of
+  # installed binaries
+  #
+  strip-commands:
+  - |
+    %{strip-binaries}
