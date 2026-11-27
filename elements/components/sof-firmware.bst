@@ -32,3 +32,5 @@ sources:
 - kind: tar
   url: github_files:thesofproject/sof-bin/releases/download/v2026.09.2/sof-bin-2026.09.2.tar.gz
   ref: 5f7bc30b2b5c1e6b0da55a33fc44e2b7f56ae9b06952edcde614f51ef6b943e1
+  provenance:
+    source-repo: https://github.com/thesofproject/sof-bin.git

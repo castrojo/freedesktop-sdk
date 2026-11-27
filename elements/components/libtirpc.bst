@@ -29,3 +29,5 @@ sources:
   ref:
     version: 1.3.8
     sha256sum: 8839959bfcc7a0f4c609d8e4f53f1c67ae33de23775ec35beb39ff15adf11920
+  provenance:
+    source-repo: https://sourceforge.net/projects/libtirpc

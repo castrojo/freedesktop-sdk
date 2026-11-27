@@ -8,3 +8,5 @@ sources:
   ref:
     version: 2.7.12
     sha256sum: 4a9de7f658d6e6c07cc6d309a6bb99395db0d1980a03ff05255126c070142c99
+  provenance:
+    source-repo: https://github.com/westes/flex.git

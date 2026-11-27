@@ -37,5 +37,7 @@ sources:
   ref:
     version: 6.3.0
     sha256sum: a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898
+  provenance:
+    source-repo: https://gmplib.org/repo/gmp.git
 - kind: patch
   path: patches/gmp/Complete-function-prototype-in-acinclude.m4-for-C23-.patch
