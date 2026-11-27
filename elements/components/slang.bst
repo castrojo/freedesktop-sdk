@@ -28,3 +28,5 @@ sources:
   ref:
     version: 2.3.3
     sha256sum: f9145054ae131973c61208ea82486d5dd10e3c5cdad23b7c4a0617743c8f5a18
+  provenance:
+    source-repo: git.jedsoft.org/git/slang.git

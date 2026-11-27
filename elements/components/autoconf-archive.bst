@@ -17,3 +17,5 @@ sources:
   ref:
     version: 2026.11.11
     sha256sum: 2c18f15e2b3bb79e09622b27391df07d8608ce9f07fbfc7c1143fa683891ab26
+  provenance:
+    source-repo: https://https.git.savannah.gnu.org/git/autoconf-archive.git
