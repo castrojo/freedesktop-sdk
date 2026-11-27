@@ -9,6 +9,7 @@ build-depends:
 
 depends:
 - components/glib.bst
+- components/gnutls.bst
 - components/gstreamer-plugins-base.bst
 - components/gstreamer.bst
 - components/libevent.bst
@@ -38,6 +39,7 @@ variables:
     -Ddocumentation=disabled
     -Dpycamera=disabled
     -Dcam-output-sdl2=disabled
+    -Dipa_checksum_trusted_modules=true
     %{arch-conf}
 
 config:
@@ -45,6 +47,19 @@ config:
     (>):
     - |
       rm -f "%{install-root}%{prefix}/lib/libyuv.a"
+  strip-commands:
+    (>):
+    - |
+      set -euo pipefail
+      shopt -s nullglob
+
+      ipa_directory="%{install-root}%{libdir}/libcamera/ipa"
+      library_file="%{install-root}%{libdir}/libcamera.so"
+
+      ipa_modules=("$ipa_directory"/*.so)
+
+      python3 "%{build-root}/utils/ipa-embed-checksums.py" \
+        "$library_file" "${ipa_modules[@]}"
 
 sources:
 - kind: git_repo
@@ -52,7 +67,7 @@ sources:
   track: v*.*
   ref: v0.8.0-0-gdf8e348d64b4932a0676256ed24f0da3ee9438bc
 - kind: patch
-  path: patches/libcamera/disable-ipa-sign.patch
+  path: patches/libcamera/reproducible-ipa-checksums.patch
 # Please keep in sync with the wrap file
 - kind: git_repo
   directory: subprojects/libyuv
