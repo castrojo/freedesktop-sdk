@@ -72,6 +72,7 @@ depends:
 - components/hyphen.bst
 - components/iana-config.bst
 - components/icu.bst
+- components/isl.bst
 - components/iso-codes.bst
 - components/jpeg.bst
 - components/jq.bst
@@ -136,6 +137,7 @@ depends:
 - components/lz4.bst
 - components/lzip.bst
 - components/mesa-headers.bst
+- components/mpc.bst
 - components/mpfr.bst
 - components/mpg123.bst
 - components/mythes.bst
