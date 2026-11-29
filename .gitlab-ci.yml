@@ -339,11 +339,11 @@ app_riscv64:
     # We are limited on riscv runners, so only run the riscv jobs on schedule or manually in MRs
     - if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULE_TASK == "riscv"'
       interruptible: false
-      needs: [] # No need to lint in the scheduled pipeline, as this should already be done in merge requests
     - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
       when: manual
   needs:
-   - lint
+    - job: lint
+      optional: true
 
 app_ppc64le:
   extends:
