@@ -5,6 +5,6 @@ sources:
 - kind: git_repo
   url: sourceware:glibc.git
   track: release/2.44/master
-  ref: glibc-2.44-51-g13fd9fe7df9783ef1471865786ecb841165b213e
+  ref: glibc-2.44-94-g556261af84e8dcaa7706032f41bdd101a55db0f0
 - kind: patch_queue
   path: patches/glibc
