@@ -30,5 +30,5 @@ public:
 sources:
 - kind: git_repo
   url: github:fcitx/fcitx5-gtk.git
-  track: '*.*.*'
+  track: '5.1.7.*'
   ref: 5.1.7-0-g3b18d2ab7401d4233daf38bbc5896f1703685a43
