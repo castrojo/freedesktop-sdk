@@ -85,7 +85,7 @@ def get_release_description(tag):
     return f"""
 ## Using Freedesktop SDK
 
-See the documentation: https://freedesktop-sdk.gitlab.io/documentation/
+See the documentation: <https://freedesktop-sdk.gitlab.io/documentation/>
 
 ## {get_tag_message(tag).strip()}
 """
