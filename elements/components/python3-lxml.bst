@@ -26,6 +26,6 @@ sources:
   - "*b*"
   - "*-pre"
   - "*-win*"
-  ref: lxml-6.1.3-1-0-gf9e4999ef79e1caa369f84cece0bdaf19a1ef550
+  ref: lxml-6.2.1-0-ga5004e9b37769ef8d57671de3743f87ef8a5d59c
 - kind: patch
   path: patches/python3-lxml/0001-Revert-Avoid-Cython-3.3-for-lxml-6.1.x.patch
