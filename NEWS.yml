@@ -1,3 +1,341 @@
+Version: freedesktop-sdk-26.08.5
+Date: '2026-11-30'
+Description: |-
+  Changes in freedesktop-sdk-26.08.5
+   * Update glibc to glibc-2.44-93
+   * Update vim to v9.2.1417-0
+   * Update tpm2-tss to 4.2.3-0
+   * Update pdfio to v1.6.7-0
+   * reference-abi.bst: Bump ref to take into account skip for gpgme
+   * gpgme: Update to gpgme-2.3.1-0
+   * Revert "Freeze gpgme.bst for ABI Break"
+   * Update cargo-c to v0.10.28-0
+   * parted: Add comment back in.
+   * Update parted to 3.8
+   * Update libffi to v3.8.2-0
+   * utils/publish_gitlab_release.py: Reduce amount of information in the release
+   * utils/publish_gitlab_release.py: Add missing 'links' key under 'assets' dicts
+   * Add notes to RELEASE.md
+   * Add information on fd-sdk outputs to releases
+   * Add publish release script
+   * Migrate svt-av1.bst to Github source
+   * flatpak-builder-to.py: Kill the skip_modules global variable
+   * flatpak-builder-to.py: Kill the remaining global variables
+   * flatpak-builder-to.py: Glib.Error has no message property
+   * flatpak-builder-to.py: Populate variables in a nicer way
+   * flatpak-builder-to.py: Kill the global sdk_extensions
+   * flatpak-builder-to.py: Kill the global flatpak_manifest_path
+   * flatpak-builder-to: Add support for SDK extensions
+   * flatpak-builder-to: add support for build options
+   * flatpak-builder-to: Set PIP_ROOT to the %{install_root}
+   * flatpak-builder-to: Support more make features
+   * flatpak-builder-to: Run the configure commands in the right order
+   * flatpak-builder-to: Default to autotools
+   * flatpak-builder-to: Follow relative paths as flatpak-builder would
+   * python3-babel.bst: Update from v2.18 to v2.19
+   * Update podman to v6.2.1-0
+   * Update python3-markdown to 3.11.4-0
+   * Update zenity to 3.44.6-0
+   * Update cython to 3.3.2-1-0
+   * Update linux-firmware to 20261124-0
+   * Update python3-dulwich to dulwich-1.2.22-0
+   * Update mesa to mesa-26.2.8-0
+   * Have flex and flex share a common source
+   * procps: Add git-minimal to properly resolve the version
+   * Use FDSDK_REPO_READ_TOKEN in CI
+   * Replace check_mirrors job with a lightweight script
+   * Fix misspelling of FDSDK
+   * Move SVT-AV1.bst to gitlab alias
+   * v4l-utils: Make Doxygen documentation reproducible
+   * linux: Enable the BFQ IO Scheduler
+   * linux: Enable MGLRU
+   * linux: Enable sched_ext support
+   * Update libyaml to 0.2.7-0
+   * Update python3-packaging to 26.4-0
+   * Update buildstream2.bst to 2.8.2
+   * Add Version column to Vulnerability Report
+   * Update cryptsetup-base to v2.8.9-0
+   * Update flatpak to 1.18.6-0
+   * Update python3-virtualenv to 21.15.13-0
+   * Update python3-tomlkit to 0.15.3-0
+   * Update python3-filelock to 4.3.1-0
+   * Update python3-wheezy-template to 3.2.6-0
+   * linux: Enable CONFIG_HOTPLUG_PCI_ACPI
+   * ghostscript: Use local zlib
+   * Update kmod to v34.4-0
+   * Update tomlplusplus to v3.5.1-0
+   * Update python3-charset-normalizer to 3.5.3-0
+   * Update linux to v7.3.6-0
+   * llvm: Fix nondeterministic BTF forward declaration ordering
+   * Update nspr to 4.41
+   * Update python3-pyyaml to 6.0.4-0
+   * Update shadow to 4.20.4-0
+   * project.conf: remove duplicate go_mod_vendor
+   * itstool: Add patch to fix Python warnings
+   * Update python3-virtualenv to 21.15.12-0
+   * Update ed to 1.22.6
+   * Update grpc to v1.85.4-0
+   * Update python3-filelock to 4.3.0-0
+   * Update dracut to 113-0
+   * Update libmicrohttpd to v1.0.11-0
+   * Update libseccomp to v2.6.2-0
+   * Update tomlplusplus to v3.5.0-0
+   * Update groff to 1.25.0
+   * Update python3-certifi to 2026.11.20-0
+   * Update ruby to 4.0.10
+   * Update python3.yml to 3.14.10
+   * Add missing gzip dependency to cracklib.bst
+   * Update vim to v9.2.1373-0
+   * Update glibc to glibc-2.44-84
+   * Update python3-python-sbom to 0.5.0-0
+   * Update python3-filelock to 4.2.12-0
+   * Update mtools to 4.0.50
+   * Update plocate to 1.1.25
+   * Update python3-virtualenv.bst to 21.15.9
+   * Carry patches in openssl.bst for CVE-2026-88823 CVE-2026-95691 CVE-2026-95692 CVE-2026-124709
+   * Patch open-isns.bst to resolve CVE-2026-111497
+   * Correctly report in linux.yml that CVE-2020-27815 is already resolved
+   * Patch sndfile.bst to resolve CVE-2025-52194
+   * Correctly report in gstreamer-source.yml that CVE-2026-73433 fixes are carried
+   * Correctly report in opusfile.bst that is CVE-2022-47021 fixed
+   * dictionaries: copy new licenses directory
+   * Update dictionaries to libreoffice-26.8.3.1-0
+   * Create a script for quickly backporting MRs
+   * Revert "caladea and carlito: Update to last version"
+   * Update python3-aiohttp.bst to 3.14.5
+   * Exclude RC tags in efivar.bst
+   * Update python3-filelock to 4.2.10-0
+   * Add new dependencies of python3-filelock.bst
+   * Disable prod keys in secure boot vm
+   * Parallelize check_docker_images
+   * .gitlab-ci.yml: run app_riscv64 only in MR and dedicated schedule
+   * .gitlab-ci.yml: don't require lint job for app_riscv64
+   * .gitlab-ci.yml: require successful lint pass before starting builds
+   * Freeze aspell.bst for ABI Break
+   * linux-firmware: Split readmes under docs
+   * Update exfat-progs to 1.4.5-0
+   * Update libcbor to v0.14.1-0
+   * Update mesa-sdk to mesa-26.3.1-0
+   * Update buildbox to 1.4.32-0
+   * meson: freeze at 1.12.x
+   * Update grpc to v1.85.3-0
+   * Update fontconfig to 2.18.4-0
+   * Update libunwind to v1.8.3-0
+   * Update xorg-lib-xfont2 to libXfont2-2.0.10-0
+   * Update python3-scikit-build-core to v1.1.2-0
+   * Update pcsc-lite to 2.5.4-0
+   * Update xorg-lib-fontenc to libfontenc-1.1.10-0
+   * Consume fix for autoupdater bug
+   * Freeze libjxl.bst for ABI break
+   * Freeze libcbor.bst for ABI break
+   * Freeze gpgmepp.bst for ABI Break
+   * Freeze gpgme.bst for ABI Break
+   * Ignore signed commits in tpm2-tss.bst as we do not check signatures
+   * Add ci-gantt-chart to CI runs
+   * Update gawk to gawk-5.4.2-0
+   * Relicense Scripts to LGPL
+   * linux: Enable ublk support
+   * nano: Provide template nanorc and enable syntax hightlighting
+   * Update mesa-sdk to mesa-26.3.0-0
+   * Freeze libp11 to libp11-0.4.20
+   * Update meson to 1.12.1-0
+   * Freeze hidapi.bst for ABI Break
+   * Add manifest to package registry
+   * Fix Scripts formatting
+   * Generate Markdown CVE report from SPDX
+   * Enable CVE functionality in Buildstream SBOM
+   * .gitlab-ci.yml: Run the new CVE report generation at the same time as the old one
+   * Update skopeo to v1.25.2-0
+   * Update linux to v7.3.5-0
+   * Update man-db to 2.13.3-0
+   * Update python3-bind11 to v3.1.0-0
+   * linux: Make dm-verity a built-in
+   * libcamera: libyuv is not a submodule
+   * libcamera: switch to freedesktop gitlab
+   * Replace Vim xxd with Tinyxxd
+   * Remove Unneeded Integration Commands from Flat Manager
+   * Add python3-bind11 and enable in python3-pil
+   * Update man-db to 2.13.2-0
+   * Update fwupd to 2.1.10-0
+   * cmake: stick to 4.x  releases
+   * libfayml.bst: Exclude rc tags from tracking
+   * systemd-base.bst: use git-minimal instead of git
+   * systemd: explicitly set the time epoch
+   * Update pkg-config to pkgconf-3.0.11-0
+   * Generate fontconfig cache with the Flatpak config
+   * Update extra-cmake-modules to v6.32.0-0
+   * Update libical to v4.0.8-0
+   * krb5.bst: Update from 1.22.2 to 1.22.3
+   * Update tpm2-tss to 4.2.2-0
+   * containers-common: install configurations to /usr
+   * Update libffi to v3.8.1-0
+   * Update crun to 1.31-0
+   * Update xfsprogs to v7.3.0-0
+   * Update udisks to udisks-2.12.0-0
+   * Update rust from 1.99.1 to 1.100.0
+   * Update glibc to glibc-2.44-77
+   * Update vim to v9.2.1345-0
+   * Update ostree to v2026.7-0
+   * Update dbus-base to dbus-1.16.4-0
+   * Update frei0r to v3.7.1-0
+   * Update exfat-progs to 1.4.4-0
+   * Update libblockdev to 3.6.0-0
+   * Update libtatsu to 1.1.1-0
+   * Update osv-scanner to ref: v2.7.1-0
+   * Update p11-kit to 0.26.6-0
+   * Update mesa to mesa-26.2.7-0
+   * Update grpc to v1.85.2-0
+   * Update xwayland to xwayland-24.1.15-0
+   * Fix Scripts formatting
+   * Use same container as master (155158de)
+   * linux-pam-config: system-auth: Enable fprintd
+   * linux-pam: Drop pam_lastlog
+   * Update linux to v7.3.4-0
+   * Update libxmlb to 0.3.30-0
+   * Update git to v2.56.1-0
+   * Update podman to v6.2.0-0
+   * Update go to go1.27.4-0
+   * Update openssh to V_10_6_P2-0
+   * Update ccache to v4.14.3-0
+   * Add osv-scanner element
+   * Use the go_mod_vendor plugin
+   * desktop-file-utils: Update to 0.29
+   * Authenticate all CI jobs with Token
+   * Embrace the anitya source
+   * Update python3-virtualenv to 21.15.6-0
+   * Update poppler to poppler-26.11.0-0
+   * Update python3-click to 8.5.1
+   * Update frei0r to v3.7.0-0
+   * Update fmtlib to 12.2.1-0
+   * Update linux to v7.3.3-0
+   * Update pipewire-base to 1.6.11-0
+   * Update bluez to 5.88-0
+   * Freeze lz4 to v1.10.X
+   * Update mythes to v1.2.7-0
+   * Update systemd to v261.5-0
+   * Update libplist to 2.8.1-0
+   * linux: Enable CONFIG_RMI4_SMB
+   * Update python3-virtualenv to 21.15.5-0
+   * Update grpc to v1.85.1-0
+   * Update python3-dulwich to dulwich-1.2.21-0
+   * Update libtatsu to 1.1.0-0
+   * Update python3-markdown to 3.11.3-0
+   * Update cracklib to v2.10.4
+   * libcamera: Update from v0.7.2 to v0.8.0
+   * go-md2man: Remove deprecated explicit
+   * Freeze svt-av1.bst for ABI Break
+   * Freeze lcms.bst for ABI Break
+   * Freeze wget2.bst for ABI Break
+   * Update pipewire-base to 1.6.10-0
+   * Update grpc to v1.85.0-0
+   * Update curl to curl-8_23_0-0
+   * Update vim to v9.2.1293-0
+   * Update rsync to v3.5.2-0
+   * Update python3-filelock to 4.2.9-0
+   * Update hwdata to v0.413-0
+   * Update python3-ujson to 6.1.0-0
+   * vm: set rootfs sizes in remaining elements to 120%
+   * Generate markdown manifest using spdx as input
+   * Tidy output of jsontomd
+   * .gitlab-ci.yml: Do not push to the caches from the reproducible jobs
+   * Generate manifest.spdx.json from spdx format
+   * Update python3-filelock to 4.2.7-0
+   * Update fribidi to v1.0.18-0
+   * Update libnghttp3 to v1.19.0-0
+   * Update libversion to 3.0.5-0
+   * Update python3-pip to 26.3-0
+   * Update linux to v7.3.1-0
+   * Update inih to r63-0
+   * Update tpm2-tss to 4.2.1-0
+   * Update cython to 3.3.1-0
+   * Update buildstream-plugins-community.bst to v2.5.0
+   * spirv-llvm-translator: Update from v22.1.7 to v22.1.8
+   * Update python3-filelock to 4.2.6-0
+   * Update aom to v3.15.3-0
+   * Update ostree to v2026.6-0
+   * Update noto-fonts to noto-monthly-release-2026.11.01-0
+   * Update python3-virtualenv to 21.15.2-0
+   * Update python3-maturin to ref: v1.16.0-0
+   * Update libslirp to v4.9.7-0
+   * Update mutool to 1.28.6-0
+   * Update patchelf to 0.19.3-0
+   * Update parallel to 20261022-0
+   * Update wireplumber to 0.5.19-0
+   * Update wayland-protocols to 1.50-0
+   * Update gmmlib to intel-gmmlib-22.10.2-0
+   * Update kmod to v34.3-0
+   * Update mesa to mesa-26.2.6-0
+   * Add trailing slash to fix mirror path for `android` alias
+   * Update python3-virtualenv to 21.15.1-0
+   * Update strace to v7.3-0
+   * Update buildbox to 1.4.31-0
+   * Update pdfio to v1.6.6-0
+   * Update jpeg to 3.2.1-0
+   * Update python3-pyasn1 to v0.6.5-0
+   * python3: Backport fix for non-reproducible bytecode
+   * cython: Backport upstream reproducibility fixes
+   * python3-faust-cchardet: Use a deterministic Meson build directory
+   * libcamera: Remove unused libyuv static library
+   * weston.service: fix systemd warning
+   * introduce seatd with seatd service preset
+   * weston-user: add to input,render,seat,video groups and fix wheel usage
+   * libseat: enable builtin seatd server and deploy its systemd service
+   * libseat: fix missing scdoc dependency
+   * Freeze libsecret.bst for ABI Break
+   * Freeze libeconf.bst for ABI break
+   * Freeze wget2.bst for ABI break
+   * Freeze gdk-pixbuf for package incompatability
+   * Freeze python3-setuptools.bst for Feature Deprecation
+   * Update python3-pil to 13.0.0-0
+   * Update vim to v9.2.1252-0
+   * Update mesa-sdk to mesa-26.2.6-0
+   * Update parallel to 20260922-0
+   * Update weston to 16.0.2-0
+   * Update libnotify to 0.8.9-0
+   * Update python3-hatchling to hatchling-v1.33.0-0
+   * Update tzdata to 2026f-0
+   * Update fwupd-efi to 1.9-0
+   * Update cmake to v4.4.5-0
+   * Update mutool to 1.28.5-0
+   * Freeze vulkan-stack.yml for ABI break
+   * Freeze libheif.yml for ABI Break
+   * Freeze glycin-source.yml for ABI break
+   * Freeze glib-source.yml for ABI break
+   * Freeze libsoup.bst for ABI break
+   * Freeze libnice for ABI break
+   * Freeze cairo.bst for ABI break
+   * Freeze expat.bst for ABI break
+   * Freeze orc.bst for ABI break
+   * Freeze cups-base.bst for ABI break
+   * Freeze libsrtp2.bst for ABI break
+   * Freeze hunspell.bst for ABI break
+   * Freeze libbpf.bst for ABI break
+   * Freeze harfbuzz.bst for ABI break
+   * Freeze sdl3.bst for ABI break
+   * Freeze sqlite.bst for ABI break
+   * ca-certificates: Remove emsign-root-cs-ca-g3 cert
+   * Update ca-certificates to ca-certificates-2010_63-3_fc14-180
+   * Update git-lfs from 3.8.0 to 3.8.1
+   * pipewire: Add ldac encoder This allows using the ldac codec with bluetooth headphones
+   * Update lvm2 to v2_03_44-0
+   * Update python3-markdown to 3.11.2-0
+   * Update python3-dulwich to dulwich-1.2.20-0
+   * Update librsvg to ref: 2.63.4-0
+   * Update python3-installer to 1.1.0-0
+   * Update patch from v2.8.0 to v2.8.1
+   * Make `strace`'s dependency list more explicit
+   * `strace` links against `libselinux`
+   * `strace` links against `ncurses`
+   * python3-docutils: Update to 0.23
+   * python3-sphinx: Update to v9.2.0-0
+   * Remove deprecated explicit in go modules
+   * Update to 26.08.4 container
+   * Update reference-abi to freedesktop-sdk-26.08.4-0
+   * Update ostree to v2026.5-0
+   * Update btrfs-progs to v7.3-0
+   * Update python3-pkcs11 to v0.10.1-0
+   * Update pkg-config to pkgconf-3.0.10-0
+---
 Version: freedesktop-sdk-26.08.4
 Date: '2026-10-26'
 Description: |-
