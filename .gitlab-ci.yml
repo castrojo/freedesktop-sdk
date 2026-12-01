@@ -576,6 +576,43 @@ spdx_sbom_report_licenses:
   needs:
       - build_spdx_artifacts
 
+.spdx_sbom_score:
+  stage: finish-publish
+  image: fedora:45
+  tags:
+    - ${ARCH}
+  before_script:
+    - dnf install -y golang git curl-minimal tar xz
+  after_script: []
+  parallel:
+    matrix:
+      - ARCH: [ x86_64, aarch64 ]
+  script:
+    - GOBIN="$HOME/.local/bin" go install github.com/interlynk-io/sbomqs/v2@latest
+    - $HOME/.local/bin/sbomqs score --basic sbom-reports/*.spdx.json
+    - $HOME/.local/bin/sbomqs score --json sbom-reports/*.spdx.json > sbom-reports/sbomqs-scores.json
+  artifacts:
+    paths:
+      - "${CI_PROJECT_DIR}/sbom-reports/sbomqs-scores.json"
+
+spdx_sbom_score:
+  extends: .spdx_sbom_score
+  rules: !reference [spdx_sbom_report, rules]
+  needs:
+    - job: spdx_sbom_report
+      parallel:
+        matrix:
+          - ARCH: ['$[[ matrix.ARCH ]]']
+
+spdx_sbom_score_licenses:
+  extends: .spdx_sbom_score
+  rules: !reference [spdx_sbom_report_licenses, rules]
+  needs:
+    - job: spdx_sbom_report_licenses
+      parallel:
+        matrix:
+          - ARCH: ['$[[ matrix.ARCH ]]']
+
 cve_report:
   stage: finish-publish
   variables:
