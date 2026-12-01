@@ -26,4 +26,4 @@ sources:
   - "*b*"
   - "*-pre"
   - "*-win*"
-  ref: lxml-6.2.0-0-gae5dfef704d89218968bcad8de6f03aa051f1de7
+  ref: lxml-6.2.1-0-ga5004e9b37769ef8d57671de3743f87ef8a5d59c
