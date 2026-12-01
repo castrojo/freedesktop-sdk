@@ -1,0 +1,4703 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://openvex.dev/docs/public/vex-0791d1e852fc8e27a6b8e4ea93312520cfe15aec564ee8c561f58ef8fe3b77e6",
+  "author": "Freedesktop SDK Developers",
+  "version": 362,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2026-72463"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.778243666Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74628"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.791732201Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74588"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.802950949Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80668"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.81401561Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80926"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.825955701Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89478"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.837848449Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89479"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.850093843Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89550"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.863726057Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89633"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.875968353Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98548"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.886450493Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74508"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.898146718Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89601"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.910518684Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93189"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.922382641Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80536"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.933619435Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-81004"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.94514914Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89588"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.957186641Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89744"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.970328786Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89885"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.982931604Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89980"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:32.994341533Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97450"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.004871613Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97452"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.017119514Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97451"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.03390529Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97455"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.045918687Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99794"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.060904581Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89665"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.07570673Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97525"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.086838713Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89709"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.099264374Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90176"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.110506858Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93787"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.123602425Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99793"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.135092838Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90091"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.148358663Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90092"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.159900171Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53145"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.172135324Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68143"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.183619511Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68121"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.194347478Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68202"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.205400923Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68370"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.218460043Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68427"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.229736256Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74447"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.241802016Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-72315"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.25408447Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74544"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.265713201Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74503"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.276629241Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74641"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.292853786Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74663"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.305183106Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74675"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.320497691Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74753"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.33192803Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74724"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.346035332Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74747"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.36087423Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80580"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.375112309Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80579"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.387167717Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89597"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.398649708Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89605"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.413730216Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89606"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.425414134Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89607"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.437691774Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89609"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.449279849Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89638"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.463011154Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89723"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.474954487Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89754"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.487315582Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89829"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.499475959Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89979"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.511196927Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90093"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.524984905Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90071"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.539753912Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90207"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.553256468Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90383"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.565047672Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93095"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.576891266Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97602"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.589198376Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98281"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.605587353Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98276"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.620724527Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98507"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.632606073Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99050"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.644497308Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99109"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.657102008Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99448"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.669830799Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99480"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.682996553Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99484"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.696908418Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99601"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.708508618Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99650"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.720585004Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99609"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.733142473Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99239"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.744799064Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99317"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.756341188Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97444"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.769583838Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97445"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.782535549Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97454"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.79381786Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80717"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.806473353Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80588"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.82035602Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89549"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.832983786Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89699"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.844857243Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90224"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.857856549Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98174"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.870517183Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98401"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.88256304Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98555"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.895769283Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90141"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.910616913Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99379"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.923876136Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74485"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.938695004Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74689"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.952474696Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89608"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.966557986Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89818"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.979259544Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90419"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:33.991695234Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98485"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.004369744Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99602"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.016155428Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97926"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.028390624Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99218"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.041470267Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100032"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.052991748Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100033"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.065701953Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100034"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.078508926Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138825"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.091338025Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100052"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.106583146Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100065"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.121101526Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100042"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.133279021Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138916"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.146981663Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138837"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.159877273Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100038"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.174501846Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138881"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.188624009Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138871"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.201299129Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100035"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.216229176Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138995"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.22939201Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138936"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.24244282Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100066"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.255333307Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100036"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.26813644Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138967"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.280125804Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138835"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.293587992Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100039"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.305909783Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138847"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.318433768Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-100037"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.330767082Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139005"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.343547046Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139008"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.35548457Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-138997"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.368084474Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139016"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.38288925Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139015"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.396283004Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139051"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.408705064Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139017"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.421936454Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139096"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.436658751Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139078"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.450060002Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139069"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.462525078Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139087"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.475098798Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139068"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.488162964Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139055"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.500707084Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139061"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.513461265Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139064"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.527310376Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139071"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.540586022Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139119"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.553343897Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139195"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.567170389Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139072"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.581774462Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139095"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.5940853Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139457"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.606557674Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139483"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.618354687Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139280"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.630850797Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139361"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.643805963Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139211"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.655895239Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139219"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.66972231Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139355"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.686098639Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139384"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.698008081Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139539"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.711822068Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139616"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.724798119Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139636"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.737138497Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139610"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.751801733Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139555"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.765726353Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139683"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.779205108Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139473"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.792980664Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139510"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.805270352Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139518"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.818557647Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139385"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.833165958Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139453"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.846890337Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139691"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.860212104Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139785"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.873713282Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68099"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.887061021Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-23355"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.89981992Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139718"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.916101993Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68180"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.929933914Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-43053"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.942339947Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68187"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.954888186Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139783"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.96818838Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68151"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.981749095Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139768"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:34.994737308Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139782"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.009175909Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68327"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.022515748Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68344"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.035893132Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68184"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.049302644Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68365"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.064326675Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68408"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.077891336Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-72413"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.092995927Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68434"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.107848272Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74459"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.119618774Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74639"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.132945611Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74547"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.145910464Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-74676"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.157781739Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80573"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.172951375Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80742"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.185699602Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80785"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.198071641Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80781"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.211017035Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80786"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.224272762Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80793"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.237273114Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80807"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.249969456Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80844"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.262517848Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80829"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.275941049Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80847"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.290019588Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80857"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.302277482Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80860"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.316684001Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80890"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.329799093Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80913"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.343985058Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80925"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.357769577Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80889"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.371875399Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-80974"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.385143804Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89484"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.399362549Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89525"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.413107731Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89666"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.426296895Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89642"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.438461544Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89726"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.452050326Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89765"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.46417989Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89768"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.477536794Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89862"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.491392126Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89722"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.504434866Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89900"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.517584074Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90034"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.530573156Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90053"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.543164864Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90020"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.555501938Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89964"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.568439834Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90072"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.582193487Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90058"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.595591046Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90088"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.60889606Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90170"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.624509733Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90116"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.637908036Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90179"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.653236071Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90220"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.667701448Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90336"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.682266711Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90264"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.695990447Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90245"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.709838479Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90376"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.725458098Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93055"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.744865097Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-90420"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.75907108Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-92499"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.775807436Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93051"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.789349824Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93098"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.802615557Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93286"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.815538149Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93206"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.832347254Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93783"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.847564723Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93191"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.862945544Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93815"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.876966064Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97408"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.895585608Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97441"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.910478623Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97418"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.927175135Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97449"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.940707356Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97453"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.954735196Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97481"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.968550734Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97485"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.983315197Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97487"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:35.996648884Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97486"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.011862081Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97482"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.025211592Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97489"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.041087088Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97490"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.053744032Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97488"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.066175176Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97502"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.07959476Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97565"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.093267049Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97597"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.109239499Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97610"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.127683903Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97930"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.140774646Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97929"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.15404737Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97925"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.16976549Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97604"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.185184851Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97927"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.198949751Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98066"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.212568411Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98061"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.226095443Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98123"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.241356397Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98120"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.254922144Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98152"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.268548778Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97938"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.281582004Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98155"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.29549393Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98214"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.311438871Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98158"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.327691931Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98157"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.346996391Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98215"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.361806479Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98265"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.377599388Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98297"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.396264792Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98302"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.411569968Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98266"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.42550709Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98299"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.44123131Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98313"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.455062489Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98314"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.469043855Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98388"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.48247551Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98460"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.496547131Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98463"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.511538517Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98377"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.525920787Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98461"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.539398184Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98554"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.553720571Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98612"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.571950857Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98751"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.585351223Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98773"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.601000522Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98749"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.615399546Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98602"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.633109092Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98695"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.649843005Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98763"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.663234714Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98794"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.677286882Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98847"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.691863942Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98837"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.705451221Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98857"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.721556438Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98852"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.738433265Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98840"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.751892866Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98860"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.767704166Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98838"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.781595166Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98861"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.795286232Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98872"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.809612973Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98912"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.823419356Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98923"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.837611359Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98879"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.851532218Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99015"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.867742143Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98983"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.882816654Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99010"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.898154257Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99039"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.913137818Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99086"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.927603565Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-98586"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.942076895Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99181"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.9564775Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99439"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.970467018Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99440"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.986253098Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99436"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:36.999761889Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99435"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.014596056Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99437"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.030921011Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99365"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.044722846Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99358"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.059712612Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99382"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.075961433Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99456"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.090738884Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99449"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.104299102Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99479"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.119459594Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99587"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.134335951Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99554"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.149946749Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99526"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.164247018Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99599"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.178702847Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99548"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.195660081Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99646"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.210287273Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99726"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.225152402Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99608"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.242354003Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99737"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.257803701Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99731"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.271731523Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99739"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.286335708Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99827"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.300270451Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99847"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.314352043Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99823"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.329559318Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99834"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.343935861Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99860"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.360570536Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99859"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.381186403Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99882"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.396327323Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99884"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.412567292Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99883"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.433568927Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99885"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.450078002Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99872"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.467575638Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99909"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.484002668Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99920"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.498275845Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99886"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.515768423Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99922"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.531353771Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99924"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.547593225Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99929"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.564536945Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99943"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.579105878Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99958"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.59400324Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99977"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.610364766Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99974"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.625856822Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99983"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.642059486Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99990"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.657717886Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99710"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.672462557Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99249"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.688891629Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99351"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.703753542Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99332"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.721184784Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-99353"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.738545516Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68332"
+      },
+      "products": [
+        {
+          "@id": "Linux:Kernel"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-01T09:52:37.756362474Z"
+    }
+  ],
+  "timestamp": "2026-12-01T09:52:31Z",
+  "last_updated": "2026-12-01T09:52:37Z"
+}

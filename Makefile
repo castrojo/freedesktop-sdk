@@ -284,6 +284,7 @@ SPDX_SBOM_COMMON_ARGS := \
     --spdx-creator "Organization: freedesktop-sdk (freedesktop-sdk@lists.freedesktop.org)" \
     --deps all
 SPDX_SBOM_WITH_VULN_ARGS := \
+		--vex-file freedesktop-sdk.vex.json \
 		--with-known-vulnerabilities "osv-scanner" \
 		--spdx-comment "Components vulnerability information isn't guaranteed to be complete nor correct and must only be considered advisory."
 ifneq ($(origin SPDX_SBOM_WITH_LICENSE), undefined)
@@ -307,7 +308,7 @@ ${SPDX_SBOM_DIR}:
 	rm -rf "$@"
 	mkdir -p "$@"
 
-${SPDX_SBOM_DIR}/%.spdx.json: ${SPDX_SBOM_DIR}
+${SPDX_SBOM_DIR}/%.spdx.json: ${SPDX_SBOM_DIR} freedesktop-sdk.vex.json
 	@echo -e "\nCreating $@ report"
 	BST=bst $(BST_SBOM) $(SPDX_SBOM_COMMON_ARGS) \
 		$(SPDX_SBOM_WITH_LICENSE_ARGS) \
