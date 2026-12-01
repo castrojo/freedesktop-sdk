@@ -25,4 +25,4 @@ sources:
 - kind: git_repo
   url: gnome:gtk-doc.git
   track: '*.*'
-  ref: 1.37.0-0-g1e7f700db7882b7e25e8957c7b8f5dede5b4b81a
+  ref: 1.37.1-0-gfdb07e90ea6182ababbacf73947de76da7cd8e6f
