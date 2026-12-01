@@ -69,6 +69,6 @@ sources:
   exclude:
   - openssl*alpha*
   - openssl*beta*
-  ref: openssl-3.5.9-0-g45e844fa2a14ec92d146bd8f5778ac130b6625fb
+  ref: openssl-3.5.10-0-g938b2b47eb2a7c2d12fd0f23aa14b560249883ca
 - kind: patch_queue
   path: patches/openssl
