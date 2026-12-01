@@ -86,7 +86,7 @@ variables:
     -Dgallium-rusticl-enable-drivers=%{rusticl_enabled}
     -Dgbm=enabled
     -Dgbm-backends-path="/usr/lib/%{gcc_triplet}/GL/lib/gbm"
-    -Dgles1=disabled
+    -Dgles1=enabled
     -Dgles2=enabled
     -Dglvnd=enabled
     -Dglx=auto
