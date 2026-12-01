@@ -13,5 +13,5 @@ depends:
 sources:
 - kind: git_repo
   url: github:PyO3/setuptools-rust.git
-  track: v*
+  track: v1.13.*
   ref: v1.13.0-0-ga071606b75bfa0554573d79a964aed3cf17ac6d8
