@@ -234,6 +234,13 @@ check-rpath:
 check-static-libraries:
 	$(BST) build tests/check-static-libraries.bst
 
+
+VEX_DIR    := openvex/
+
+freedesktop-sdk.vex.json:  $(wildcard openvex/*.vex.json)
+	@test -n "$^" || { echo "No openvex/*.vex.json files found"; exit 1; }
+	vexctl merge $^ > $@
+
 generate-cve-report: $(if $(filter 1,$(REUSE_MANIFESTS)),,manifest)
 	$(BST) build utils/generate-cve-report.bst
 
