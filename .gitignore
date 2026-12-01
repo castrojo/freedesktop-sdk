@@ -20,6 +20,7 @@ runtime/
 sbom-reports/
 secure-version.yml
 *.log
+freedesktop-sdk.vex.json
 
 # Buildstream checkouts
 checkout/
