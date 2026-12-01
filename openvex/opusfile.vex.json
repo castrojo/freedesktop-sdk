@@ -1,0 +1,22 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://openvex.dev/docs/public/vex-5580f4d8c7c5973849990b8a7f40398d5f3b8a5f91dc5eb08eeef01ba78b7a8e",
+  "author": "Unknown Author",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2022-47021"
+      },
+      "products": [
+        {
+          "@id": "components/opusfile.bst"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "timestamp": "2026-12-01T14:27:06.755690028Z"
+    }
+  ],
+  "timestamp": "2026-12-01T14:27:06Z"
+}
