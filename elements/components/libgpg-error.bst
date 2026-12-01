@@ -30,4 +30,4 @@ sources:
 - kind: git_repo
   url: github:gpg/libgpg-error.git
   track: libgpg-error-*
-  ref: libgpg-error-1.61-0-g687c9da501c21a64f7dcedfa73146a4670009cea
+  ref: libgpg-error-1.62-0-gaf08f307e6d1e22e4cf5f25900aa48d3afc0a471
