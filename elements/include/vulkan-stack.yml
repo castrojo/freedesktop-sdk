@@ -20,6 +20,9 @@ sources:
 - kind: patch
   directory: spirv-headers
   path: patches/spirv-headers/0001-support-for-SPV_INTEL_subgroup_bitcast_shuffle-634.patch
+- kind: patch
+  directory: spirv-headers
+  path: patches/spirv-headers/0002-Add-headers-for-SPV_EXT_bfloat16_arithmetic-extensio.patch
 - kind: git_repo
   url: github:KhronosGroup/SPIRV-Tools.git
   directory: spirv-tools
