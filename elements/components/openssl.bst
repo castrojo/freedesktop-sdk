@@ -58,10 +58,10 @@ public:
   cpe:
     vendor: 'openssl'
     ignore:
-      - CVE-2026-88823 # Patched
-      - CVE-2026-95691 # Patched
-      - CVE-2026-95692 # Patched
-      - CVE-2026-124709 # Patched
+    - CVE-2026-88823   # Patched
+    - CVE-2026-95691   # Patched
+    - CVE-2026-95692   # Patched
+    - CVE-2026-124709   # Patched
 
 sources:
 - kind: git_repo
@@ -70,6 +70,6 @@ sources:
   exclude:
   - openssl*alpha*
   - openssl*beta*
-  ref: openssl-3.5.9-0-g45e844fa2a14ec92d146bd8f5778ac130b6625fb
+  ref: openssl-3.5.10-0-g938b2b47eb2a7c2d12fd0f23aa14b560249883ca
 - kind: patch_queue
   path: patches/openssl
