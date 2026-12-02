@@ -10,5 +10,5 @@ sources:
 - kind: pypi
   name: snowballstemmer
   ref:
-    sha256sum: e07bbc54a0d798fe6010a12398422e62a8bfbba95c394fd0956ef58cb4d3e260
-    suffix: 43/f8/0a71edf031f03c40db17503cb8ca78a69a171254e568e7db241b0ab57ea1/snowballstemmer-3.1.1.tar.gz
+    sha256sum: 9fb598dd17dafe7b3679605b40aa54452dc5fad2fb67c860fffef05f67867fe7
+    suffix: d3/f5/04e7d0d3e5a8c4cb340e79379b84660ef9e68d080d786e56bbfe8a4a9eac/snowballstemmer-3.2.1.tar.gz
