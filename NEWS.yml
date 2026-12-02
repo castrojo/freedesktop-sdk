@@ -1,3 +1,33 @@
+Version: freedesktop-sdk-26.08.6
+Date: '2026-12-02'
+Description: |-
+  Changes in freedesktop-sdk-26.08.6
+   * Revert "Merge branch 'aedan/release-script' into 'release/26.08'"
+   * Freeze utf8cpp.bst for ABI break
+   * Freeze pipewire-base.bst for ABI break
+   * mesa: stop disabling gles1
+   * Update sdl3-image to release-3.4.10-0
+   * Update ccache to v4.14.4-0
+   * Update ffmpeg to n8.1.4-0
+   * Update libgpg-error to libgpg-error-1.62-0
+   * Update buildbox to 1.4.33-0
+   * Update python3-docutils to 0.23.1
+   * Update noto-fonts to noto-monthly-release-2026.12.01-0
+   * Update sdl3-mixer to release-3.2.6-0
+   * Make lint jobs optional for RISC-V builds to fix scheduled pipelines
+   * Update python3-lxml to lxml-6.2.1-0
+   * Update gtk-doc to 1.37.1-0
+   * Update linux to v7.3.7-0
+   * Update reference-abi to freedesktop-sdk-26.08.5-0
+   * Update libwacom to libwacom-2.20.1-0
+   * Update grpc to v1.86.0-0
+   * Update python3-setuptools-rust to v1.14.0-0
+   * Update python3-lxml to lxml-6.2.0-0
+   * Update mutool to 1.28.7-0
+   * Update python3-filelock to 4.3.2-0
+   * Update python3-virtualenv to 21.15.14-0
+   * Bump container to 26.08.5
+---
 Version: freedesktop-sdk-26.08.5
 Date: '2026-11-30'
 Description: |-
