@@ -16,7 +16,7 @@ variables:
 
   # Docker Images
   DOCKER_REGISTRY: "registry.gitlab.com/freedesktop-sdk/infrastructure/freedesktop-sdk-docker-images"
-  DOCKER_IMAGE_ID: "0f04cd897c5fa299aba78b9f20f814fdb310def9"
+  DOCKER_IMAGE_ID: "fad9b5013a28aa390dea0e8afa5446c526a67229"
 
   # Generic variable for invoking buildstream
   BST: bst --colors
