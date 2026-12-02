@@ -29,4 +29,4 @@ sources:
   # This needs to be in sync with LLVM version
   track: v22.*.*
   url: github:KhronosGroup/SPIRV-LLVM-Translator.git
-  ref: v22.1.8-0-ga2c6155836cfb24e4d6a3fe704fb60122422e5b4
+  ref: v22.1.9-0-gf3291db5a751dabec804bfc002746c364acf6646
