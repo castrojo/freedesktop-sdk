@@ -1,0 +1,220 @@
+From 5c6004e758e0c80185ef2cee93ae5c10fa342a5b Mon Sep 17 00:00:00 2001
+From: Andrzej Ratajewski <andrzej.ratajewski@intel.com>
+Date: Fri, 13 Nov 2026 18:45:09 +0100
+Subject: [PATCH] Add headers for SPV_EXT_bfloat16_arithmetic extension (#604)
+
+* Add headers for SPV_INTEL_bfloat16_arithmetic extension
+
+Reserves capability enumerant BFloat16ArithmeticINTEL = 6226 for the
+SPV_INTEL_bfloat16_arithmetic extension. The capability allows OpTypeFloat
+with the BFloat16KHR encoding to be used with the SPIR-V arithmetic and
+relational instructions; it requires BFloat16TypeKHR (SPV_KHR_bfloat16).
+
+Spec:
+https://github.com/intel/llvm/blob/sycl/sycl/doc/design/spirv-extensions/SPV_INTEL_bfloat16_arithmetic.asciidoc
+
+Numeric value matches the long-standing reservation already used by the
+SPIRV-LLVM-Translator's internal header
+(lib/SPIRV/libSPIRV/spirv_internal.hpp).
+
+* Switch bfloat16 arithmetic extension from INTEL to EXT
+
+Renames capability BFloat16ArithmeticINTEL to BFloat16ArithmeticEXT and
+the extension SPV_INTEL_bfloat16_arithmetic to SPV_EXT_bfloat16_arithmetic.
+The enumerant value 6226, the BFloat16TypeKHR dependency and the
+provisional status are unchanged.
+
+The vendor-specific proposal has been superseded by a cross-vendor EXT
+extension:
+https://github.com/KhronosGroup/SPIRV-Registry/pull/444
+
+* Add BFloat16ArithmeticEXT to the generated Java header
+
+The Java header org/khronos/spv/Spv.java was added after this branch was
+originally created, so the new capability was missing from it. Regenerated
+with tools/buildHeaders so that all generated headers match the grammar.
+
+* Drop provisional status from BFloat16ArithmeticEXT
+
+The SPV_EXT_bfloat16_arithmetic spec has been under review long enough
+that the capability doesn't need the provisional flag. The flag doesn't
+affect any generated header, only the grammar.
+---
+ include/spirv/unified1/org/khronos/spv/Spv.java | 1 +
+ include/spirv/unified1/spirv.bf                 | 1 +
+ include/spirv/unified1/spirv.core.grammar.json  | 7 +++++++
+ include/spirv/unified1/spirv.cs                 | 1 +
+ include/spirv/unified1/spirv.h                  | 2 ++
+ include/spirv/unified1/spirv.hpp                | 2 ++
+ include/spirv/unified1/spirv.hpp11              | 2 ++
+ include/spirv/unified1/spirv.json               | 1 +
+ include/spirv/unified1/spirv.lua                | 1 +
+ include/spirv/unified1/spirv.py                 | 1 +
+ include/spirv/unified1/spv.d                    | 1 +
+ 11 files changed, 20 insertions(+)
+
+diff --git a/include/spirv/unified1/org/khronos/spv/Spv.java b/include/spirv/unified1/org/khronos/spv/Spv.java
+index 427bb3c..870af88 100644
+--- a/include/spirv/unified1/org/khronos/spv/Spv.java
++++ b/include/spirv/unified1/org/khronos/spv/Spv.java
+@@ -1633,6 +1633,7 @@ public class Spv {
+         GlobalVariableFPGADecorationsINTEL(6189),
+         SubgroupBitcastShuffleINTEL(6207),
+         SubgroupBufferPrefetchINTEL(6220),
++        BFloat16ArithmeticEXT(6226),
+         Subgroup2DBlockIOINTEL(6228),
+         Subgroup2DBlockTransformINTEL(6229),
+         Subgroup2DBlockTransposeINTEL(6230),
+diff --git a/include/spirv/unified1/spirv.bf b/include/spirv/unified1/spirv.bf
+index b9e43b6..fc6f45f 100644
+--- a/include/spirv/unified1/spirv.bf
++++ b/include/spirv/unified1/spirv.bf
+@@ -1452,6 +1452,7 @@ namespace Spv
+             GlobalVariableFPGADecorationsINTEL = 6189,
+             SubgroupBitcastShuffleINTEL = 6207,
+             SubgroupBufferPrefetchINTEL = 6220,
++            BFloat16ArithmeticEXT = 6226,
+             Subgroup2DBlockIOINTEL = 6228,
+             Subgroup2DBlockTransformINTEL = 6229,
+             Subgroup2DBlockTransposeINTEL = 6230,
+diff --git a/include/spirv/unified1/spirv.core.grammar.json b/include/spirv/unified1/spirv.core.grammar.json
+index e887420..5e76583 100644
+--- a/include/spirv/unified1/spirv.core.grammar.json
++++ b/include/spirv/unified1/spirv.core.grammar.json
+@@ -18884,6 +18884,13 @@
+           "extensions": [ "SPV_INTEL_subgroup_buffer_prefetch" ],
+           "version" : "None"
+         },
++        {
++          "enumerant" : "BFloat16ArithmeticEXT",
++          "value" : 6226,
++          "capabilities" : [ "BFloat16TypeKHR" ],
++          "extensions" : [ "SPV_EXT_bfloat16_arithmetic" ],
++          "version" : "None"
++        },
+         {
+           "enumerant" : "Subgroup2DBlockIOINTEL",
+           "value" : 6228,
+diff --git a/include/spirv/unified1/spirv.cs b/include/spirv/unified1/spirv.cs
+index a66bc81..fd5f61d 100644
+--- a/include/spirv/unified1/spirv.cs
++++ b/include/spirv/unified1/spirv.cs
+@@ -1451,6 +1451,7 @@ namespace Spv
+             GlobalVariableFPGADecorationsINTEL = 6189,
+             SubgroupBitcastShuffleINTEL = 6207,
+             SubgroupBufferPrefetchINTEL = 6220,
++            BFloat16ArithmeticEXT = 6226,
+             Subgroup2DBlockIOINTEL = 6228,
+             Subgroup2DBlockTransformINTEL = 6229,
+             Subgroup2DBlockTransposeINTEL = 6230,
+diff --git a/include/spirv/unified1/spirv.h b/include/spirv/unified1/spirv.h
+index 9da3b71..462d1ee 100644
+--- a/include/spirv/unified1/spirv.h
++++ b/include/spirv/unified1/spirv.h
+@@ -1422,6 +1422,7 @@ typedef enum SpvCapability_ {
+     SpvCapabilityGlobalVariableFPGADecorationsINTEL = 6189,
+     SpvCapabilitySubgroupBitcastShuffleINTEL = 6207,
+     SpvCapabilitySubgroupBufferPrefetchINTEL = 6220,
++    SpvCapabilityBFloat16ArithmeticEXT = 6226,
+     SpvCapabilitySubgroup2DBlockIOINTEL = 6228,
+     SpvCapabilitySubgroup2DBlockTransformINTEL = 6229,
+     SpvCapabilitySubgroup2DBlockTransposeINTEL = 6230,
+@@ -4616,6 +4617,7 @@ inline const char* SpvCapabilityToString(SpvCapability value) {
+     case SpvCapabilityGlobalVariableFPGADecorationsALTERA: return "GlobalVariableFPGADecorationsALTERA";
+     case SpvCapabilitySubgroupBitcastShuffleINTEL: return "SubgroupBitcastShuffleINTEL";
+     case SpvCapabilitySubgroupBufferPrefetchINTEL: return "SubgroupBufferPrefetchINTEL";
++    case SpvCapabilityBFloat16ArithmeticEXT: return "BFloat16ArithmeticEXT";
+     case SpvCapabilitySubgroup2DBlockIOINTEL: return "Subgroup2DBlockIOINTEL";
+     case SpvCapabilitySubgroup2DBlockTransformINTEL: return "Subgroup2DBlockTransformINTEL";
+     case SpvCapabilitySubgroup2DBlockTransposeINTEL: return "Subgroup2DBlockTransposeINTEL";
+diff --git a/include/spirv/unified1/spirv.hpp b/include/spirv/unified1/spirv.hpp
+index 5b3ff43..f4c74c0 100644
+--- a/include/spirv/unified1/spirv.hpp
++++ b/include/spirv/unified1/spirv.hpp
+@@ -1418,6 +1418,7 @@ enum Capability {
+     CapabilityGlobalVariableFPGADecorationsINTEL = 6189,
+     CapabilitySubgroupBitcastShuffleINTEL = 6207,
+     CapabilitySubgroupBufferPrefetchINTEL = 6220,
++    CapabilityBFloat16ArithmeticEXT = 6226,
+     CapabilitySubgroup2DBlockIOINTEL = 6228,
+     CapabilitySubgroup2DBlockTransformINTEL = 6229,
+     CapabilitySubgroup2DBlockTransposeINTEL = 6230,
+@@ -4612,6 +4613,7 @@ inline const char* CapabilityToString(Capability value) {
+     case CapabilityGlobalVariableFPGADecorationsALTERA: return "GlobalVariableFPGADecorationsALTERA";
+     case CapabilitySubgroupBitcastShuffleINTEL: return "SubgroupBitcastShuffleINTEL";
+     case CapabilitySubgroupBufferPrefetchINTEL: return "SubgroupBufferPrefetchINTEL";
++    case CapabilityBFloat16ArithmeticEXT: return "BFloat16ArithmeticEXT";
+     case CapabilitySubgroup2DBlockIOINTEL: return "Subgroup2DBlockIOINTEL";
+     case CapabilitySubgroup2DBlockTransformINTEL: return "Subgroup2DBlockTransformINTEL";
+     case CapabilitySubgroup2DBlockTransposeINTEL: return "Subgroup2DBlockTransposeINTEL";
+diff --git a/include/spirv/unified1/spirv.hpp11 b/include/spirv/unified1/spirv.hpp11
+index ad4548a..6132c36 100644
+--- a/include/spirv/unified1/spirv.hpp11
++++ b/include/spirv/unified1/spirv.hpp11
+@@ -1418,6 +1418,7 @@ enum class Capability : unsigned {
+     GlobalVariableFPGADecorationsINTEL = 6189,
+     SubgroupBitcastShuffleINTEL = 6207,
+     SubgroupBufferPrefetchINTEL = 6220,
++    BFloat16ArithmeticEXT = 6226,
+     Subgroup2DBlockIOINTEL = 6228,
+     Subgroup2DBlockTransformINTEL = 6229,
+     Subgroup2DBlockTransposeINTEL = 6230,
+@@ -4612,6 +4613,7 @@ inline const char* CapabilityToString(Capability value) {
+     case Capability::GlobalVariableFPGADecorationsALTERA: return "GlobalVariableFPGADecorationsALTERA";
+     case Capability::SubgroupBitcastShuffleINTEL: return "SubgroupBitcastShuffleINTEL";
+     case Capability::SubgroupBufferPrefetchINTEL: return "SubgroupBufferPrefetchINTEL";
++    case Capability::BFloat16ArithmeticEXT: return "BFloat16ArithmeticEXT";
+     case Capability::Subgroup2DBlockIOINTEL: return "Subgroup2DBlockIOINTEL";
+     case Capability::Subgroup2DBlockTransformINTEL: return "Subgroup2DBlockTransformINTEL";
+     case Capability::Subgroup2DBlockTransposeINTEL: return "Subgroup2DBlockTransposeINTEL";
+diff --git a/include/spirv/unified1/spirv.json b/include/spirv/unified1/spirv.json
+index 42cedfb..9be80b9 100644
+--- a/include/spirv/unified1/spirv.json
++++ b/include/spirv/unified1/spirv.json
+@@ -1383,6 +1383,7 @@
+                     "GlobalVariableFPGADecorationsINTEL": 6189,
+                     "SubgroupBitcastShuffleINTEL": 6207,
+                     "SubgroupBufferPrefetchINTEL": 6220,
++                    "BFloat16ArithmeticEXT": 6226,
+                     "Subgroup2DBlockIOINTEL": 6228,
+                     "Subgroup2DBlockTransformINTEL": 6229,
+                     "Subgroup2DBlockTransposeINTEL": 6230,
+diff --git a/include/spirv/unified1/spirv.lua b/include/spirv/unified1/spirv.lua
+index 4406a1f..5eccfe5 100644
+--- a/include/spirv/unified1/spirv.lua
++++ b/include/spirv/unified1/spirv.lua
+@@ -1409,6 +1409,7 @@ spv = {
+         GlobalVariableFPGADecorationsINTEL = 6189,
+         SubgroupBitcastShuffleINTEL = 6207,
+         SubgroupBufferPrefetchINTEL = 6220,
++        BFloat16ArithmeticEXT = 6226,
+         Subgroup2DBlockIOINTEL = 6228,
+         Subgroup2DBlockTransformINTEL = 6229,
+         Subgroup2DBlockTransposeINTEL = 6230,
+diff --git a/include/spirv/unified1/spirv.py b/include/spirv/unified1/spirv.py
+index 3dbb44f..3dd9e34 100644
+--- a/include/spirv/unified1/spirv.py
++++ b/include/spirv/unified1/spirv.py
+@@ -1380,6 +1380,7 @@ spv = {
+         'GlobalVariableFPGADecorationsINTEL' : 6189,
+         'SubgroupBitcastShuffleINTEL' : 6207,
+         'SubgroupBufferPrefetchINTEL' : 6220,
++        'BFloat16ArithmeticEXT' : 6226,
+         'Subgroup2DBlockIOINTEL' : 6228,
+         'Subgroup2DBlockTransformINTEL' : 6229,
+         'Subgroup2DBlockTransposeINTEL' : 6230,
+diff --git a/include/spirv/unified1/spv.d b/include/spirv/unified1/spv.d
+index 0ea3da7..cfa4715 100644
+--- a/include/spirv/unified1/spv.d
++++ b/include/spirv/unified1/spv.d
+@@ -1454,6 +1454,7 @@ enum Capability : uint
+     GlobalVariableFPGADecorationsINTEL = 6189,
+     SubgroupBitcastShuffleINTEL = 6207,
+     SubgroupBufferPrefetchINTEL = 6220,
++    BFloat16ArithmeticEXT = 6226,
+     Subgroup2DBlockIOINTEL = 6228,
+     Subgroup2DBlockTransformINTEL = 6229,
+     Subgroup2DBlockTransposeINTEL = 6230,
+-- 
+2.53.0
+
