@@ -109,19 +109,20 @@ def main(args):
         "description": get_release_description(args.release_tag),
         "assets": {"links": get_release_assets(args.release_tag, args.project_id)},
     }
+    print(f"Dry run of creating a release for {args.release_tag}")
+    print("The release will be created with the following information:")
+    print("==========name==============")
+    print(release_data["name"])
+    print("==========description==============")
+    print(release_data["description"])
+    print("============assets=================")
+    pprint.pp(release_data["assets"])
 
     if not args.actually_create_release:
-        print(f"Dry run of creating a release for {args.release_tag}")
-        print("The release would have been created with the following information:")
-        print("==========name==============")
-        print(release_data["name"])
-        print("==========description==============")
-        print(release_data["description"])
-        print("============assets=================")
-        pprint.pp(release_data["assets"])
         sys.exit(0)
-
+    print("Creating Release")
     project.releases.create(release_data)
+    print("Complete")
 
 
 if __name__ == "__main__":
