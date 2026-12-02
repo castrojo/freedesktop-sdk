@@ -16,38 +16,38 @@ sources:
 - kind: git_repo
   url: github:pyca/cryptography.git
   track: '*.*.*'
-  ref: 50.0.2-0-g4dda5c7fe4ae71b8925f2551910a0ef959df9c7a
+  ref: 51.0.0-0-gc7eee4a82e8aaa7d835b894b3e0122d154a4254b
 - kind: cargo2
   cargo-lock: Cargo.lock
   ref:
   - kind: registry
     name: asn1
-    version: 0.24.1
-    sha: c9795210620c0cb3f9a7ce4f882808c38e1ef7b347c90591dceae0886e031fb1
+    version: 0.25.1
+    sha: c8c471698abfbafd1307fa726d63fad5a01c4c44328fb35ae5e7f9d1d0b0713a
   - kind: registry
     name: asn1_derive
-    version: 0.24.1
-    sha: 909e307f1cc32bb8bccbd98f446e6d1bf03fa30f7b53a4337da7181ad30fa11a
+    version: 0.25.1
+    sha: 80e0938b96e7b7a78214c6367ade497f507b157cd45df7ed384a5afc795272c1
   - kind: registry
     name: base64
-    version: 0.23.0
-    sha: b25655df2c3cdd83c5e5b293b88acd880332b2ddadd7c30ac43144fdc0033da9
+    version: 0.23.1
+    sha: ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5
   - kind: registry
     name: bitflags
-    version: 2.13.1
-    sha: b588b76d00fde79687d7646a9b5bdf3cc0f655e0bbd080335a95d7e96f3587da
+    version: 2.13.2
+    sha: 3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06
   - kind: registry
     name: cc
-    version: 1.4.0
-    sha: 5add81bb678e6cb321aff7fa0dc7689ad82b112dbc032cea19f91d6b8e3582b9
+    version: 1.12.0
+    sha: 95e45cf2980b2d467be49a9ed942c9179b701063a7ca3d037de7ee9bd67f8d66
   - kind: registry
     name: cfg-if
-    version: 1.0.4
-    sha: 9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801
+    version: 1.0.5
+    sha: 4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600
   - kind: registry
     name: find-msvc-tools
-    version: 0.1.9
-    sha: 5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582
+    version: 0.1.16
+    sha: 3e44f110d1777dc6559a51e7d45083945ded4f1bf3305494350f693b6d20b9c8
   - kind: registry
     name: foreign-types
     version: 0.3.2
@@ -62,64 +62,64 @@ sources:
     sha: 2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea
   - kind: registry
     name: itoa
-    version: 1.0.18
-    sha: 8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682
+    version: 1.0.19
+    sha: 3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4
   - kind: registry
     name: libc
-    version: 0.2.189
-    sha: 3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2
+    version: 0.2.191
+    sha: 65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a
   - kind: registry
     name: once_cell
     version: 1.21.4
     sha: 9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50
   - kind: registry
     name: openssl
-    version: 0.10.81
-    sha: 77823a27f0babb03091cb9ed9ef80af3b39dbc82f97e8fa530374b7dafd87a45
+    version: 0.10.82
+    sha: 4de8111e94a56adca7ebfe6c365b6d42f99deb69b74b6becacd4204e2f193aa2
   - kind: registry
     name: openssl-macros
     version: 0.1.1
     sha: a948666b637a0f465e8564c73e89d4dde00d72d4d473cc972f390fc3dcee7d9c
   - kind: registry
     name: openssl-sys
-    version: 0.9.117
-    sha: b47e7e6bb2c38cd930d25a23b40fa52e068c10e85f3e03a7f5ba5aaca5713695
+    version: 0.9.118
+    sha: 19c413d6ec9ebaf5e1c829d355cb3e9f783778d700f135be0921d52fce3c60ae
   - kind: registry
     name: pem
     version: 4.0.0
     sha: d354a98a3d1251555de99e8fdd8afda05573c31b82f59063a7b0a29b5527f120
   - kind: registry
     name: pkg-config
-    version: 0.3.33
-    sha: 19f132c84eca552bf34cab8ec81f1c1dcc229b811638f9d283dceabe58c5569e
+    version: 0.3.34
+    sha: f6b464fbc74e149a392436b17d523f769e057cb6877f6a5c4618bc6f11800548
   - kind: registry
     name: portable-atomic
-    version: 1.14.0
-    sha: 3d20d5497ef88037a52ff98267d066e7f11fcc5e99bbfbd58a42336193aacec3
+    version: 1.15.0
+    sha: 05c8b63e8d9609db387f0324918f81d68fe27748f084ef092fb35954d0539a85
   - kind: registry
     name: proc-macro2
     version: 1.0.107
     sha: 985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9
   - kind: registry
     name: pyo3
-    version: 0.29.2
-    sha: 4688ddedf473e32662b9b067670129a8afb8c18e351482c70d62ba4a88171e8b
+    version: 0.30.1
+    sha: 229ca13b8a15bb0d1487b81ab975bfcd97513416499a8312011b6036e42e0de4
   - kind: registry
     name: pyo3-build-config
-    version: 0.29.2
-    sha: f41027e41b4bd03f6e60f9f417fe24a6341a6bb744edd62b6f709f2a52ea30e9
+    version: 0.30.1
+    sha: 70130e2b6dd1ee589a8788026a429561ca5c40fa7a2fa7914c2282eddae24700
   - kind: registry
     name: pyo3-ffi
-    version: 0.29.2
-    sha: e591a95526fead067432c3b3a33fc74770b87b1e04e73671090d9c2055a2b327
+    version: 0.30.1
+    sha: 5e7ff73c555c286d212d4ce7e5fbda845a973c4f61bd5f160f5f2c3c2a04d1c4
   - kind: registry
     name: pyo3-macros
-    version: 0.29.2
-    sha: 73225868fc1cd84eef2c3c230ddb91273bf1de46aeb8a4248da76d32a0924a1c
+    version: 0.30.1
+    sha: c46d2e5862c7bb8207e3b639f713dda3c499933444784154c11d013c5a691b60
   - kind: registry
     name: pyo3-macros-backend
-    version: 0.29.2
-    sha: 571575aa3749fa6216757dd47d2a3e7ef360f329a40f0666a9fbd14889024952
+    version: 0.30.1
+    sha: 38b89f066f2ae72a2aef52d1537ca2fcd104440ebfadee06e97aa90738a25b9b
   - kind: registry
     name: quote
     version: 1.0.47
@@ -137,13 +137,17 @@ sources:
     version: 2.0.119
     sha: 872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297
   - kind: registry
+    name: syn
+    version: 3.0.10
+    sha: 4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79
+  - kind: registry
     name: target-lexicon
-    version: 0.13.5
-    sha: adb6935a6f5c20170eeceb1a3835a49e12e19d792f6dd344ccc76a985ca5a6ca
+    version: 0.13.6
+    sha: 8c447be3a2abfa84b2d91680c56600bd6b2873866de27b36ec911be705e291da
   - kind: registry
     name: unicode-ident
-    version: 1.0.24
-    sha: e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75
+    version: 1.0.27
+    sha: a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563
   - kind: registry
     name: vcpkg
     version: 0.2.15
