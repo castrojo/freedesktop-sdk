@@ -86,7 +86,7 @@ config:
 
 sources:
 - kind: git_repo
-  url: git_https:bitbucket.org/multicoreware/x265_git.git
+  url: github:Multicorewareinc/x265.git
   track: '*.*'
   exclude:
   - "*rc*"
