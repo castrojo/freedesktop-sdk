@@ -524,6 +524,10 @@ spdx_sbom_report:
     UPLOAD_TARBALL: "sbom-reports_${ARCH}_${SBOM_TAG}.tar.xz"
   script:
     - make generate-all-spdx
+    - |
+      if [ "${CI_PIPELINE_SOURCE}" = "merge_request_event" ]; then
+        exit 0
+      fi
     - PACKAGE_VERSION="${CI_COMMIT_TAG:-$CI_COMMIT_SHA}"
     - PACKAGE_NAME="sbom-reports-${CI_COMMIT_BRANCH:-$CI_COMMIT_TAG}"
     - PACKAGE_NAME="${PACKAGE_NAME//\//-}"
@@ -546,6 +550,9 @@ spdx_sbom_report:
       when: never
     - if: '$CI_COMMIT_REF_PROTECTED == "true"'
     - if: '$CI_COMMIT_TAG'
+    - if: '$CI_PIPELINE_SOURCE == "web" && $CI_COMMIT_BRANCH == "aleixpol/spdxqs"'
+    # Temporary coverage for the SBOM scoring merge request.
+    - if: &sbom_scoring_mr '$CI_PIPELINE_SOURCE == "merge_request_event" && $CI_MERGE_REQUEST_IID == "36401"'
   needs: []
 
 # Ensure that all artifacts are in the cache for the Buildstream sbom license job
@@ -561,6 +568,7 @@ build_spdx_artifacts:
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULE_TASK == "weekly" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
     - if: '$CI_COMMIT_TAG'
+    - if: *sbom_scoring_mr
 
 spdx_sbom_report_licenses:
   stage: finish-publish
@@ -573,6 +581,7 @@ spdx_sbom_report_licenses:
   rules:
   - if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULE_TASK == "weekly" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
   - if: '$CI_COMMIT_TAG'
+  - if: *sbom_scoring_mr
   needs:
       - build_spdx_artifacts
 
@@ -597,7 +606,15 @@ spdx_sbom_report_licenses:
 
 spdx_sbom_score:
   extends: .spdx_sbom_score
-  rules: !reference [spdx_sbom_report, rules]
+  rules:
+    - &sbom_scoring_mr_manual
+      if: *sbom_scoring_mr
+      when: manual
+      allow_failure: true
+    - if: '$CI_PIPELINE_SOURCE == "web" && $CI_COMMIT_BRANCH == "aleixpol/spdxqs"'
+      when: manual
+      allow_failure: true
+    - !reference [spdx_sbom_report, rules]
   needs:
     - job: spdx_sbom_report
       parallel:
@@ -606,7 +623,9 @@ spdx_sbom_score:
 
 spdx_sbom_score_licenses:
   extends: .spdx_sbom_score
-  rules: !reference [spdx_sbom_report_licenses, rules]
+  rules:
+    - *sbom_scoring_mr_manual
+    - !reference [spdx_sbom_report_licenses, rules]
   needs:
     - job: spdx_sbom_report_licenses
       parallel:
