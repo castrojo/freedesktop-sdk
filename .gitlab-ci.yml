@@ -533,6 +533,10 @@ spdx_sbom_report:
     UPLOAD_TARBALL: "sbom-reports_${ARCH}_${SBOM_TAG}.tar.xz"
   script:
     - make generate-all-spdx
+    - |
+      if [ "${CI_PIPELINE_SOURCE}" = "merge_request_event" ]; then
+        exit 0
+      fi
     - PACKAGE_VERSION="${CI_COMMIT_TAG:-$CI_COMMIT_SHA}"
     - PACKAGE_NAME="sbom-reports-${CI_COMMIT_BRANCH:-$CI_COMMIT_TAG}"
     - PACKAGE_NAME="${PACKAGE_NAME//\//-}"
@@ -555,6 +559,7 @@ spdx_sbom_report:
       when: never
     - if: '$CI_COMMIT_REF_PROTECTED == "true"'
     - if: '$CI_COMMIT_TAG'
+    - if: &sbom_mr '$CI_PIPELINE_SOURCE == "merge_request_event" && $CI_MERGE_REQUEST_LABELS =~ /(^|,)sbom(,|$)/'
   needs: []
 
 # Ensure that all artifacts are in the cache for the Buildstream sbom license job
@@ -570,6 +575,7 @@ build_spdx_artifacts:
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULE_TASK == "weekly" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
     - if: '$CI_COMMIT_TAG'
+    - if: *sbom_mr
 
 spdx_sbom_report_licenses:
   stage: finish-publish
@@ -582,6 +588,7 @@ spdx_sbom_report_licenses:
   rules:
   - if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULE_TASK == "weekly" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
   - if: '$CI_COMMIT_TAG'
+  - if: *sbom_mr
   needs:
       - build_spdx_artifacts
 

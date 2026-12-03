@@ -144,6 +144,10 @@ blocked or frozen for a future release, a maintainer will message to check if an
 blocking the MR or if any assistance is needed, if there is no response or it is deemed to be no
 longer required, then the MR will be *closed*.
 
+### Generate SBOM reports for a merge request
+
+If your merge request is meant to affect sbom in a considerable way, you may add the label "sbom" to your merge request. This will enable the pipelines to include SBOM generation to ensure it changes things as intended.
+
 ## Request developer access to the freedesktop-sdk repo
 If you become a regular contributor, you can request developer access to push branches directly to the main repository instead of working from a fork. This has the added benefit of allowing you to use our CI, which is equipped with runners for aarch64, armv7, i686 and x86_64 architectures.
 
