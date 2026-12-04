@@ -228,6 +228,15 @@ check_mirrors:
   rules:
   - if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULE_TASK == "daily"'
 
+prune_releases:
+  stage: update
+  variables:
+    GIT_SUBMODULE_STRATEGY: none
+  script:
+    - flat-manager-client prune "$RELEASES_SERVER_ADDRESS" "$RELEASE_CHANNEL"
+  rules:
+  - if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULE_TASK == "weekly"'
+
 .flatpak_template:
   stage: flatpak
   script:
