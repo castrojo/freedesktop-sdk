@@ -16,4 +16,4 @@ sources:
   exclude:
   - '*beta*'
   - '*rc*'
-  ref: v1.3.7-0-g7ea080d8635bc85487e232ec178701c6864151c9
+  ref: v1.3.8-0-gbb1aed011edfd8f39b630b6d4fce5b816feda6e6
