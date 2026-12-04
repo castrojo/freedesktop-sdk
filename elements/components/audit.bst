@@ -41,7 +41,7 @@ sources:
   track: v*.*
   exclude:
   - "*b*"
-  ref: v4.2.1-0-g00659601cc23dc243bb0f451977636ff77fcf80f
+  ref: v4.2.2-0-g6926b5ae987e6d2c8873b3e0fe55496db3eea98c
 - kind: local
   path: files/audit/tmpfiles-audit.conf
   directory: freedesktop-sdk
