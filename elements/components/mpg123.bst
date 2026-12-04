@@ -35,5 +35,5 @@ sources:
   project-id: 12413
   url: tar_https:www.mpg123.de/download/mpg123-{version}.tar.bz2
   ref:
-    version: 1.33.7
-    sha256sum: 31d0e35a4ca567ec9b5ebda6c3062bb4435d6d3eacd6ef0d95cadd7854dc03ee
+    version: 1.34.1
+    sha256sum: e96ff1978a60511fa2e23c06bcd056d81f57e2a11de7d3dcbbaca71975fcb0ad
