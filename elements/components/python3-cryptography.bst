@@ -19,7 +19,7 @@ sources:
 - kind: git_repo
   url: github:pyca/cryptography.git
   track: '*.*.*'
-  ref: 51.0.0-0-gc7eee4a82e8aaa7d835b894b3e0122d154a4254b
+  ref: 51.0.1-0-g0221b028c126b682abadbc37f56f6ca2a2a453f3
 - kind: cargo2
   cargo-lock: Cargo.lock
   ref:
