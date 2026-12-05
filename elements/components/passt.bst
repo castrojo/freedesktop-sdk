@@ -19,5 +19,5 @@ sources:
 - kind: git_repo
   url: fdsdk_mirror:passt/passt.git
   track: '*_*_*.*'
-  ref: 2026_10_02.cba3570-0-gcba357068dc586e7540971eb40bb56c5e62c4de1
+  ref: 2026_12_04.a39d958-0-ga39d958da8eb1ca6b582648f328408623f0a04e4
   version-guess-pattern: '(\d+)_(\d+)_(\d+)'
