@@ -41,4 +41,4 @@ sources:
 - kind: git_repo
   url: github:libsdl-org/SDL_mixer.git
   track: release-*
-  ref: release-3.2.4-0-g72a81869b45e249e8e67102db4e98dd2441f05a1
+  ref: release-3.2.6-0-g53390b72d605efddbd7385e6fcfcef592e9d82c0
