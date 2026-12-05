@@ -70,4 +70,4 @@ sources:
 - kind: git_repo
   url: github:linux-pam/linux-pam.git
   track: v*
-  ref: v1.7.3-0-g28fce1fd55b003fec90f34e5bc785e9439b216f2
+  ref: v1.7.4-0-ga9eba8dc365abcf52e747240a67c280cf7050bfd
