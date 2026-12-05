@@ -49,4 +49,4 @@ sources:
 - kind: git_repo
   url: github:libsdl-org/SDL.git
   track: release-*
-  ref: release-3.4.20-0-gf00dc919ca35b9756316e86c4777392de442f9b2
+  ref: release-3.4.22-0-g4efb4a0d95e8187a77f2574d197e6843e483c5bf
