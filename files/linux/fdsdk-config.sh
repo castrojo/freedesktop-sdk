@@ -2045,6 +2045,11 @@ module HID_RMI
 # Touchscreen for OnePlus 6
 module RMI4_I2C
 module RMI4_SMB
+module RMI4_SPI
+enable RMI4_F1A
+enable RMI4_F21
+enable RMI4_F34
+enable RMI4_F54
 enable RMI4_F55
 module HID_ROCCAT
 module HID_SAITEK
