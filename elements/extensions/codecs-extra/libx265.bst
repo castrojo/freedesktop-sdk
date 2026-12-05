@@ -90,6 +90,6 @@ sources:
   track: '*.*'
   exclude:
   - "*rc*"
-  ref: 4.2-0-ge444744c03978c1fb4e037168967020cf2648427
+  ref: 4.3-0-ge9b88125dc21393b3fd8d68e98083bdfb89778a8
 - kind: patch
   path: patches/libx265/cstdint.patch
