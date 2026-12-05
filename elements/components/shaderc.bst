@@ -61,6 +61,6 @@ sources:
 - kind: git_repo
   url: github:google/shaderc.git
   track: v*
-  ref: v2026.4-0-gb64fd42c4a2a9d501c47aca5d3571f7673a5e9cc
+  ref: v2026.5-0-ga990be083b48bd2357fe0c2db553ca92ac125494
 - kind: patch
   path: patches/shaderc/what-a-mess.patch
