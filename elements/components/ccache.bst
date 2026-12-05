@@ -26,4 +26,4 @@ sources:
 - kind: git_repo
   url: github:ccache/ccache.git
   track: v*
-  ref: v4.14.3-0-g16464deae5188f8ef333cc693c58b63ee884e43e
+  ref: v4.14.4-0-ge85c3432d7f3bed7a8da6646ca11bd7e3853c5ba
