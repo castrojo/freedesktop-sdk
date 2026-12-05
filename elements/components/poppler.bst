@@ -39,4 +39,4 @@ sources:
 - kind: git_repo
   url: freedesktop:poppler/poppler.git
   track: poppler-*
-  ref: poppler-26.11.0-0-g82301134e41c86b4d65f652020c0059081211f38
+  ref: poppler-26.12.0-0-g68d8cab99a4445b8064c406fef16457b79f1e4ff
