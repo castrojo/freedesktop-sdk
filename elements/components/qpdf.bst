@@ -15,4 +15,4 @@ sources:
   track: v*
   exclude:
   - "vcpkg*"
-  ref: v12.4.2-0-g4eba95899886e851cc41d76886483b347612f2a8
+  ref: v12.4.3-0-gef1d5e746fff340928cbc8ee4dffe82074abbbc7
