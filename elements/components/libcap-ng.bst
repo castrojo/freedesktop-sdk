@@ -21,4 +21,4 @@ sources:
 - kind: git_repo
   url: github:stevegrubb/libcap-ng.git
   track: v*
-  ref: v0.9.6-0-gc382c641ca5730442289c09d3c3d30cc2c8635a9
+  ref: v1.0-0-g442be80d643ba0cb5f8d43b4588621440cc248cd

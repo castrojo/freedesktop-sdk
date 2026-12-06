@@ -35,4 +35,4 @@ sources:
 - kind: git_repo
   url: github:libsdl-org/SDL_image.git
   track: release-*
-  ref: release-3.4.8-0-g0891fc30428b518e7d018677bd6fa95c1a50f4c6
+  ref: release-3.4.10-0-g9c8724d8d375b5576571ab1da7dd4ae384406308
