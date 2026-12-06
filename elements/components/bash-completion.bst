@@ -10,4 +10,4 @@ sources:
 - kind: git_repo
   url: github:scop/bash-completion.git
   track: '*.*'
-  ref: 2.18.0-0-gb80d38cce5645fb98acd4eba857843fdf66be570
+  ref: 2.19.0-0-g11a2d8beb411b65f2137b5ee204ede8a756292c7
