@@ -42,5 +42,5 @@ public:
 sources:
 - kind: git_repo
   url: gnome:pango.git
-  track: '*.*.*'
+  track: '1.58.*'
   ref: 1.58.2-0-gd360f14004e4a4824f2352f6e2722016f9a51dd6
