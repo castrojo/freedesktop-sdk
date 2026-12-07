@@ -23,4 +23,4 @@ sources:
 - kind: git_repo
   url: github:LudovicRousseau/PCSC.git
   track: '*.*.*'
-  ref: 2.5.4-0-ga9848cc4f119903f338fb3231c030640d7ca8932
+  ref: 2.5.5-0-gef322f6dd1483e4596fc8fc994a06ade55e7fb8b
