@@ -25,4 +25,4 @@ sources:
 - kind: git_repo
   url: github:libical/libical.git
   track: v*
-  ref: v4.0.8-0-gdb6945e79fc39e6b14c1f8450130ba18c6a1ae91
+  ref: v4.0.9-0-g5eb029ec372abf567babddda1ed2ae1d53894465
