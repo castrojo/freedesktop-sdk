@@ -288,11 +288,11 @@ before_script:
 #   rules:
 #   - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
 
-# .builder-x86_64:
-#   tags:
-#     - x86_64
-#   variables:
-#     ARCH: x86_64
+.builder-x86_64:
+  tags:
+    - x86_64
+  variables:
+    ARCH: x86_64
 
 # .builder-i686:
 #   tags:
@@ -397,14 +397,22 @@ before_script:
 #   rules:
 #   - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
 
-bootc_vm_aarch64:
-  extends:
-    - .builder-aarch64
+.bootc_vm:
   stage: vm
   script:
     - make test-bootc
   rules:
     - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+
+bootc_vm_x86_64:
+  extends:
+    - .bootc_vm
+    - .builder-x86_64
+
+bootc_vm_aarch64:
+  extends:
+    - .bootc_vm
+    - .builder-aarch64
 
 # desktop_systemd_vm_aarch64:
 #   extends:
