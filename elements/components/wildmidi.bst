@@ -26,4 +26,4 @@ sources:
 - kind: git_repo
   url: github:Mindwerks/wildmidi.git
   track: wildmidi-*
-  ref: wildmidi-0.5.1-0-ga310ffe4cfe7ee7089272f527380044843bcd42e
+  ref: wildmidi-0.5.1-0-g47433e9326583e99f6ec7d51f07c919e173f5765
