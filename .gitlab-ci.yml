@@ -35,6 +35,16 @@ include:
     inputs:
       read_token: $FDSDK_REPO_READ_TOKEN
       image: "${DOCKER_REGISTRY}/bst2:${DOCKER_IMAGE_ID}"
+  - component: gitlab.com/aedan.mchale/bst-gantt/bst-gantt@v0.1.1
+    inputs:
+      read_token: $FDSDK_REPO_READ_TOKEN
+      image: "${DOCKER_REGISTRY}/bst2:${DOCKER_IMAGE_ID}"
+
+# bst-gantt runs with GIT_STRATEGY: none, so the project-wide before_script
+# and after_script (which need a checkout) cannot run there.
+bst-gantt:
+  before_script: []
+  after_script: []
 
 default:
   image: "${DOCKER_REGISTRY}/bst2:${DOCKER_IMAGE_ID}"
