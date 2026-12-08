@@ -1,0 +1,12 @@
+# l for local
+image-version: 'l.1'
+image-name: freedesktopos
+image-id: org.freedesktop.os
+filesystem-time: 1321009871
+# These will get replaced in CI
+# We should also set them for local builds, but that's for later
+# git rev-parse --long HEAD
+commit: 'unknown'
+# git show -s --format=%ci HEAD
+commit-date-pretty: 'unknown'
+

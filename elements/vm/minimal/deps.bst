@@ -1,6 +1,9 @@
 # SPDX-FileCopyrightText: Freedesktop-SDK Developers
 # SPDX-License-Identifier: MIT
 
+description: |
+  This stack element defines all the elements that are added to the filesystem.
+
 kind: stack
 
 depends:
@@ -25,6 +28,7 @@ depends:
 - vm/config/resolved.bst
 - vm/config/systemd-homed-firstboot.bst
 - vm/config/useradd-default.bst
+- vm/repart-config.bst
 
 (?):
 - ("firmware" in minimal_vm):
