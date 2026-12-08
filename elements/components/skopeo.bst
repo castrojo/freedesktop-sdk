@@ -30,7 +30,7 @@ sources:
 - kind: git_repo
   url: github:containers/skopeo.git
   directory: src/github.com/containers/skopeo
-  track: v*
+  track: 'v1.24.*'
   exclude:
   - "*rc*"
-  ref: v1.23.0-0-g9645b282ca2d8792235db5a3e142ea9ae2f0c63b
+  ref: v1.24.1-0-g77f3d92f861271c7cb9175afcf876017bcae9202
