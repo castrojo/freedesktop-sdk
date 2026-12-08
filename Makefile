@@ -310,6 +310,7 @@ ${SPDX_SBOM_DIR}:
 
 ${SPDX_SBOM_DIR}/%.spdx.json: ${SPDX_SBOM_DIR} freedesktop-sdk.vex.json
 	@echo -e "\nCreating $@ report"
+	pip install --break-system-packages buildstream_sbom-1.3.dev15+g54aebdad3-py3-none-any.whl
 	BST=bst $(BST_SBOM) $(SPDX_SBOM_COMMON_ARGS) \
 		$(SPDX_SBOM_WITH_LICENSE_ARGS) \
 		$(SPDX_SBOM_WITH_VULN_ARGS) \
