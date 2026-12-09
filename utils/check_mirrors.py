@@ -74,7 +74,7 @@ PROJECT_ROOT = Path(__file__).parent.parent
 MIRRORS = yaml.load(
     (PROJECT_ROOT / "include" / "_private" / "mirrors.yml").read_text()
 )["mirrors"]
-MIRRORS = {x["name"]: x["aliases"] for x in MIRRORS}
+MIRRORS = {x["name"]: x["config"] if "config" in x else x["aliases"] for x in MIRRORS}
 
 
 @dataclass
@@ -313,8 +313,12 @@ def check_file_exists(project, file_path: str, ref: str = "master") -> bool:
 def resolve_mirror(alias) -> tuple[Literal["file", "git"], str]:
     if alias in MIRRORS["freedesktop-sdk-git-mirrors"]:
         return "git", MIRRORS["freedesktop-sdk-git-mirrors"][alias][0]
-    elif alias in MIRRORS["freedesktop-sdk-raw-file-mirrors"]:
-        return "file", MIRRORS["freedesktop-sdk-raw-file-mirrors"][alias][0]
+    elif alias in MIRRORS["freedesktop-sdk-raw-file-mirrors"]["aliases"]:
+        return "file", MIRRORS["freedesktop-sdk-raw-file-mirrors"][
+            "url"
+        ] + "/" + MIRRORS["freedesktop-sdk-raw-file-mirrors"]["project"].replace(
+            "raw-files/", "raw-files/-/raw/master/"
+        ).replace("{alias}", alias)
     elif alias in MIRRORS["freedesktop-sdk"]:
         return "git", MIRRORS["freedesktop-sdk"][alias][0]
     raise TypeError(f"Unfound alias {alias}")

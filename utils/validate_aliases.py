@@ -24,7 +24,11 @@ parser.add_argument("mirrors", type=yaml_argument)
 
 def mirror_keys(mirrors):
     for item in mirrors["mirrors"]:
-        yield from item["aliases"]
+        match item.get("kind"):
+            case "gitlab_lfs_mirror":
+                yield from item["config"]["aliases"]
+            case _others:
+                yield from item["aliases"]
 
 
 def validate(aliases, mirrors):
