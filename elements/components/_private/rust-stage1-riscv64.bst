@@ -12,3 +12,5 @@ sources:
 - kind: tar
   url: tar_https:static.rust-lang.org/dist/rust-1.99.1-riscv64gc-unknown-linux-gnu.tar.xz
   ref: 88294018ee59ca9528cd273fe5d8148b8d3b04ad08f02adcd000983aa9773820
+  provenance:
+    source-repo: https://github.com/rust-lang/rust.git

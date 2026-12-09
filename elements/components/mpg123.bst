@@ -37,3 +37,5 @@ sources:
   ref:
     version: 1.34.1
     sha256sum: e96ff1978a60511fa2e23c06bcd056d81f57e2a11de7d3dcbbaca71975fcb0ad
+  provenance:
+    source-repo: https://www.mpg123.de/trunk/.git

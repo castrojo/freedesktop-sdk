@@ -34,6 +34,8 @@ sources:
   ref:
     version: 4.0
     sha256sum: 3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb
+  provenance:
+    source-repo: https://sourceforge.net/projects/lame
 - kind: patch
   path: patches/lame/lame-4.0-pkgconfig-to-get-correct-libs.patch
 - kind: patch
