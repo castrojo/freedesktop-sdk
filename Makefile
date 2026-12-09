@@ -15,9 +15,9 @@ endif
 REPO=repo
 CHECKOUT_ROOT=runtimes
 VM_CHECKOUT_ROOT=checkout/$(ARCH)
-VM_ARTIFACT_FILESYSTEM?=vm/minimal/virt.bst
+VM_ARTIFACT_FILESYSTEM?=vm/minimal-gnu/virt.bst
 VM_ARTIFACT_BOOT?=vm/boot/virt.bst
-VM_ARTIFACT_IMAGE?=vm/minimal/efi.bst
+VM_ARTIFACT_IMAGE?=vm/minimal-gnu/efi.bst
 VM_MACHINE_ID?=
 RUNTIME_VERSION?=master
 QEMU_GRAPHICS?=-nographic
@@ -558,7 +558,7 @@ update-ostree: ostree-gpg ostree-config.yml files/vm/ostree-config/fdsdk.gpg
 	  --gpg-homedir=ostree-gpg			\
 	  --gpg-sign=$$(cat ostree-gpg/default-id)	\
 	  --collection-id=org.freedesktop.Sdk		\
-	  ostree-repo vm/minimal-ostree/repo.bst	\
+	  ostree-repo vm/minimal-gnu-ostree/repo.bst	\
 	  $(OSTREE_BRANCH)
 
 ostree-repo:
@@ -568,11 +568,11 @@ ostree-serve: ostree-repo
 	utils/run-local-repo.sh
 
 build-ostree-vm: files/vm/ostree-config/fdsdk.gpg ostree-config.yml
-	$(BST) build vm/minimal-ostree/image.bst
+	$(BST) build vm/minimal-gnu-ostree/image.bst
 
 $(VM_CHECKOUT_ROOT)/ostree-vm/disk.img: files/vm/ostree-config/fdsdk.gpg ostree-config.yml
-	$(BST) build vm/minimal-ostree/image.bst
-	$(BST) artifact checkout vm/minimal-ostree/image.bst --directory $(dir $@)
+	$(BST) build vm/minimal-gnu-ostree/image.bst
+	$(BST) artifact checkout vm/minimal-gnu-ostree/image.bst --directory $(dir $@)
 
 run-ostree-vm: $(VM_CHECKOUT_ROOT)/ostree-vm/disk.img  $(OVMF_VARS) $(OVMF_CODE)
 	du -BM $(VM_CHECKOUT_ROOT)/ostree-vm/disk.img
@@ -617,13 +617,13 @@ download-microsoft-keys: files/boot-keys/extra-db/.keep files/boot-keys/extra-ke
 	echo 77fa9abd-0359-4d32-bd60-28f4e78f784b >files/boot-keys/extra-db/mic-win.owner
 
 $(VM_CHECKOUT_ROOT)/secure-vm/disk.img: $(BOOT_KEYS) secure-version.yml
-	$(BST) -o prod_keys true build vm/minimal-secure/efi.bst
-	$(BST) -o prod_keys true artifact checkout vm/minimal-secure/efi.bst --directory $(dir $@)
+	$(BST) -o prod_keys true build vm/minimal-gnu-secure/efi.bst
+	$(BST) -o prod_keys true artifact checkout vm/minimal-gnu-secure/efi.bst --directory $(dir $@)
 	truncate --size=+10G $@
 
 $(VM_CHECKOUT_ROOT)/secure-test-vm/disk.img: $(TEST_BOOT_KEYS) secure-version.yml
-	$(BST) -o prod_keys false build vm/minimal-secure/efi.bst
-	$(BST) -o prod_keys false artifact checkout vm/minimal-secure/efi.bst --directory $(dir $@)
+	$(BST) -o prod_keys false build vm/minimal-gnu-secure/efi.bst
+	$(BST) -o prod_keys false artifact checkout vm/minimal-gnu-secure/efi.bst --directory $(dir $@)
 	truncate --size=+10G $@
 
 build-secure-vm: $(VM_CHECKOUT_ROOT)/secure-vm/disk.img
@@ -676,9 +676,9 @@ secure-version.yml:
 	$(MAKE) update-secure-version
 
 export-secure-images: secure-version.yml
-	$(BST) build vm/minimal-secure/export.bst
+	$(BST) build vm/minimal-gnu-secure/export.bst
 	rm -rf secure-images.tmp
-	$(BST) artifact checkout vm/minimal-secure/export.bst --directory secure-images.tmp
+	$(BST) artifact checkout vm/minimal-gnu-secure/export.bst --directory secure-images.tmp
 	[ -d secure-images ] || mkdir secure-images
 	cp secure-images.tmp/usr_*.squashfs.xz secure-images
 	cp secure-images.tmp/usr_*.verity.xz secure-images

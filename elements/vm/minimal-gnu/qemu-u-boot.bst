@@ -10,11 +10,11 @@ build-depends:
 - components/linux.bst
 - vm/boot/u-boot.bst
 - vm/deploy-tools.bst
-- filename: vm/minimal/filesystem.bst
+- filename: vm/minimal-gnu/filesystem.bst
   config:
     location: '/sysroot'
-- vm/minimal/initial-scripts.bst
-- filename: vm/minimal/qemu-firmware.bst
+- vm/minimal-gnu/initial-scripts.bst
+- filename: vm/minimal-gnu/qemu-firmware.bst
   config:
     location: '/firmware'
 

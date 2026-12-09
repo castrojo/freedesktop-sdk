@@ -5,11 +5,11 @@ kind: script
 
 build-depends:
 - vm/deploy-tools.bst
-- filename: vm/minimal-secure/signed-boot.bst
+- filename: vm/minimal-gnu-secure/signed-boot.bst
   config:
     location: '/sysroot'
 
-- filename: vm/minimal-secure/usr-image.bst
+- filename: vm/minimal-gnu-secure/usr-image.bst
   config:
     location: '/usr-image'
 

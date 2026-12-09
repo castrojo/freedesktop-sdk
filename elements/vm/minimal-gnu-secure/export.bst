@@ -6,10 +6,10 @@ kind: script
 build-depends:
 - public-stacks/runtime-gnu.bst
 - components/xz.bst
-- filename: vm/minimal-secure/signed-boot.bst
+- filename: vm/minimal-gnu-secure/signed-boot.bst
   config:
     location: /signed-boot
-- filename: vm/minimal-secure/usr-image.bst
+- filename: vm/minimal-gnu-secure/usr-image.bst
   config:
     location: /usr-image
 

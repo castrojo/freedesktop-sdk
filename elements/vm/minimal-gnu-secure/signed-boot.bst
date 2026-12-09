@@ -13,7 +13,7 @@ build-depends:
 - components/systemd.bst
 - components/util-linux.bst
 - vm/boot/efi-secure.bst
-- filename: vm/minimal-secure/usr-image.bst
+- filename: vm/minimal-gnu-secure/usr-image.bst
   config:
     location: /usr-image
 

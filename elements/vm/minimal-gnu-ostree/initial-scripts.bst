@@ -9,7 +9,7 @@ description: |
   filesystem, for example with `files/vm/prepare-image.sh`.
 
 build-depends:
-- vm/minimal-ostree/deps.bst
+- vm/minimal-gnu-ostree/deps.bst
 
 config:
   path: /etc/fdsdk/initial_scripts

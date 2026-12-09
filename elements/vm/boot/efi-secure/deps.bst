@@ -23,4 +23,4 @@ depends:
 - components/util-linux-full.bst
 - components/wireless-regdb-bin.bst
 - vm/boot/efi-secure/signed-modules.bst
-- vm/minimal-secure/repart-config.bst
+- vm/minimal-gnu-secure/repart-config.bst

@@ -5,11 +5,11 @@ kind: script
 
 build-depends:
 - components/fakecap.bst
-- filename: vm/minimal/filesystem.bst
+- filename: vm/minimal-gnu/filesystem.bst
   config:
     location: '/sysroot'
 
-- vm/minimal/initial-scripts.bst
+- vm/minimal-gnu/initial-scripts.bst
 - vm/prepare-image.bst
 
 environment:

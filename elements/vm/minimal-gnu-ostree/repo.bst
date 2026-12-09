@@ -16,11 +16,11 @@ build-depends:
 - components/fakecap.bst
 - components/ostree.bst
 - vm/deploy-tools.bst
-- filename: vm/minimal-ostree/filesystem.bst
+- filename: vm/minimal-gnu-ostree/filesystem.bst
   config:
     location: '/sysroot'
 
-- vm/minimal-ostree/initial-scripts.bst
+- vm/minimal-gnu-ostree/initial-scripts.bst
 - vm/prepare-image.bst
 
 environment:

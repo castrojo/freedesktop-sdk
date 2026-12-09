@@ -7,11 +7,11 @@ build-depends:
 - components/fakecap.bst
 - components/squashfs-tools.bst
 - vm/deploy-tools.bst
-- filename: vm/minimal-secure/filesystem.bst
+- filename: vm/minimal-gnu-secure/filesystem.bst
   config:
     location: '/sysroot'
 
-- vm/minimal-secure/initial-scripts.bst
+- vm/minimal-gnu-secure/initial-scripts.bst
 - vm/prepare-image.bst
 
 environment:

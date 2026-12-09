@@ -2,9 +2,10 @@
 # SPDX-License-Identifier: MIT
 
 kind: compose
+description: "Apply split-rules to the `deps.bst` artifact.\nThe split-rules filter unwanted files from the system, such as development headers and debug symbols."
 
 build-depends:
-- vm/minimal/deps.bst
+- vm/minimal-gnu-ostree/deps.bst
 
 config:
   exclude:

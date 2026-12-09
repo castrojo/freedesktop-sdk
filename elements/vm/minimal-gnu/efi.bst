@@ -10,10 +10,10 @@ build-depends:
     location: '/sysroot/efi'
 
 - vm/deploy-tools.bst
-- filename: vm/minimal/filesystem.bst
+- filename: vm/minimal-gnu/filesystem.bst
   config:
     location: '/sysroot'
-- vm/minimal/initial-scripts.bst
+- vm/minimal-gnu/initial-scripts.bst
 - vm/prepare-image.bst
 
 environment:

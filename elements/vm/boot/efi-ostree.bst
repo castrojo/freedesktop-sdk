@@ -3,7 +3,7 @@
 
 kind: script
 description: |
-  UEFI bootloader and initramfs for the minimal-ostree system.
+  UEFI bootloader and initramfs for the minimal-gnu-ostree system.
 
   There are two components built by this element:
 
@@ -11,12 +11,12 @@ description: |
     * the initramfs, installed to `/usr/lib/modules`
 
   These files become part of the filesystem tree committed in
-  `vm/minimal-ostree/repo.bst`.
+  `vm/minimal-gnu-ostree/repo.bst`.
 
   When building a bootable disk image, the EFI bootloader in `/boot/EFI`
   becomes part of the EFI System Partition (ESP) in the final disk image,
   and is the entry point from the target machine's firmware. See
-  `vm/minimal-ostree/image.bst` for more details.
+  `vm/minimal-gnu-ostree/image.bst` for more details.
 
   When OSTree deploys a tree as an update to an existing, it only updates the
   bootloader configuration in the ESP. (This is at `/loader` following the UAPI

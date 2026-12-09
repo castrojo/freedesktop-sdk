@@ -147,13 +147,13 @@ that is sound, desktop environment and flatpak application support.
 
 ### EFI
 
-The `vm/minimal/efi.bst` provides an example image booting with
+The `vm/minimal-gnu/efi.bst` provides an example image booting with
 SystemD boot loader on EFI.
 
 
 ```
-bst build vm/minimal/efi.bst
-bst checkout vm/minimal/efi.bst checkout
+bst build vm/minimal-gnu/efi.bst
+bst checkout vm/minimal-gnu/efi.bst checkout
 ```
 
 Then you can use `checkout/disk.img` QEMU with EDKII.
@@ -223,7 +223,7 @@ This method does not use either an image file nor a bootloader. This
 can be useful for application using a virtual machine as an
 alternative to containers.
 
-`vm/minimal/virt.bst` provides the root file system.
+`vm/minimal-gnu/virt.bst` provides the root file system.
 
 `vm/boot/virt.bst` provides the kernel and initramfs.
 
@@ -255,7 +255,7 @@ ostree-remote-url: "http://url/to/repo"
 ostree-branch: "the-branch-name"
 ```
 
-`vm/minimal-ostree/repo.bst` provides a single commit OSTree
+`vm/minimal-gnu-ostree/repo.bst` provides a single commit OSTree
 repository. This repository can be checked out and committed into a
 final OSTree repository with history using `ostree commit
 --tree=ref=<commit>`.
@@ -263,7 +263,7 @@ final OSTree repository with history using `ostree commit
 `utils/update-repo.sh` provide an example of how manage an OSTree
 repository.
 
-The initial bootable image is built in `vm/minimal-ostree/image.bst`.
+The initial bootable image is built in `vm/minimal-gnu-ostree/image.bst`.
 
 The image contains eos-updater. To update, just run `eos-updater-ctl update`.
 Or you can use `ostree admin upgrade`.

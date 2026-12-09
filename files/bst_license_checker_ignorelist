@@ -24,8 +24,9 @@ platform-image.bst
 public-stacks/buildsystems.bst
 sdk-image.bst
 vm/desktop/filesystem.bst
-vm/minimal/filesystem.bst
-vm/minimal-ostree/filesystem.bst
+vm/minimal-busybox/filesystem.bst
+vm/minimal-gnu/filesystem.bst
+vm/minimal-gnu-ostree/filesystem.bst
 
 # filter elements
 components/avahi.bst
@@ -112,8 +113,8 @@ vm/boot/efi/deps.bst
 vm/boot/virt/deps.bst
 vm/deploy-tools.bst
 vm/desktop/deps.bst
-vm/minimal-ostree/deps.bst
-vm/minimal/deps.bst
+vm/minimal-gnu-ostree/deps.bst
+vm/minimal-gnu/deps.bst
 
 # script elements
 bootstrap/acl-build-deps.bst
@@ -157,9 +158,9 @@ vm/boot/efi-plymouth.bst
 vm/boot/efi.bst
 vm/boot/virt.bst
 vm/desktop/efi.bst
-vm/minimal-ostree/repo.bst
-vm/minimal/efi.bst
-vm/minimal/virt.bst
+vm/minimal-gnu-ostree/repo.bst
+vm/minimal-gnu/efi.bst
+vm/minimal-gnu/virt.bst
 
 # collect manifest elements
 components/avahi-manifest.bst
@@ -204,8 +205,8 @@ vm/boot/efi-ostree/initial-scripts.bst
 vm/boot/efi-plymouth/initial-scripts.bst
 vm/boot/virt/initial-scripts.bst
 vm/desktop/initial-scripts.bst
-vm/minimal/initial-scripts.bst
-vm/minimal-ostree/initial-scripts.bst
+vm/minimal-gnu/initial-scripts.bst
+vm/minimal-gnu-ostree/initial-scripts.bst
 
 # check_forbidden elements
 tests/check-platform.bst

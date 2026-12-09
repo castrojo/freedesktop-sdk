@@ -4,7 +4,7 @@
 kind: compose
 
 build-depends:
-- vm/minimal-secure/deps.bst
+- vm/minimal-gnu-secure/deps.bst
 
 config:
   exclude:

@@ -3,7 +3,7 @@
 
 kind: script
 description: |
-  Construct a bootable disk image from the minimal-ostree system's OSTree repo.
+  Construct a bootable disk image from the minimal-gnu-ostree system's OSTree repo.
 
   This element produces a `disk.img` file, suitable for booting in a
   virtual machine that supports UEFI.
@@ -24,7 +24,7 @@ build-depends:
 - components/fakecap.bst
 - components/ostree.bst
 - vm/deploy-tools.bst
-- filename: vm/minimal-ostree/repo.bst
+- filename: vm/minimal-gnu-ostree/repo.bst
   config:
     location: '/source-repo'
 
