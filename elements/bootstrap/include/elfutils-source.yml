@@ -3,7 +3,7 @@
 
 sources:
 - kind: anitya
-  project-id: 5679
+# project-id: 5679
   url: sourceware_pub:elfutils/{version}/elfutils-{version}.tar.bz2
   ref:
     version: 0.195
