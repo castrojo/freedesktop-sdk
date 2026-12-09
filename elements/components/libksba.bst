@@ -33,4 +33,4 @@ sources:
 - kind: git_repo
   url: github:gpg/libksba.git
   track: libksba-*
-  ref: libksba-1.8.1-0-g717381422750fb5a3e971d768ba46cae9a01682d
+  ref: libksba-1.9.2-0-g63dc48f797d10b1db30da8fe5158414e259d1a3d
