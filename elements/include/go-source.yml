@@ -8,7 +8,7 @@ sources:
   exclude:
   - '*rc*'
   - '*beta*'
-  ref: go1.27.4-0-g7b2881024c95a11ddb86663a616340aa3a88b67f
+  ref: go1.27.5-0-gf5502b774a978526436e7e00b1ddcdd37467d183
 - kind: patch
   path: patches/go/disable-dwarf5.patch
 
