@@ -32,8 +32,8 @@ sources:
   project-id: 12523
   url: sourceforge:projects/lame/files/lame/{version}/lame-{version}.tar.gz
   ref:
-    version: 4.0
-    sha256sum: 3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb
+    version: 4.1
+    sha256sum: 9e429838b6f7d222c1c8b13aba22adf51a3dbb5e85ef835a1a9dc3d17967bb11
 - kind: patch
   path: patches/lame/lame-4.0-pkgconfig-to-get-correct-libs.patch
 - kind: patch
