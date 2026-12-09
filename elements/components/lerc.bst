@@ -20,4 +20,4 @@ sources:
 - kind: git_repo
   url: github:Esri/lerc.git
   track: v*
-  ref: v4.3.0-0-gbbd9531494ac54e49134a19acf4faab4d5cbb7cd
+  ref: v4.3.1-0-g41fcb1e42c45a57316f532b9dd775454966d5e6f
