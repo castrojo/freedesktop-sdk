@@ -12,4 +12,4 @@ sources:
   exclude:
   - '*rc*'
   - '*branchpoint*'
-  ref: mesa-26.3.1-0-gfec8830e9c94b1d67f3d8469467d5529fb2978cd
+  ref: mesa-26.3.2-0-g959338a325b2ef29977b68cd67fd34df39a97093
