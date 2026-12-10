@@ -45,7 +45,7 @@ public:
 sources:
 - kind: git_repo
   url: github:SELinuxProject/selinux.git
-  track: libsepol-*
+  track: libsepol-3.11*
   exclude:
   - '*rc*'
   ref: libsepol-3.11-0-g2233a23a4d4f1bf29054037babec13f30d038e65
