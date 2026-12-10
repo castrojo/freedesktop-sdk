@@ -13,4 +13,4 @@ sources:
 - kind: git_repo
   url: github:pypa/distlib.git
   track: "*.*.*"
-  ref: 0.4.4-0-g25eed06966e45ef26c0c472106c67f9dc9cd4b4b
+  ref: 0.4.5-0-ga242a7eec3664dbe19413a36ed892dcbd0cf5b6d
