@@ -169,6 +169,7 @@ lint:
       --gitlab_project="freedesktop-sdk/freedesktop-sdk" \
       --max_merge_requests=${MAX_MERGE_REQUESTS} \
       --on_track_error continue \
+      -o track_upstream_mirror_first True \
       $EXTRA_TRACK_ARGS \
       $TRACK_ELEMENTS
   interruptible: false
