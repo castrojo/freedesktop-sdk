@@ -16,7 +16,7 @@ config:
 
 sources:
 - kind: anitya
-  project-id: 138182
+# project-id: 138182
   url: github_files:GPUOpen-LibrariesAndSDKs/AMF/releases/download/v{version}/AMF-headers-v{version}.tar.gz
   ref:
     version: 1.5.2
