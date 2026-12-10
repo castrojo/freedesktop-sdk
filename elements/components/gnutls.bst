@@ -42,7 +42,7 @@ public:
 sources:
 - kind: git_repo
   url: gitlab:gnutls/gnutls.git
-  track: '*.*.*'
+  track: '3.8.13'
   ref: 3.8.13-0-gb390d80208ed60f1b33ad899475951a8efb40ccd
 - kind: git_module
   url: gitlab:gnutls/cligen.git
