@@ -16,4 +16,4 @@ sources:
 - kind: git_repo
   url: github:capnproto/capnproto.git
   track: 'v*'
-  ref: v1.6.0-0-g32e1cbc716342d1cf8b196e8cb0f3dcb00b9aeb3
+  ref: v1.6.1-0-g354f098fb7c927abedfcf5cc1b913bbe3abc28db
