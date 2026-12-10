@@ -18,7 +18,7 @@ public:
 
 sources:
 - kind: anitya
-  project-id: 1747
+# project-id: 1747
   url: ftp_gnu_org:libunistring/libunistring-{version}.tar.xz
   ref:
     version: 1.4.2
