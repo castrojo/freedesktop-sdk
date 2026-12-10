@@ -32,7 +32,7 @@ public:
 
 sources:
 - kind: anitya
-  project-id: 12413
+# project-id: 12413
   url: tar_https:www.mpg123.de/download/mpg123-{version}.tar.bz2
   ref:
     version: 1.33.7
