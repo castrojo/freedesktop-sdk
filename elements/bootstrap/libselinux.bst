@@ -48,7 +48,7 @@ public:
 sources:
 - kind: git_repo
   url: github:SELinuxProject/selinux.git
-  track: libselinux-*
+  track: libselinux-3.11*
   exclude:
   - '*rc*'
   ref: libselinux-3.11-0-g2233a23a4d4f1bf29054037babec13f30d038e65
