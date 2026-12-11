@@ -1,6 +1,7 @@
 kind: stack
 
 depends:
+- components/_private/python3-python-sbom.bst
 - components/aardvark-dns.bst
 - components/acpica-tools.bst
 - components/alsa-lib.bst
@@ -459,6 +460,7 @@ depends:
 - components/python3-meson-python.bst
 - components/python3-multidict.bst
 - components/python3-networkx.bst
+- components/python3-packageurl.bst
 - components/python3-packaging.bst
 - components/python3-pathlib2.bst
 - components/python3-pathspec.bst
@@ -521,6 +523,7 @@ depends:
 - components/python3-wheel.bst
 - components/python3-wheezy-template.bst
 - components/python3-yarl.bst
+- components/python3-zipremove.bst
 - components/python3.bst
 - components/qpdf.bst
 - components/rdfind.bst
@@ -584,7 +587,7 @@ depends:
 - components/udisks.bst
 - components/unzip.bst
 - components/usbutils.bst
-- components/utf8cpp.bst 
+- components/utf8cpp.bst
 - components/util-linux-full.bst
 - components/util-linux.bst
 - components/v4l-utils.bst
