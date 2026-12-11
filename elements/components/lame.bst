@@ -29,7 +29,7 @@ public:
 
 sources:
 - kind: anitya
-  project-id: 12523
+# project-id: 12523
   url: sourceforge:projects/lame/files/lame/{version}/lame-{version}.tar.gz
   ref:
     version: 4.0
