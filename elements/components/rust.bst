@@ -131,6 +131,5 @@ public:
     split-rules:
       devel:
         (>):
-        - '%{bindir}/*'
         - '%{indep-libdir}/rustlib'
         - '%{indep-libdir}/rustlib/**'

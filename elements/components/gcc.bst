@@ -22,29 +22,6 @@ config:
 public:
   bst:
     split-rules:
-      runtime:
-      - '%{libdir}/lib*.so.*'
-
-      devel:
-        (>):
-        - '%{bindir}/*'
-        - '%{libexecdir}'
-        - '%{libexecdir}/**'
-        - '%{datadir}/man'
-        - '%{datadir}/man/**'
-        - '%{datadir}/info'
-        - '%{datadir}/info/**'
-        - '%{datadir}/locale'
-        - '%{datadir}/locale/**'
-        - '%{indep-libdir}/gcc'
-        - '%{indep-libdir}/gcc/**'
-        - '%{libdir}/gcc'
-        - '%{libdir}/gcc/**'
-        - '%{libdir}/lib*.a'
-        - '%{libdir}/lib*_preinit.o'
-        - '%{libdir}/lib*.spec'
-        - '%{libdir}/libcc1.so'
-
       static-blocklist:
         (=):
         - '%{libdir}/libasan.a'

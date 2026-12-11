@@ -78,24 +78,6 @@ config:
 public:
   bst:
     split-rules:
-      devel:
-        (>):
-        - '%{bindir}'
-        - '%{bindir}/**'
-        - '%{datadir}'
-        - '%{datadir}/**'
-        - '%{libexecdir}'
-        - '%{libexecdir}/**'
-        - '%{libdir}/clang'
-        - '%{libdir}/clang/**'
-        - '%{libdir}/libLLVM.so'
-        - '%{libdir}/libLLVM-*.*.*.so'
-        - '%{libdir}/libclang-cpp.so'
-        - '%{libdir}/libclang.so'
-        - '%{libdir}/LLVMgold.so'
-        - '%{libdir}/libLTO.so'
-        - '%{libdir}/libRemarks.so'
-
       static-blocklist:
         (>):
         - '%{includedir}/lld'
