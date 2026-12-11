@@ -15,6 +15,7 @@ build-depends:
 
 depends:
 - public-stacks/runtime-minimal.bst
+- bootstrap/readline.bst
 - bootstrap/xxhash.bst
 - components/elfutils.bst
 - components/gmp.bst
