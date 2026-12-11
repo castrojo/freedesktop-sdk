@@ -3,6 +3,13 @@
 
 kind: stack
 
+description: |
+  components.bst is a stack that contains all freedesktop-sdk components.
+
+  It's primary purpose is to track for updated versions of all the components
+
+  For the flatpak runtime component stacks see platform.bst or sdk.bst
+
 depends:
 - components/_private/git-minimal.bst
 - components/_private/vala-bootstrap.bst
