@@ -13,4 +13,4 @@ sources:
 - kind: git_repo
   url: github:kjd/idna.git
   track: v*
-  ref: v3.21-0-g44e1000fe70bcfc6b41d28819877bff01ca52bca
+  ref: v3.22-0-gcb49ceaf1293768c75fb9489befcafaaa327d89a
