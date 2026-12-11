@@ -6,7 +6,7 @@ sources:
   project-id: 819
   url: github_files:westes/flex/releases/download/v{version}/flex-{version}.tar.gz
   ref:
-    version: 2.6.4
-    sha256sum: e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995
+    version: 2.7.19
+    sha256sum: ae52943671ebb4dc355a722729b84d78b2dfe1b5a791bac4db7ed864d31bb6a4
 - kind: patch
   path: patches/flex/flex-pie.patch
