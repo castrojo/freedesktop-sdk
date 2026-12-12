@@ -18,4 +18,4 @@ sources:
 - kind: git_repo
   url: github:tox-dev/filelock.git
   track: "*.*.*"
-  ref: 4.3.3-0-ga646a48add68f316d52e87c80dd3ab1c91581c3f
+  ref: 4.5.1-0-ga1408db0486a76f42924a27280dcaa5b2566b876
