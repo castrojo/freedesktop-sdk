@@ -33,4 +33,4 @@ sources:
   track: xkbcommon-*
   exclude:
   - '*beta*'
-  ref: xkbcommon-1.13.2-0-gd1442aaa6b635551182e83c3b55037f4c118c962
+  ref: xkbcommon-1.13.3-0-g0d62b9dd1598fae61c7432501ee038446a4f9cf8
