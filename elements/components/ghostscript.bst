@@ -37,4 +37,4 @@ sources:
   exclude:
   - '*rc*'
   - '*test*'
-  ref: ghostpdl-10.08.0-0-g05631c2cba4e578fdd6bd25cae6f0939436de848
+  ref: ghostpdl-10.08.1-0-gac1cf68d3272ab9355959f054668920ec89a3418
