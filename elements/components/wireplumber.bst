@@ -30,7 +30,7 @@ sources:
 - kind: git_repo
   url: freedesktop:pipewire/wireplumber.git
   track: '*.*.*'
-  ref: 0.5.19-0-g4ab992fa2931ae2b17ef73508b1370030b7878c3
+  ref: 0.5.21-0-ge1517228aba0b604bfdc410e4ae58a5faee1deba
 - kind: git_repo
   url: github:skystrife/cpptoml.git
   directory: subprojects/cpptoml
