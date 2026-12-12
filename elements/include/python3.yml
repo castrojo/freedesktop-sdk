@@ -14,7 +14,7 @@ sources:
   - v*b*
   - v*rc*
   url: github:python/cpython.git
-  ref: v3.15.2-0-g5e58eaad7c58df58dfa8ea549c87996e01dd1077
+  ref: v3.15.3-0-g3c3c05ec04b647b404a16fc93ec6ab8bd2e1e2d3
 - kind: patch
   path: patches/python3/python3-multiarch-include.patch
 - kind: patch
