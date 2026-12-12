@@ -47,4 +47,4 @@ sources:
 - kind: git_repo
   url: freedesktop:glvnd/libglvnd.git
   track: v*
-  ref: v1.7.0-0-gfaa23f21fc677af5792825dc30cb1ccef4bf33a6
+  ref: v1.7.1-0-gcb80b23fd3d85c25c3d9c026b9828093d8e7fb27
