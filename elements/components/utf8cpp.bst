@@ -14,4 +14,4 @@ sources:
 - kind: git_repo
   url: github:nemtrif/utfcpp.git
   track: v*
-  ref: v5.0.0-0-g3218d78a228e45b362d5b499d8dc9f60e6ce2e59
+  ref: v5.0.1-0-ge8d9f678e249b8553a168c5b3656231745428a33
