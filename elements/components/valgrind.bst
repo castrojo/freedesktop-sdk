@@ -37,5 +37,5 @@ sources:
 - kind: git_repo
   url: sourceware:valgrind.git
   track: VALGRIND_*
-  ref: VALGRIND_3_28_0-0-g5a4657de12a8ed16b07175e1769df4dad31f80f2
+  ref: VALGRIND_3_28_1-0-ga9959f12df07ff99b17f5c29e091489a8ef962b8
   version-guess-pattern: '(\d+)_(\d+)_(\d+)'
