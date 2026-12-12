@@ -433,6 +433,9 @@ minimal_efi_ostree_vm_image_x86_64:
   variables:
     DIALOG: root-login
     IMAGE: ostree-vm
+    # Do not push the ~3 GB ostree image: no job has ever reused it (it
+    # gets a new cache key in every job)
+    CACHE_PUSH: 'false'
   allow_failure: true
 
 publish_flatpak:
