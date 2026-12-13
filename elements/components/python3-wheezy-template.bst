@@ -13,4 +13,4 @@ sources:
 - kind: git_repo
   url: github:akornatskyy/wheezy.template.git
   track: '*.*.*'
-  ref: 3.2.6-0-g11e731d43f3670e56baf950d56aa18791e54a71c
+  ref: 3.2.7-0-gc5f6454ffd0e33893271831d9e7624b3a4762cce
