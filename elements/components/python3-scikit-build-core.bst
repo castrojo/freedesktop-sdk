@@ -20,7 +20,7 @@ sources:
 - kind: git_repo
   url: github:scikit-build/scikit-build-core
   track: v*
-  ref: v1.1.2-0-g695aa70a0db77f2c36e80c2bffcf3b4bd74df37b
+  ref: v1.2.0-0-gdb8f7ace1b57c16a678af8552a59f7a451dfe9f5
   provenance:
     homepage: https://scikit-build-core.readthedocs.io/en/latest/
     issue-tracker: https://github.com/scikit-build/scikit-build-core/issues

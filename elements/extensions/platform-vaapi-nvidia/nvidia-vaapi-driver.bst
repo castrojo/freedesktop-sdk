@@ -21,6 +21,6 @@ sources:
 - kind: git_repo
   url: github:elFarto/nvidia-vaapi-driver.git
   track: v*
-  ref: v0.0.18-0-g982ba1c2464b9cea5a4403df8f2c5a351ca21394
+  ref: v0.0.19-0-gc599fb8790d0bdaadf4f695bd52be6ce61962af9
 - kind: patch
   path: patches/platform-vaapi-nvidia/driverdir.patch

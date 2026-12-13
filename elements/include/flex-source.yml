@@ -6,7 +6,7 @@ sources:
   project-id: 819
   url: github_files:westes/flex/releases/download/v{version}/flex-{version}.tar.gz
   ref:
-    version: 2.7.16
-    sha256sum: ec52ad260f390102c834593e2a2de0d33e9acf3ce0434fb1c77c1bdaf0b1ad27
+    version: 2.7.19
+    sha256sum: ae52943671ebb4dc355a722729b84d78b2dfe1b5a791bac4db7ed864d31bb6a4
   provenance:
     source-repo: https://github.com/westes/flex.git

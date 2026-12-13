@@ -20,4 +20,4 @@ sources:
 - kind: git_repo
   url: github:dyne/frei0r.git
   track: v*
-  ref: v3.8.0-0-g72dabf9034afa956cd7403cc8aca3bb9fcab7e11
+  ref: v3.9.0-0-g918cfe5e4f31fa142e3588682aa9b52857a1fcb1

@@ -77,7 +77,7 @@ sources:
   - "*b*"
   - "*rc*"
   - "*op*"
-  ref: v2.4.20-0-gef80eeaea51430a055948240eea3f28ef5354edf
+  ref: v2.4.21-0-ge888cb5424610033d0a5b1f761d35fea82a8ea90
 - kind: local
   path: files/cups/tmpfiles.conf
 - kind: local

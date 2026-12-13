@@ -54,5 +54,5 @@ sources:
 - kind: git_repo
   url: github:curl/curl.git
   track: curl-*
-  ref: curl-8_23_0-0-g3163ec065643ba20709f190111f42c3e1fe95273
+  ref: curl-8_24_0-0-ge84766b621302deca6061aa5687a24e73bfaabbe
   version-guess-pattern: '(\d+)_(\d+)_(\d+)'

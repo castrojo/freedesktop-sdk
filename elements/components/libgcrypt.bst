@@ -35,4 +35,4 @@ sources:
 - kind: git_repo
   url: github:gpg/libgcrypt.git
   track: libgcrypt-*
-  ref: libgcrypt-1.12.4-0-g9a53b01742be48c50c3f4340b8e839010bc55d92
+  ref: libgcrypt-1.12.5-0-gd0aa72e24911a06b16bac41af4add878d136e941

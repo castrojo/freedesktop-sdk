@@ -52,5 +52,5 @@ sources:
 - kind: git_repo
   url: git_https:w1.fi/hostap.git
   track: hostap_*
-  ref: hostap_2_12_1-0-g84a573a4b56ac5d9415c6f65e2cdb07d2d413d2b
+  ref: hostap_2_12_2-0-gd83271ea6a6346d2879c3cc31d18ae7f35695992
   version-guess-pattern: 'hostap_(\d+)_(\d+)'

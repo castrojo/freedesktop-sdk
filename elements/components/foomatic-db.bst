@@ -24,5 +24,5 @@ sources:
 - kind: git_repo
   url: github:OpenPrinting/foomatic-db.git
   track: master
-  ref: 20240504-10-g76dd1e31354c189b2edd9ae8201285d622c89395
+  ref: 20240504-12-ga097433135d5b2dfc01d1bc0088b9ad108f7ba93
   version-guess-pattern: '(\d{8})'
