@@ -198,7 +198,7 @@ sources:
 - kind: git_repo
   url: fedora_rpms:ca-certificates.git
   track: rawhide
-  ref: ca-certificates-2010_63-3_fc14-180-g4c1c696dacead3ca0d92c438088e023b8c6ead98
+  ref: ca-certificates-2010_63-3_fc14-181-ga76e798df8f9ff747f7804da400d399c06f5d6e2
 - kind: git_repo
   url: fedora_rpms:ca-certificates.git
   # Manually update: This is only used for update-ca-trust and its man
@@ -209,7 +209,3 @@ sources:
   directory: scripts
 - kind: patch
   path: patches/ca-certificates/remove-aaa-certificate-services.patch
-- kind: patch
-  path: patches/ca-certificates/remove-emsign-ecc-root-ca-g3.patch
-- kind: patch
-  path: patches/ca-certificates/remove-emsign-root-cs-ca-g3.patch
