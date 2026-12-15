@@ -274,17 +274,12 @@ prune_releases:
         fi
       fi
     - echo "section_end:$(date +%s):app-abi"
-
-    - echo "section_start:$(date +%s):app-manifest"
-    - make markdown-manifest-spdx
-    - echo "section_end:$(date +%s):app-manifest"
   artifacts:
     when: always
     paths:
       - ${CI_PROJECT_DIR}/cache/buildstream/logs/**/*-build.*.log
       - ${CI_PROJECT_DIR}/cache/buildstream/logs/_casd
       - ${CI_PROJECT_DIR}/libabigail-tars
-      - ${CI_PROJECT_DIR}/sbom-reports
   rules:
   - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
 
@@ -675,6 +670,8 @@ markdown_manifest:
   - if: '$CI_PIPELINE_SOURCE == "schedule"'
     when: never
   - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH || $CI_COMMIT_BRANCH =~ /^release\/.*/'
+  - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    when: manual
   needs: []
 
 .reproducible_template:
