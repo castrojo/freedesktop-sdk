@@ -40,4 +40,4 @@ sources:
 - kind: git_repo
   url: gnome:libsoup.git
   track: 3.[02468].*
-  ref: 3.8.1-0-g2756d0076654b680d2021a08b9f2bd9d36d7ae1b
+  ref: 3.8.2-0-g27fa5759121a68889bc39f598caff3754849ae7a
