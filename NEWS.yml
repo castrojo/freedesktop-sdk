@@ -1,3 +1,179 @@
+Version: freedesktop-sdk-25.08.21
+Date: '2026-12-15'
+Description: |-
+  Changes in freedesktop-sdk-25.08.21
+   * utils/publish_gitlab_release.py: Update token VAR
+   * components.bst: Add a description
+   * Always track GNU sources via ftpmirror.gnu.org first
+   * Update ca-certificates to ca-certificates-2010_63-3_fc14-181
+   * libpsl: Install public suffix list as standalone .dafsa file
+   * Update frei0r to v3.9.1-0
+   * Update python3-wheezy-template to 3.2.7-0
+   * Update extra-cmake-modules to v6.33.0-0
+   * Update libglvnd to v1.7.1-0
+   * Update ghostscript to ghostpdl-10.08.1-0
+   * Update foomatic-db to 20240504-12
+   * Update valgrind to VALGRIND_3_28_1-0
+   * Update libx265 to 4.4-0
+   * Update glibc to glibc-2.42-120
+   * Update vim to v9.2.1514-0
+   * Add force-pick option to backport-mr script
+   * Freeze vmlinuxh-pregenerated to 657d3f5
+   * sdl2-compat: Freeze tracking at 2.32.70 on release/25.08
+   * Update python3-idna to v3.22-0
+   * Update wireplumber to 0.5.21-0
+   * Update procps to v4.0.8-0
+   * Update python3-pip to 26.3.1-0
+   * Update python3-distlib to 0.4.5-0
+   * Update nvidia-vaapi-driver to v0.0.19-0
+   * Update frei0r to v3.9.0-0
+   * Update curl to curl-8_24_0-0
+   * Update capnproto to v1.6.1-0
+   * Update python3-protobuf to 7.37.0
+   * Update mesa-sdk to mesa-26.3.2-0
+   * Update frei0r to v3.8.1-0
+   * libsecret: Freeze tracking at 0.21.7 on release/25.08
+   * Track GNU sources via ftpmirror.gnu.org first in the update jobs
+   * ovmf: Update EDK2 to stable202611 with libtl submodule
+   * zstd: Freeze tracking at 1.5.7 on release/25.08
+   * Update dbus-base to dbus-1.16.6-0
+   * Update grpc to v1.84.4-0
+   * Update capnproto to v1.6.0-0
+   * Update libx265 to 4.3-0
+   * Update libabigail to libabigail-3.1-0
+   * Update foomatic-db to 20240504-11
+   * Update frei0r to v3.8.0-0
+   * utils/publish_gitlab_release.py: Reduce amount of information in the release
+   * skopeo: Update to 1.24.1 and restrict tracking on 25.08
+   * skopeo: Add missing sqlite dependency
+   * linux: Enable the full RMI4 function set
+   * linux: Enable CONFIG_RMI4_SMB
+   * Update rust from 1.100.0 to 1.100.1
+   * fcitx5-gtk: Freeze tracking at 5.1.7 on release/25.08
+   * grpc: Freeze to 1.84.x on release/25.08
+   * libx265: switch to the new upstream source
+   * wildmidi: update to the corrected 0.5.1 release tag
+   * Update buildstream-plugins-community.bst to 2.6
+   * Update wireplumber to 0.5.20-0
+   * Update wpa-supplicant to hostap_2_12_2-0
+   * Update pcsc-lite to 2.5.5-0
+   * Update linux to v7.3.8-0
+   * Update bash-completion to 2.19.0-0
+   * Update qpdf to v12.4.3-0
+   * Update hwdata to v0.414-0
+   * Update wildmidi to wildmidi-0.5.1-0
+   * Update passt to 2026_12_04.a39d958-0
+   * Update vim to v9.2.1470-0
+   * Update glibc to glibc-2.42-118
+   * Update xz to v5.8.5-0
+   * Update audit to v4.2.2-0
+   * Update python3-idna to v3.21-0
+   * Update slirp4netns to v1.3.8-0
+   * Update python3-cryptography to ref: 51.0.1-0
+   * Update openssl to openssl-3.5.10-0
+   * linux: Add missing HID drivers
+   * Bump junction to 26.08.6
+   * Update libcbor to v0.15.1-0
+   * Update poppler to poppler-26.12.0-0
+   * Update libslirp to v4.9.8-0
+   * Freeze python3-setuptools-rust to v1.13.0-0
+   * mesa: stop disabling gles1
+   * Update wpa-supplicant to hostap_2_12_1-0
+   * Update libcap-ng to v1.0-0
+   * Update buildbox to 1.4.34-0
+   * Update python3-snowballstemmer to 3.2.1
+   * Update linux-pam-base to v1.7.4-0
+   * Update python3-cryptography to ref: 51.0.0-0
+   * reference-abi.bst: Bump ref to take into account skip for gpgme
+   * gpgme: Update to gpgme-2.3.1-0
+   * Revert "gpgme: Freeze due to abi change"
+   * Update linux to v7.3.7-0
+   * Update python3-lxml to lxml-6.2.1-0
+   * Update gtk-doc to 1.37.1-0
+   * Update ccache to v4.14.4-0
+   * Update python3-lxml to lxml-6.2.0-0
+   * Bump container to 26.08.5
+   * Update libwacom to libwacom-2.20.1-0
+   * Update mutool to 1.28.7-0
+   * Update pdfio to v1.6.7-0
+   * Update tpm2-tss to 4.2.3-0
+   * Update glibc to glibc-2.42-117
+   * Update vim to v9.2.1417-0
+   * Update cargo-c to v0.10.28-0
+   * Migrate svt-av1.bst to Github source
+   * ruby: Update from 4.0.6 to 4.0.10
+   * python3-babel.bst: Update from v2.18 to v2.19
+   * python3-babel: Switch from pypi tarball to git source
+   * Update python3-markdown to 3.11.4-0
+   * Update mesa to mesa-26.2.8-0
+   * procps: Add git-minimal to properly resolve the version
+   * Use FDSDK_REPO_READ_TOKEN in CI
+   * Replace check_mirrors job with a lightweight script
+   * Fix misspelling of FDSDK
+   * Move SVT-AV1.bst to gitlab alias
+   * linux: Enable the BFQ IO Scheduler
+   * linux: Enable MGLRU
+   * linux: Enable sched_ext support
+   * Update cython to 3.3.2-1-0
+   * Update python3-tomlkit to 0.15.3-0
+   * Update flatpak to 1.18.6-0
+   * Update zenity to 3.44.6-0
+   * Update python3-wheezy-template to 3.2.6-0
+   * Update linux-firmware to 20261124-0
+   * Update buildstream2.bst to 2.8.2
+   * linux: Enable CONFIG_HOTPLUG_PCI_ACPI
+   * Update python3-packaging to 26.4-0
+   * ghostscript: Use local zlib
+   * Update linux to v7.3.6-0
+   * Update cryptsetup-base to v2.8.9-0
+   * Update kmod to v34.4-0
+   * itstool: Add patch to fix Python warnings
+   * Carry patches in openssl.bst for CVE-2026-88823 CVE-2026-95691 CVE-2026-95692 CVE-2026-124709
+   * Patch open-isns.bst to resolve CVE-2026-111497
+   * Correctly report in linux.yml that CVE-2020-27815 is already resolved
+   * Patch sndfile.bst to resolve CVE-2025-52194
+   * Correctly report in opusfile.bst that is CVE-2022-47021 fixed
+   * python3: Backport deterministic constant interning to 25.08
+   * Update shadow to 4.20.4-0
+   * Update tomlplusplus to v3.5.1-0
+   * Update python3-charset-normalizer to 3.5.3-0
+   * Update dracut to 113-0
+   * Update python3-pyyaml to 6.0.4-0
+   * Add missing gzip dependency to cracklib.bst
+   * Update python3-certifi to 2026.11.20-0
+   * Update libseccomp to v2.6.2-0
+   * Update vim to v9.2.1373-0
+   * Update glibc to glibc-2.42-113
+   * Update cmake to v4.5.1-0
+   * Create a script for quickly backporting MRs
+   * Revert "caladea and carlito: Update to last version"
+   * Update python3-aiohttp.bst to 3.14.5
+   * Exclude RC tags in efivar.bst
+   * Update libcbor to v0.15.0-0
+   * Update libunwind to v1.8.3-0 (7bda80a)
+   * Update exfat-progs to 1.4.5-0
+   * Update mesa-sdk to mesa-26.3.1-0
+   * Update pcsc-lite to 2.5.4-0
+   * Update buildbox to 1.4.32-0
+   * Consume fix for autoupdater bug
+   * utils/publish_gitlab_release.py: Add missing 'links' key under 'assets' dicts
+   * Ignore signed commits in tpm2-tss.bst as we do not check signatures
+   * Add ci-gantt-chart to CI runs
+   * Update linux to v7.3.5-0
+   * Update xorg-lib-xfont2 to libXfont2-2.0.10-0
+   * Update xorg-lib-fontenc to libfontenc-1.1.10-0
+   * Update gawk to gawk-5.4.2-0
+   * linux-pam-config: system-auth: Enable fprintd
+   * linux-pam: Drop pam_lastlog
+   * linux: Enable ublk support
+   * nano: Provide template nanorc and enable syntax hightlighting
+   * Remove Unneeded Integration Commands from Flat Manager
+   * Update fwupd to 2.1.10-0
+   * cmake: stick to 4.x  releases
+   * linux: Make dm-verity a built-in
+   * Replace Vim xxd with Tinyxxd
+   * Update reference-abi to freedesktop-sdk-25.08.20-0
+---
 Version: freedesktop-sdk-25.08.20
 Date: '2026-11-16'
 Description: |-
