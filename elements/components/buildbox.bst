@@ -34,4 +34,4 @@ sources:
 - kind: git_repo
   url: gitlab:BuildGrid/buildbox/buildbox.git
   track: '*.*.*'
-  ref: 1.4.35-0-gd33c3b9c103033c5cace6a67640aabbe8387633c
+  ref: 1.4.37-0-g2369e4f95f1a239b6cfc09108a87f67e7f23a2fc
