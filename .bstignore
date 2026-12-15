@@ -1,4 +1,6 @@
 bootstrap/include/glibc-source.yml # We track commits, fewer world rebuilds a week please.
 components/vim.bst # Hopeless, there's closer to ten updates a day
+components/_private/flex-base.bst # Has commited to near daily releases
+bootstrap/base-sdk/flex-base.bst # Has commited to near daily releases
 kernel-conf-utils/debian-config.bst # Utility, expected to be tracked manually when needed
 kernel-conf-utils/fedora-config.bst # Utility, expected to be tracked manually when needed

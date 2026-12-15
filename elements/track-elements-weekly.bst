@@ -4,5 +4,7 @@
 kind: stack
 
 depends:
+- bootstrap/base-sdk/flex.bst
 - bootstrap/glibc.bst
+- components/_private/flex-base.bst
 - components/vim.bst
