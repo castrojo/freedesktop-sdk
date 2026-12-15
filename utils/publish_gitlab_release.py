@@ -139,7 +139,9 @@ if __name__ == "__main__":
     parser.add_argument(
         "--project-id", default=os.environ.get("CI_PROJECT_ID", "4339844")
     )
-    parser.add_argument("--private-token", default=os.environ.get("CI_JOB_TOKEN"))
+    parser.add_argument(
+        "--private-token", default=os.environ.get("FDSDK_GITLAB_RELEASE_TOKEN")
+    )
     parser.add_argument("--release-tag", default=os.environ.get("CI_COMMIT_TAG"))
     args = parser.parse_args()
 
