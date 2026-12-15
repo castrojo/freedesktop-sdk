@@ -48,6 +48,6 @@ sources:
 - kind: git_repo
   url: github:krb5/krb5.git
   track: "krb5-*.*.*-final"
-  ref: krb5-1.22.3-final-0-gf5bee90a501da6c351b3db46c1ae837b033a714c
+  ref: krb5-1.22.4-final-0-gc0453c4a4c0e543d95e903646ca02e31144ae0bb
 - kind: patch
   path: patches/krb5/b7290e0cab5b7e39cd4aa7c098beb18a886d4a1d.patch
