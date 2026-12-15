@@ -139,7 +139,16 @@ if __name__ == "__main__":
     parser.add_argument(
         "--project-id", default=os.environ.get("CI_PROJECT_ID", "4339844")
     )
-    parser.add_argument("--private-token", default=os.environ.get("CI_JOB_TOKEN"))
+    parser.add_argument(
+        "--private-token",
+        default=os.environ.get("FDSDK_GITLAB_RELEASE_TOKEN"),
+        help="Private token for creating gitlab releases. "
+        + "Needs `api` permissions with maintainer access to the project "
+        + "as a legacy token, or `project features -> gitlab release` "
+        + "permission with the fine-grain tokens. "
+        + "Defaults to `FDSDK_GITLAB_RELEASE_TOKEN` that is set as a "
+        + "environment variable in CI",
+    )
     parser.add_argument("--release-tag", default=os.environ.get("CI_COMMIT_TAG"))
     args = parser.parse_args()
 
