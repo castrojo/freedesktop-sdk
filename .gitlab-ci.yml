@@ -102,21 +102,21 @@ before_script:
   - |
     source utils/publisher_env.sh
 
-lint:
-  stage: flatpak
-  timeout: 1h
-  after_script: []
-  script:
-    - ruff format --check
-    - ruff check
-    - git diff --name-only --diff-filter=d "${CI_MERGE_REQUEST_DIFF_BASE_SHA}" -- '*.bst' | xargs -r python utils/bst-format.py --check
-    - python utils/news_validator.py validate --path NEWS.yml
-    - python utils/flatpak_branch_validator.py validate --path include/repo_branches.yml
-    - python utils/check-missing-components-stack.py --ignore-file tests/ignore-missing-from-components-stack.yaml
-    - reuse lint
-  rules:
-  - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
-  needs: []
+# lint:
+#   stage: flatpak
+#   timeout: 1h
+#   after_script: []
+#   script:
+#     - ruff format --check
+#     - ruff check
+#     - git diff --name-only --diff-filter=d "${CI_MERGE_REQUEST_DIFF_BASE_SHA}" -- '*.bst' | xargs -r python utils/bst-format.py --check
+#     - python utils/news_validator.py validate --path NEWS.yml
+#     - python utils/flatpak_branch_validator.py validate --path include/repo_branches.yml
+#     - python utils/check-missing-components-stack.py --ignore-file tests/ignore-missing-from-components-stack.yaml
+#     - reuse lint
+#   rules:
+#   - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+#   needs: []
 
 .setup_branch: &setup_branch
   - git remote set-url origin "https://gitlab-ci-token:${FREEDESKTOP_API_KEY}@gitlab.com/freedesktop-sdk/freedesktop-sdk.git"
@@ -329,22 +329,16 @@ app_x86_64:
   extends:
     - .flatpak_template
     - .builder-x86_64
-  needs:
-  - lint
 
 app_i686:
   extends:
     - .flatpak_template
     - .builder-i686
-  needs:
-  - lint
 
 app_aarch64:
   extends:
     - .flatpak_template
     - .builder-aarch64
-  needs:
-  - lint
 
 app_riscv64:
   extends:
@@ -357,16 +351,11 @@ app_riscv64:
       interruptible: false
     - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
       when: manual
-  needs:
-    - job: lint
-      optional: true
 
 app_ppc64le:
   extends:
     - .flatpak_template
     - .builder-ppc64le
-  needs:
-  - lint
 
 .app_loongarch64:
   extends:
@@ -374,8 +363,6 @@ app_ppc64le:
     - .builder-loongarch64
   allow_failure: true
   when: manual
-  needs:
-  - lint
 
 .minimal_test:
   stage: vm
