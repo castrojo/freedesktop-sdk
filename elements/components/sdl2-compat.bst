@@ -67,4 +67,4 @@ sources:
 - kind: git_repo
   url: github:libsdl-org/sdl2-compat.git
   track: release-*
-  ref: release-2.32.76-0-g405a13b6aadf11cb440a9df49d18ee6cb8a87bd7
+  ref: release-2.32.76-0-g64c6be886c50a7ff5ba309464902ba1f8b6ac8e8
