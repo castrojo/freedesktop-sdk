@@ -27,6 +27,6 @@ config:
 sources:
 - kind: git_repo
   # This needs to be in sync with LLVM version
-  track: v22.*.*
+  track: v23.*.*
   url: github:KhronosGroup/SPIRV-LLVM-Translator.git
-  ref: v22.1.9-0-gf3291db5a751dabec804bfc002746c364acf6646
+  ref: v23.1.4-0-g0a86eddc08bf94fd7336ec4cb486aa29d27ca54b
