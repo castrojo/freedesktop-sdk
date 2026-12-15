@@ -10,9 +10,9 @@ sources:
   - '*branchpoint*'
   - mesa-*.*.[01]
   ref: mesa-26.3.2-0-g959338a325b2ef29977b68cd67fd34df39a97093
-- kind: git_repo
+- kind: meson_wrap_git
   url: freedesktop:virgl/venus-protocol.git
-  directory: subprojects/venus-protocol-1.1.3
+  name: venus-protocol
   ref: v1.1.3-0-gca19b6358d7cc491bc3e4de76f04c6700876a8fa
 # Rust dependencies:
 - kind: tar
