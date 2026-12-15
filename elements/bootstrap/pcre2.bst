@@ -52,8 +52,8 @@ sources:
   track: pcre2-*
   exclude:
   - '*-RC*'
-  ref: pcre2-10.49-0-g6f9d7c1373262c541324a16a358785b33ef116cf
+  ref: pcre2-10.50-0-g0553d50c83f3862d5100518110f83ff7f7fe3e49
 - kind: git_module
   path: deps/sljit
   url: github:zherczeg/sljit.git
-  ref: de0259c7aaf36aa40cba8014f3fad3edde9307f9
+  ref: 23d64b71b8f5fa51d774a01459770f7e1b68d371
