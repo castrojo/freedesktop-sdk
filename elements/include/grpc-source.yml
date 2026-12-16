@@ -4,7 +4,7 @@ sources:
   track: 'v1.84.*'
   exclude:
   - '*pre*'
-  ref: v1.84.4-0-gb384384b8153f21c299fca557be8e59b69bd70d1
+  ref: v1.84.5-0-g5300a678483eee863cc9e55361ea13600633efc1
 - kind: git_module
   url: github:google/re2.git
   path: third_party/re2
