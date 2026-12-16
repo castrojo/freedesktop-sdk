@@ -30,4 +30,4 @@ sources:
   exclude:
   - "udisks-2.10.90"
   - "udisks-2.10.91"
-  ref: udisks-2.12.0-0-ga0c93953d483f259164fb284d03691f11fe28009
+  ref: udisks-2.12.1-0-ge6a8f1a91c13e08b9bc7584ded04e3f6a83a425f
