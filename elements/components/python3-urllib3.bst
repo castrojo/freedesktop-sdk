@@ -18,6 +18,6 @@ sources:
   - '*a*'
   - '*b*'
   - '*rc*'
-  ref: 2.8.0-0-gb1d30ab61fe0db8f11092805e8c5ac43e091064a
+  ref: 2.8.1-0-g2cb4be9effbdb919d95b20b7142d71826f5d103b
 - kind: patch
   path: patches/python3-urllib3/version.patch
