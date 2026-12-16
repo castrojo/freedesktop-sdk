@@ -18,4 +18,4 @@ sources:
   - "*b*"
   - "*rc*"
   - "*docs*"
-  ref: 3.3.3-0-gd90d38b283efaece7ac7cace7050ba55cb82abe5
+  ref: 3.3.4-0-g6154477d81df3b978ca97fc812f3b96b4b0dba2e
