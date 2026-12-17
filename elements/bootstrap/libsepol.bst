@@ -48,4 +48,4 @@ sources:
   track: libsepol-*
   exclude:
   - '*rc*'
-  ref: libsepol-3.12-0-gc8a3d306e9be02f3bb6401f7e7718863bb4841ce
+  ref: libsepol-3.12.1-0-gf5643847f904f9fe0b72f10134d100c93f013a1a
