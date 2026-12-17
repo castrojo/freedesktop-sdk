@@ -17,8 +17,9 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://mirrors.kernel.org/gnu/hello/hello-2.12.1.tar.gz",
+                    "url": "https://gitlab.com/freedesktop-sdk/mirrors/tar_https/raw-files/-/blob/master/mirrors.kernel.org/gnu/hello/hello-2.12.1.tar.gz",
                     "mirror-urls": [
+			"https://mirrors.kernel.org/gnu/hello/hello-2.12.1.tar.gz",
                         "https://mirrors.edge.kernel.org/gnu/hello/hello-2.12.1.tar.gz"
                     ],
                     "sha256": "8d99142afd92576f30b0cd7cb42a8dc6809998bc5d607d88761f512e26c7db20"

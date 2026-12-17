@@ -14,8 +14,9 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.10.tar.gz",
+                    "url": "https://gitlab.com/freedesktop-sdk/mirrors/tar_https/raw-files/-/blob/master/cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.10.tar.gz",
                     "mirror-urls": [
+			"https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.10.tar.gz",
                         "https://mirrors.slackware.com/slackware/slackware-current/source/d/perl/JSON-4.10.tar.gz",
                         "https://distfiles.alpinelinux.org/distfiles/v3.17/JSON-4.10.tar.gz"
                     ],
