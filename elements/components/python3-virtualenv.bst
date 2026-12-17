@@ -6,6 +6,7 @@ kind: pyproject
 build-depends:
 - public-stacks/buildsystem-python-hatchling.bst
 - components/python3-hatch-fancy-pypi-readme.bst
+- components/python3-python-sbom-backend.bst
 - components/python3-python-sbom.bst
 
 depends:
@@ -24,4 +25,4 @@ sources:
 - kind: git_repo
   url: github:pypa/virtualenv.git
   track: '*.*.*'
-  ref: 21.17.4-0-g5362e107aef1e448cbb571badc23d8ceb7fe3632
+  ref: 21.18.1-0-g65f2274de9105c084e72e4ef4d2adc7e6e3ecaad

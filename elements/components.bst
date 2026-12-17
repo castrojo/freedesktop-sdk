@@ -518,6 +518,7 @@ depends:
 - components/python3-pyproject-hooks.bst
 - components/python3-pyproject-metadata.bst
 - components/python3-pyroaring.bst
+- components/python3-python-sbom-backend.bst
 - components/python3-python-sbom.bst
 - components/python3-pyyaml.bst
 - components/python3-requests.bst
@@ -552,6 +553,7 @@ depends:
 - components/python3-typogrify.bst
 - components/python3-ujson.bst
 - components/python3-urllib3.bst
+- components/python3-uv-build.bst
 - components/python3-vcs-versioning.bst
 - components/python3-virtualenv.bst
 - components/python3-wheel.bst
