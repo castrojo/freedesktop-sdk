@@ -22,4 +22,4 @@ sources:
 - kind: git_repo
   url: gitlab:buildstream/buildstream-sbom.git
   track: '*.*'
-  ref: 1.2-0-g62d94f4c138cd4b926eef9d988fda008275dc9e7
+  ref: 1.3-0-g4880a7b32e43fd2ca3480c2e1ea23f59323a140a
