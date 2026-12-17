@@ -17,6 +17,9 @@ runtime-depends:
 - components/python3-filelock.bst
 - components/python3-pathlib2.bst
 
+environment:
+  PYTHON_SBOM_DISABLE: 1
+
 variables:
   strip-binaries: ''
 
@@ -24,4 +27,4 @@ sources:
 - kind: git_repo
   url: github:pypa/virtualenv.git
   track: '*.*.*'
-  ref: 21.17.4-0-g5362e107aef1e448cbb571badc23d8ceb7fe3632
+  ref: 21.18.1-0-g65f2274de9105c084e72e4ef4d2adc7e6e3ecaad
