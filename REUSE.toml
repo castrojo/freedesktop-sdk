@@ -10,6 +10,7 @@ path = [
     "patches/**/*.diff",
     "files/font-conf/**",
     "files/fontconfig/**",
+    "openvex/**/*.vex.json"
 ]
 SPDX-FileCopyrightText = "Freedesktop-SDK Developers"
 SPDX-License-Identifier = "MIT"

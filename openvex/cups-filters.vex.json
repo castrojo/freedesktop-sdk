@@ -1,0 +1,21 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://openvex.dev/docs/public/vex-800a46b8d7caabd1e69de540ec13ac360f2dfdcb5564d49c999fca5db6dd1056",
+  "author": "Freedesktop SDK Developers",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2025-64524"
+      },
+      "products": [
+        {
+          "@id": "pkg:git/github.com/OpenPrinting/cups-filters"
+        }
+      ],
+      "status": "fixed",
+      "timestamp": "2026-12-17T09:53:10.937648794Z"
+    }
+  ],
+  "timestamp": "2026-12-17T09:53:10Z"
+}

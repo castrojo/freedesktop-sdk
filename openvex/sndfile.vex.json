@@ -1,0 +1,58 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://openvex.dev/docs/public/vex-be90973bf0072bfbbdce7dea1a3b4bc39f3247e116e6715dc40ac15f71aba341",
+  "author": "Freedesktop SDK Developers",
+  "version": 4,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2024-50612"
+      },
+      "products": [
+        {
+          "@id": "pkg:git/github.com/libsndfile/libsndfile"
+        }
+      ],
+      "status": "fixed",
+      "timestamp": "2026-12-17T09:59:11.994791812Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-52194"
+      },
+      "products": [
+        {
+          "@id": "pkg:git/github.com/libsndfile/libsndfile"
+        }
+      ],
+      "status": "fixed",
+      "timestamp": "2026-12-17T09:59:29.101025356Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-56226"
+      },
+      "products": [
+        {
+          "@id": "pkg:git/github.com/libsndfile/libsndfile"
+        }
+      ],
+      "status": "fixed",
+      "timestamp": "2026-12-17T10:00:19.291363052Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-37555"
+      },
+      "products": [
+        {
+          "@id": "pkg:git/github.com/libsndfile/libsndfile"
+        }
+      ],
+      "status": "fixed",
+      "timestamp": "2026-12-17T10:00:44.348773284Z"
+    }
+  ],
+  "timestamp": "2026-12-17T09:59:11Z",
+  "last_updated": "2026-12-17T10:00:44Z"
+}
