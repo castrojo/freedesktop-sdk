@@ -310,6 +310,7 @@ ${SPDX_SBOM_DIR}:
 	mkdir -p "$@"
 
 ${SPDX_SBOM_DIR}/%.spdx.json: ${SPDX_SBOM_DIR} freedesktop-sdk.vex.json
+	pip install buildstream-sbom --upgrade
 	@echo -e "\nCreating $@ report"
 	BST=bst $(BST_SBOM) $(SPDX_SBOM_COMMON_ARGS) \
 		$(SPDX_SBOM_WITH_LICENSE_ARGS) \
