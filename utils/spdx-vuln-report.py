@@ -204,10 +204,16 @@ def get_cve_info(cve_id: str) -> dict:
 
 def fetch_cve(item: tuple, element_versions: dict[str, str]) -> dict:
     cve_id, cve_data = item
-    cve_info = get_cve_info(cve_id)
+    # OSV often only has a record for an alias (GHSA, RUSTSEC...) of the CVE
+    for osv_id in (cve_id, *cve_data["aliases"]):
+        cve_info = get_cve_info(osv_id)
+        if cve_info["summary"]:
+            break
+    else:
+        osv_id = cve_id
     severity = cve_info.get("severity")
     return {
-        "CVE": f"[{cve_id}]({cve_data['link']})",
+        "CVE": f"[{cve_id}](https://osv.dev/vulnerability/{osv_id})",
         "Severity": severity if severity is not None else "Not Scored",
         "Package": cve_info.get("package") or "",
         "Affected Elements": " ".join(f"`{x}`" for x in cve_data["elements"]),
@@ -226,8 +232,9 @@ def fetch_cve(item: tuple, element_versions: dict[str, str]) -> dict:
     }
 
 
-def collect_cves(spdx: dict) -> str:
+def collect_cves(spdx: dict, vex: dict) -> str:
     cves = {}
+    product_elements = {}
     element_versions = {}
 
     for package in spdx.get("packages", []):
@@ -239,23 +246,24 @@ def collect_cves(spdx: dict) -> str:
         if version and element not in element_versions:
             element_versions[element] = version
 
-        for ref in package.get("externalRefs", []):
-            if (
-                ref.get("referenceCategory") == "SECURITY"
-                and ref.get("referenceType") == "advisory"
-            ):
-                if ref.get("referenceLocator"):
-                    cve_id = ref.get("referenceLocator").split("/")[-1]
-                else:
-                    continue
+        # Same product IDs as buildstream-sbom uses in the VEX file
+        if package.get("sourceInfo") == "cargo2":
+            product = f"crates.io:{package['name']}"
+        else:
+            url = package["downloadLocation"].split("://")[-1]
+            product = "pkg:git/" + url.removesuffix("/").removesuffix(".git")
+        product_elements.setdefault(product, set()).add(element)
 
-                if cve_id not in cves:
-                    cves[cve_id] = {
-                        "cve_id": cve_id,
-                        "link": ref.get("referenceLocator"),
-                        "elements": set(),
-                    }
-                cves[cve_id]["elements"].add(element)
+    for statement in vex["statements"]:
+        if statement["status"] in ("fixed", "not_affected"):
+            continue
+        vulnerability = statement["vulnerability"]
+        cve = cves.setdefault(
+            vulnerability["name"],
+            {"aliases": vulnerability.get("aliases", []), "elements": set()},
+        )
+        for product in statement["products"]:
+            cve["elements"] |= product_elements.get(product["@id"], {product["@id"]})
 
     result_list = []
     cve_items = list(cves.items())
@@ -297,6 +305,7 @@ def main():
         description="Convert an SPDX JSON SBOM to a markdown CVE report."
     )
     parser.add_argument("input", type=Path, help="Input SPDX JSON file")
+    parser.add_argument("vex", type=Path, help="Input OpenVEX JSON file")
     parser.add_argument(
         "-o",
         "--output",
@@ -310,8 +319,10 @@ def main():
     try:
         with args.input.open(encoding="utf-8") as f:
             spdx = json.load(f)
+        with args.vex.open(encoding="utf-8") as f:
+            vex = json.load(f)
 
-        result = collect_cves(spdx)
+        result = collect_cves(spdx, vex)
         cve_output = args.output
         if not cve_output.name.endswith(".md.html"):
             cve_output = args.output.parent / (args.output.stem + ".md.html")

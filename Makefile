@@ -334,9 +334,9 @@ generate-spdx-vuln-reports: generate-spdx-sbom-reports
 ifeq ($(SPDX_SBOM_WITH_VULN), false)
 	@echo "Vulnerability scanning is disabled, skipping CVE report generation"
 else
-	utils/spdx-vuln-report.py ${SPDX_SBOM_DIR}/platform.spdx.json 	-o ${SPDX_SBOM_DIR}/platform-vulns.md.html
-	utils/spdx-vuln-report.py ${SPDX_SBOM_DIR}/sdk.spdx.json 		-o ${SPDX_SBOM_DIR}/sdk-vulns.md.html
-	utils/spdx-vuln-report.py ${SPDX_SBOM_DIR}/components.spdx.json 	-o ${SPDX_SBOM_DIR}/components-vulns.md.html
+	utils/spdx-vuln-report.py ${SPDX_SBOM_DIR}/platform.spdx.json ${SPDX_SBOM_DIR}/platform.vex.json 	-o ${SPDX_SBOM_DIR}/platform-vulns.md.html
+	utils/spdx-vuln-report.py ${SPDX_SBOM_DIR}/sdk.spdx.json ${SPDX_SBOM_DIR}/sdk.vex.json 		-o ${SPDX_SBOM_DIR}/sdk-vulns.md.html
+	utils/spdx-vuln-report.py ${SPDX_SBOM_DIR}/components.spdx.json ${SPDX_SBOM_DIR}/components.vex.json 	-o ${SPDX_SBOM_DIR}/components-vulns.md.html
 endif
 
 generate-all-spdx: generate-spdx-vuln-reports spdx-manifest markdown-manifest-spdx sbomber-manifest-spdx
