@@ -14,6 +14,7 @@ variables:
   make-args: >-
     CONFIG_PREFIX=%{install-root}%{prefix}
     KCONFIG_NOTIMESTAMP=1
+    O="%{build-dir}"
     PREFIX="%{prefix}"
   make-install-args: >-
     %{make-args}
@@ -22,21 +23,33 @@ variables:
   make: make %{make-args}
   make-install: make -j1 %{make-install-args}
 
-
-
-
 config:
   configure-commands:
   - |
-    %{kconfig-merge-config} %{kbuild-defconfig}
+    mkdir %{build-dir}
+    %{make} %{kbuild-defconfig}
+    for fragment in %{kconfig-fragments-dir}/*; do
+      %{kconfig-merge-config} -O %{build-dir} -m %{build-dir}/.config ${fragment}
+    done
+
+    # yes "" | %{make} oldconfig
+#  - |
+#    missing_configs=0
+#    for config in $(cat %{kconfig-fragments-dir}/*); do
+#      if ! has "${config}"; then
+#        echo "Missing ${config}" 1>&2
+#        missing_configs=1
+#      fi
+#    done
+#    [ "${missing_configs}" = 0 ]
 
   build-commands:
   - |
-    cd %{build-dir} && %{make}
+    %{make}
 
   install-commands:
   - |
-    cd %{build-dir} && %{make-install}
+    %{make-install}
 
   strip-commands:
   - |
@@ -44,8 +57,13 @@ config:
 
 environment:
   MAKEFLAGS: -j%{max-jobs}
+  MAXJOBS: "%{max-jobs}"
   V: 1
+
+  KBUILD_BUILD_TIMESTAMP: 'Thu Nov 10 15:00:00 UTC 2011'
+  KBUILD_BUILD_USER: 'tomjon'
 
 environment-nocache:
 - MAKEFLAGS
+- MAXJOBS
 - V
