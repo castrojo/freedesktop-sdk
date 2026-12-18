@@ -25,7 +25,7 @@ import os
 import shutil
 from pathlib import Path
 
-from buildstream import Source, utils
+from buildstream import Source, SourceError, utils
 
 #
 # Soft import of buildstream symbols only available in newer versions
@@ -47,8 +47,6 @@ class KConfigFragmentsSource(Source):
             "destination",
         ]
 
-        self.destination = node.get_str("destination", "*")
-
         node.validate_keys(Source.COMMON_CONFIG_KEYS + CONFIG_KEYS)
 
         self.path = self.node_get_project_path(
@@ -56,15 +54,19 @@ class KConfigFragmentsSource(Source):
         )
         self.fullpath = Path(self.get_project_directory()).joinpath(self.path)
 
+        self.fragments = node.get_str_list("fragments")
+
+        self.destination = node.get_str("destination", ".config-fragments")
+
     def preflight(self):
         pass
 
     def __get_fragments(self) -> [str]:
         for f in self.fragments:
-            yield str(self.fullpath.join(f))
+            yield str(self.fullpath.joinpath(f))
 
     def get_unique_key(self):
-        return [utils.sha256sum(p) for p in self.__get_patches()]
+        return [utils.sha256sum(p) for p in self.__get_fragments()] + ['etra']
 
     def is_resolved(self):
         return True
@@ -85,27 +87,27 @@ class KConfigFragmentsSource(Source):
         pass
 
     def __get_staged_fragments(self, directory):
-        return Path(destination).iterdir()
+        return Path(directory).iterdir()
 
     def stage(self, directory):
-        destination = Path(directory).join(self.destination)
+        destination = Path(directory).joinpath(self.destination)
         destination.mkdir(exist_ok=True)
 
         existing_staged_fragments = [
-            int(name.split("-", 1)[0])
-            for name in self.__get_staged_fragments(directory)
-            if name.split("-", 1)[0].isdigit()
+            int(f.name.split("-", 1)[0])
+            for f in self.__get_staged_fragments(directory)
+            if f.name.split("-", 1)[0].isdigit()
         ]
         index = max(existing_staged_fragments, default=-1) + 1
 
-        with self.timed_activity(f"Staging kconfig fragments from: {self.path}"):
+        with self.timed_activity(f"Staging kconfig fragments from: {self.path} to {self.destination}"):
             for fragment in self.__get_fragments():
                 fragment_path = Path(fragment)
 
                 if not fragment_path.is_file():
                     raise SourceError(f"Not a regular file: {fragment_path}")
 
-                name = f"{index:06d}-{fragment_path.basename()}"
+                name = f"{index:06d}-{fragment_path.name}"
                 shutil.copy2(fragment_path, destination.joinpath(name))
                 index += 1
 
