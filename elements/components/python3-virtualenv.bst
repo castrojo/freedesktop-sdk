@@ -24,4 +24,4 @@ sources:
 - kind: git_repo
   url: github:pypa/virtualenv.git
   track: '*.*.*'
-  ref: 21.17.5-0-g6648f165e5ea7815321ee42fe6cc5592983a2430
+  ref: 21.19.0-0-gbc81ac59f13d07485351d6d2d2bfd0eebb56bd4c
