@@ -6,28 +6,22 @@ sources:
   url: github:KhronosGroup/Vulkan-Headers.git
   directory: vulkan-headers
   track: vulkan-sdk-*
-  ref: vulkan-sdk-1.4.363.0-0-g6802bb4733b63ed5efd3adb308a6c885ef180ea1
+  ref: vulkan-sdk-1.4.370.0-0-gca4ece43971296ea761ab4d80425b2bdc142db71
 - kind: git_repo
   url: github:KhronosGroup/Vulkan-Tools.git
   directory: vulkan-tools
   track: vulkan-sdk-*
-  ref: vulkan-sdk-1.4.363.0-0-g6fe2055cf2fa921d52a4c6a31528cfc279a6977f
+  ref: vulkan-sdk-1.4.370.0-0-g3013c784b9227d953e405510c176fe6145c01da4
 - kind: git_repo
   url: github:KhronosGroup/SPIRV-Headers.git
   directory: spirv-headers
   track: vulkan-sdk-*
-  ref: vulkan-sdk-1.4.363.0-0-g496543121ce6419f23d6fa5d7194ba66c36212d2
-- kind: patch
-  directory: spirv-headers
-  path: patches/spirv-headers/0001-support-for-SPV_INTEL_subgroup_bitcast_shuffle-634.patch
-- kind: patch
-  directory: spirv-headers
-  path: patches/spirv-headers/0002-Add-headers-for-SPV_EXT_bfloat16_arithmetic-extensio.patch
+  ref: vulkan-sdk-1.4.370.0-0-gfb1379425b16e58dcbdda7be0f8604a7f5cdce78
 - kind: git_repo
   url: github:KhronosGroup/SPIRV-Tools.git
   directory: spirv-tools
   track: vulkan-sdk-*
-  ref: vulkan-sdk-1.4.363.0-0-gef96ed763b43b59b33b31b362f09a02b729fa1c9
+  ref: vulkan-sdk-1.4.370.0-0-g340b4c41f92610d914abbf3754ba2354856a580f
 - kind: patch
   directory: spirv-tools
   path: patches/spirv-tools/Remove-libSPIRV-Tools-shared.so.patch
@@ -35,14 +29,14 @@ sources:
   url: github:KhronosGroup/glslang.git
   directory: glslang
   track: vulkan-sdk-*
-  ref: vulkan-sdk-1.4.363.0-0-ge1b562a8bed273a02f30b59b66a5d499793cede5
+  ref: vulkan-sdk-1.4.370.0-0-gd1af4663be4afac702c852479b233a93272165b9
 - kind: git_repo
   url: github:KhronosGroup/Vulkan-Loader.git
   directory: vulkan-icd-loader
   track: vulkan-sdk-*
-  ref: vulkan-sdk-1.4.363.0-0-gfa218055ff4948b159f31d43f800c808a13d51df
+  ref: vulkan-sdk-1.4.370.0-0-g664d675319b3b59671709f9af46563ac65a51e6b
 - kind: git_repo
   url: github:zeux/volk.git
   directory: volk
   track: vulkan-sdk-*
-  ref: vulkan-sdk-1.4.363.0-0-g54fc0d7a72887cbfc5b030d26897b2b40ac53fb8
+  ref: vulkan-sdk-1.4.370.0-0-g14a0f437cd0991f7615044b0664d2fc297e95363
