@@ -22,5 +22,5 @@ sources:
   exclude:
   - '*rc*'
   ref:
-    sha256sum: 0d80590cc4d9a7b0ef96537fe9e4dcb5abc9219eea11c8f1db59156940a8ea68
-    suffix: 27/0a/5c3fb7b817c1ff3be1813a36ffc22cfdd92777109d6e630b7eead6a26eb8/protobuf-7.37.0.tar.gz
+    sha256sum: 31850dc4fd9169be656bcf8f02821cf58f952e50470e5d528490e07d0cdf6019
+    suffix: 09/7c/fce343fae4aba7b09f027d29c98eb005dc464f7ba12eb3b6b43187c3a178/protobuf-7.37.1.tar.gz
