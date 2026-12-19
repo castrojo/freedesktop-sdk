@@ -38,7 +38,7 @@ sources:
   - '*beta*'
   - '*macfix*'
   - "*android*"
-  ref: libreoffice-26.8.4.1-0-g202af4c7ed7386e6292e9c702dc249e64cfd1787
+  ref: libreoffice-27.2.0.1-0-ge036395c0990961e53b27a0c5ae1665fdbff3c21
 - kind: local
   path: files/dictionaries/install_dicts.py
 - kind: local
