@@ -16,6 +16,6 @@ sources:
 - kind: git_repo
   url: github:vim/vim.git
   track: v*
-  ref: v9.2.1514-0-g9f991e84ad2177f94d4223aa570c40dd8a40f8b1
+  ref: v9.2.1547-0-g6b6f60a920896c753b02666209c2482f744f6c58
 - kind: patch
   path: patches/vim/vim-not-show-in-gnome.patch
