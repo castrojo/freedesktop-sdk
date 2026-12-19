@@ -18,18 +18,18 @@ sources:
 - kind: git_repo
   url: github:google/osv-scanner.git
   track: v*.*.*
-  ref: v2.7.1-0-g02f96a40691c2d155fdda799af436e111231e365
+  ref: v2.8.0-0-g5c1b03db0f3b2748c69987dccbe5b360ed0135f7
 - kind: go_mod_vendor
   ref:
   - module: bitbucket.org/creachadair/stringset
     version: v0.0.14
     sha256sum: d7365878cb8a70a2e212fe891095d5a6f9c4a30d899f583ea6a9c76483b6c41c
   - module: charm.land/glamour/v2
-    version: v2.0.1
-    sha256sum: c4a98f4e576cce274b8724ff6a8e71d8b2c022a1bc4b468e82725063d8f1c039
+    version: v2.1.0
+    sha256sum: 264b0c20d68766957fe0f8e83f4f7c26817343d7f66b3e84053ff74d2f47c2a3
   - module: charm.land/lipgloss/v2
-    version: v2.0.6
-    sha256sum: 26b77e3a8159d4d084d04a32c63db22cf9a48553d3eee1b488e478b1bb592c23
+    version: v2.1.1
+    sha256sum: 8c5c37f87ebc16ed10885ca1f21091a6694ae5e00fa9f479a28675df31077b89
   - module: cloud.google.com/go/compute/metadata
     version: v0.9.0
     sha256sum: f97e35d1c96239b8574054a77e312c95d2c82a89c21daf46ffeaea6d5fc59eca
@@ -37,29 +37,53 @@ sources:
     version: v1.0.2
     sha256sum: 67d2e9d83ca57d3a8ce1a0e0e626a7c03753b3966b58b41b95e97ca4e7b2c640
   - module: deps.dev/api/v3
-    version: v3.0.0-20260811035547-133c155ce203
-    sha256sum: 6b9bfac967844956b400a97f20dd1ad9407119bf32d0f6ede29f74a1798c402f
+    version: v3.0.0-20261124225914-319c5d33029f
+    sha256sum: c28ef745660382824deb3b59609dff051bff634c44d93356aebced51900fac93
   - module: deps.dev/api/v3alpha
-    version: v0.0.0-20260811035547-133c155ce203
-    sha256sum: c5e0c0c16b766dd83e9dbece0dba441bfde4dc6045595d40fe44e0624dd1ea4e
+    version: v0.0.0-20261124225914-319c5d33029f
+    sha256sum: 78dfe7dc9bcb6c34b7af3f72f2f10cc0db740e8c934a4d22eb11f055d5c4ab8c
   - module: deps.dev/util/maven
-    version: v0.0.0-20260928000106-0e158e8db197
-    sha256sum: 07cad3fcc54b37678b9eb8a396465fd7930444a4153b175495f756d3e2061c9d
+    version: v0.0.0-20261124225914-319c5d33029f
+    sha256sum: b710ebaa8d3579cc300d55536dac475e6e601bddb0133c67033a8a0cb44c09b2
   - module: deps.dev/util/pypi
-    version: v0.0.0-20260727054525-2946ae4a6141
-    sha256sum: 4c9d2733e4fff1d428d1e68061b9f047019b7d5ef827c8583faa8e02a97b6902
+    version: v0.0.0-20261124225914-319c5d33029f
+    sha256sum: 31780f66e679a7049c61927751139127927f243dd03a346eeb92a56a866d2c62
   - module: deps.dev/util/resolve
-    version: v0.0.0-20260727054525-2946ae4a6141
-    sha256sum: c07173425337f570040b50758fee08373fc91817b266ccf95890cfcf22e34f57
+    version: v0.0.0-20261124225914-319c5d33029f
+    sha256sum: 099f56287667a32539874a9919d528015a2312e457476f65abebc42a7a70a03f
   - module: deps.dev/util/semver
-    version: v0.0.0-20260727054525-2946ae4a6141
-    sha256sum: 1e7c84fcfb3df5a9886f1c2e1bab6d3c81eda35f41a84ed301ab558f709b91c2
+    version: v0.0.0-20261124225914-319c5d33029f
+    sha256sum: ecf828b093a27f6bb4f9918d114537791bff5c23cdb5612af85979e69404c9ac
+  - module: filippo.io/edwards25519
+    version: v1.1.1
+    sha256sum: 7e620dc84053ca8bf68180bbeada20ff586b1b9ebd8398039a5f7d5da17d3bb3
+  - module: github.com/Azure/azure-sdk-for-go/sdk/azcore
+    version: v1.21.1
+    sha256sum: bce75c3fd1221d3d265127e1657046d343aed468e0060fd3ee61d33d63c54b3d
+  - module: github.com/Azure/azure-sdk-for-go/sdk/azidentity
+    version: v1.13.1
+    sha256sum: 98012cfee26379a030c430ee2218c396201a9f9a35f17867c6f5c8a7cb6839a5
+  - module: github.com/Azure/azure-sdk-for-go/sdk/internal
+    version: v1.12.0
+    sha256sum: 27800de3838500d4f3a0aaacea147fb49e0da3a7a6079a595c3e9d42df116ecf
+  - module: github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/azkeys
+    version: v1.3.1
+    sha256sum: 34740c5c58f089c2d63be1db15feb819d10cb53ab2d287ad1970787adf224241
+  - module: github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/internal
+    version: v1.1.1
+    sha256sum: e250d791858224f096d42574fa790f8dbb6b5beca9231ff3cf94dfc644b03137
+  - module: github.com/AzureAD/microsoft-authentication-library-for-go
+    version: v1.7.0
+    sha256sum: bb6dabca00ee01efafe642c55110d35bd28e9619cebeef604e4d6e6237ea73ca
   - module: github.com/BurntSushi/toml
     version: v1.6.0
     sha256sum: 01f03d6c3f4bfee108bda3202407b54ac0c295b8302a1315512f12ac05011fd8
   - module: github.com/CycloneDX/cyclonedx-go
     version: v0.12.0
     sha256sum: d40307bf6f8cbe7f295909d17ac4e2127ef204e82fb9e37397a59f91fd220ff3
+  - module: github.com/DATA-DOG/go-sqlmock
+    version: v1.5.2
+    sha256sum: 90fe926f15f778bd06cee8b68a33c2b7f4a28fcdf0ff40888ff30d37b4b52202
   - module: github.com/GehirnInc/crypt
     version: v0.0.0-20230320061759-8cc1b52080c5
     sha256sum: bf4413da2ccf5f498ae214b83f0b6095ac4463f967cdb7fe14a5803c593a886f
@@ -67,8 +91,8 @@ sources:
     version: v0.6.3-0.20251027160822-ad3df93bed29
     sha256sum: 6507326885292057ef1bf96a9d6a9300b1695f88a49b34f77fcfdf2a219c276c
   - module: github.com/Microsoft/hcsshim
-    version: v0.15.0-rc.1
-    sha256sum: 1f22b2c814bc4267df09975f4f41a9980ca45c86ac175ccadad1a189a1f7ddaf
+    version: v0.15.0-rc.4
+    sha256sum: 1a6d05fdeefddeb80e3e1823236bdd6b407ac5486532a1367d170c51973c355a
   - module: github.com/ProtonMail/go-crypto
     version: v1.4.1
     sha256sum: 70bbdc0f9e926738193aed968f7901efab41493752277c4c94c9b751aa55c42a
@@ -129,9 +153,12 @@ sources:
   - module: github.com/ayoubfaouzi/pkcs7
     version: v0.2.3
     sha256sum: aa5ac750dad3d1885e1d2c6379463aef774339f5897fc1178f4ccbbd0cb375e7
-  - module: github.com/bazelbuild/buildtools
-    version: v0.0.0-20260716142318-04cf7de1434f
-    sha256sum: 59b460c2486aad5f5ccebd018969eb447aef127aecc6b30f5b706d245663e719
+  - module: github.com/bazel-contrib/buildtools/v10
+    version: v10.2.0
+    sha256sum: fb60f96b6ffcb6b0623947c3655689af9af1f3b9098d44eb604f7be6c1623550
+  - module: github.com/bits-and-blooms/bitset
+    version: v1.24.6
+    sha256sum: 755718ffe81e5e54a3f15e46ca3573e0d52fdfbcdcbe40ecc7021834d80f57df
   - module: github.com/bradleyjkemp/cupaloy/v2
     version: v2.8.0
     sha256sum: fa73841b46ae55cc098f7739338825e574441c44eb9271d2ceab75acc0db3ed7
@@ -157,8 +184,8 @@ sources:
     version: v0.0.0-20260811164956-006e29f97886
     sha256sum: f05a2aac1310f73700c7587db28429dacd345b1d68ca50c05048f9ac989c0f7f
   - module: github.com/charmbracelet/x/ansi
-    version: v0.11.8
-    sha256sum: ac0870e7be61cbffe23d06404c77cfd43e11e162e1c79a4bf3bfaf57036d7407
+    version: v0.11.10
+    sha256sum: 2abd6eca05456475e5b9ae68c28a829cfa00ae16918e0efadba01220a0801df8
   - module: github.com/charmbracelet/x/cellbuf
     version: v0.0.15
     sha256sum: 2c5c421edef869c7f4b7b3fa29530a66897134764d95a750eed59ed5886d84f7
@@ -187,17 +214,17 @@ sources:
     version: v1.6.4
     sha256sum: bc44d9316fad1a8657714cbf91ed2103bcc47934765e8ee471e174e8722e9242
   - module: github.com/compose-spec/compose-go/v2
-    version: v2.14.0
-    sha256sum: f54927905e5d2ae194da4c9b66e642ab26e6e35986d130514269e5ad5d561434
+    version: v2.16.1
+    sha256sum: 175627961a4819edd5dc0e37ef93201c6cc69e0c47dd2709b26bd7d600020ada
   - module: github.com/containerd/cgroups/v3
     version: v3.1.3
     sha256sum: 44f3fecb3be9b7ac3cd7b538dc47e19109607a1b56eb961506eef64c34597cf4
   - module: github.com/containerd/containerd/api
-    version: v1.11.1
-    sha256sum: 84be1a24db4773cbac5bd2e46057041947e6008e5ab300228b160ed6bd691327
+    version: v1.12.0
+    sha256sum: 4ab15ee9c8ffe50c31cdc50cd6ea02f4e761bc7ff7a913092e0a6c6199344a6c
   - module: github.com/containerd/containerd/v2
-    version: v2.3.3
-    sha256sum: 2da41dbc385cee1a4963a7424a6254de701e9045cfb9292cff5d8a57ed6d3ea9
+    version: v2.4.2
+    sha256sum: 4e40347c8cd23baf35e773109bd8499948d72f1638eff092ee10ed4f400e9b75
   - module: github.com/containerd/continuity
     version: v0.5.0
     sha256sum: bc1857ce83f4d08781284557b9b3a31e2044b2c8143c83494ac55ab90cf61a07
@@ -211,11 +238,14 @@ sources:
     version: v1.1.0
     sha256sum: b139b81b236b29613edffca908d29753b9f49a4d2e3ea472e16162b4bfdcdbc2
   - module: github.com/containerd/log
+    version: v0.2.0
+    sha256sum: e12cd8035cf414f46e557a7e47e507780ed10e82e2e515c4f3eddd9c6b5839c2
+  - module: github.com/containerd/log/otel
     version: v0.1.0
-    sha256sum: 2008faf206ec820e7fc3d40baba924936c21347dafad4a7ff122fa90e26e57d7
+    sha256sum: 42828dda674560656a7e60bec959137d7c8da97dbd106ed36d7ee9b3dec0b98a
   - module: github.com/containerd/platforms
-    version: v1.0.0-rc.4
-    sha256sum: ca98ec9fae23a02c54653aff728e7ccec440d1866eb9bcb1d47c0e553b26d24d
+    version: v1.0.0-rc.5
+    sha256sum: 94a3ea9af1dc123c10a494884987e33cfac04b8ebc09d057a2aa90fc95654977
   - module: github.com/containerd/plugin
     version: v1.1.0
     sha256sum: e1f803ef59e9194c5a092c37dd8d34a2e0c7a5c6c7afb6b04c4344b452b73c84
@@ -235,8 +265,8 @@ sources:
     version: v0.0.0-20240306090643-c67ab88f10cb
     sha256sum: aac23daf12cf80266a8b2657dff94e6431c872a95885e109271d624fe62be042
   - module: github.com/diskfs/go-diskfs
-    version: v1.7.0
-    sha256sum: 1b443c0e026f74dfbd6442ef181ccc076a75b37b08890b69cfb30586e4adcf98
+    version: v1.9.4
+    sha256sum: 4f8acbe8da9b3fb057bcaff97ea2e2906a4c5e588d5c112420be6ced0b106934
   - module: github.com/distribution/reference
     version: v0.6.0
     sha256sum: 08232852a7a908263599777daab50e4306bd877e2467df036206367496122bcc
@@ -247,14 +277,14 @@ sources:
     version: v1.12.0
     sha256sum: dac93d7598b95a6a2c8b334f98078c77d22e29a85b4f73573591bcda65406636
   - module: github.com/docker/cli
-    version: v29.7.1+incompatible
-    sha256sum: ba93019d56e5345c63d7f78c4fcce4ca42a4afa464b91eab138c18bf93c5a31d
+    version: v29.7.2+incompatible
+    sha256sum: d532f44e62ee4d1f43ef4bdd27ccaf2a22a22044151df61908169c7baa4abdd5
   - module: github.com/docker/docker-credential-helpers
     version: v0.9.8
     sha256sum: e48517c81480520bda12dd1636260c081fe82fe1fe09c3bb6941a7a122441887
   - module: github.com/docker/go-connections
-    version: v0.8.1
-    sha256sum: 5e442ebd8f4006f2bc0ef192dd4813da487f94d34a2aa662c5b9b964742e2565
+    version: v0.8.2
+    sha256sum: 21a93233185080e27e212d819ccfecd98fa0b071b1de16eb64d6090bbfdcdb46
   - module: github.com/docker/go-units
     version: v0.5.0
     sha256sum: 039d53ebe64af1aefa0be94ce42c621a17a3052c58ad15e5b3f357529beeaff6
@@ -270,9 +300,6 @@ sources:
   - module: github.com/edsrzf/mmap-go
     version: v1.2.0
     sha256sum: 1ec1c0d3b80ad3259bb66e09e8bf2b7e1de2ce0928c8c6d6fcbe982bb00f8d75
-  - module: github.com/elazarl/goproxy
-    version: v1.7.2
-    sha256sum: 5459c32a441fe243c3129654d55632421a3068050df1bef70f133c46ed706532
   - module: github.com/elliotwutingfeng/asciiset
     version: v0.0.0-20260801111138-45c5fff54b41
     sha256sum: 159465bfc461b083291d5383c08cc923ceac26179a8301daf2dcb0cd6446e3a8
@@ -292,8 +319,8 @@ sources:
     version: v0.3.4
     sha256sum: d72810038e35518d5558e69d4f06a054cb3be66af456d0f2ef07b9262b7276e9
   - module: github.com/gkampitakis/go-snaps
-    version: v0.5.25
-    sha256sum: 3a0ce484b7078d5ce608c2fd887848d4029a5ebfbe90e709dddc4a63ad40ea14
+    version: v0.5.26
+    sha256sum: 4108ea05efea1e8ec0f2406706cab089baea4e83da603d9bd87e85ee4b2534eb
   - module: github.com/glebarez/go-sqlite
     version: v1.20.3
     sha256sum: e494f16ce62620e2bbf641542876996b385d69de755e6ec571504945cbc9c710
@@ -313,8 +340,8 @@ sources:
     version: v4.3.2-0.20231010084843-55a94097c399
     sha256sum: 50918111651335001cd5837ba71283647baab911842a20d233381148752100c2
   - module: github.com/go-git/go-git/v5
-    version: v5.19.3
-    sha256sum: 7c4113f00a23f361a6e8b5063f981f09a981686e374271ab6dd5a613ee4fe763
+    version: v5.19.4
+    sha256sum: 0a18379d0394a4ca33760a7d4b2c43381e06037ad47ad89038c009139bb8d8b2
   - module: github.com/go-logr/logr
     version: v1.4.4
     sha256sum: 3ab107c1d280ce798eaa744efd595982fa709d4023f3f38d24189827483c1710
@@ -327,24 +354,33 @@ sources:
   - module: github.com/go-restruct/restruct
     version: v1.2.0-alpha
     sha256sum: 54bb2e4a7ca297c8580e54d9c879d2ecffddd97992c6c763cbe527daf6b04ad2
+  - module: github.com/go-sql-driver/mysql
+    version: v1.9.3
+    sha256sum: fa0066aaca3f8932270d62c75dfdb291a0a1a38505464910de6c83a1332e161e
   - module: github.com/go-test/deep
-    version: v1.0.8
-    sha256sum: 233399e19c35bf44f21357b8424e484dd76c0950a0d87f51c0dacb23a52ea346
+    version: v1.1.1
+    sha256sum: 52844b1cc8b3e4e5613bef80f0f88b02d73edb3c6b24d58f14a20c76d86cb2dc
   - module: github.com/go-viper/mapstructure/v2
     version: v2.5.0
     sha256sum: 326f8e00f648af4ae8e6e18c606325e4206a92d6ed42f486dc2f4da8e1897547
   - module: github.com/gobwas/glob
-    version: v0.2.3
-    sha256sum: 0cfe486cd63d45ed4cb5863ff1cbd14b15e4b9380dcbf80ff26991b4049f4fdf
+    version: v1.1.0
+    sha256sum: 64b6adb1ee7fc22b74fa1d132e4c57f5bd3730f77948b174fe5f51e60394dd88
   - module: github.com/goccy/go-yaml
     version: v1.19.2
     sha256sum: 9ea8b466385c1ecf61fa55b68e409ea048b3d7fb1178eba66c1e24a7a30dfffb
   - module: github.com/gohugoio/hashstructure
-    version: v0.6.0
-    sha256sum: 4bd82809c462527e3ee2a1b1eef0f56418b2a82082231e315d6bb10cd691a836
+    version: v1.1.0
+    sha256sum: ad6a7986a558ae767a5cf91b78b7aa61f00b6129145d1f4bd6b31e6c1ce7dd9e
   - module: github.com/golang-jwt/jwt/v5
     version: v5.3.1
     sha256sum: 5c9a74494e2bc746cee56558b5473252af5767f7ea4044caa9ea0fa2a056fec7
+  - module: github.com/golang-sql/civil
+    version: v0.0.0-20220223132316-b832511892a9
+    sha256sum: 996885e1a4ab63cba0eb3f8663ec48d693507da71d5632840932d7a630fbc84d
+  - module: github.com/golang-sql/sqlexp
+    version: v0.1.0
+    sha256sum: 80215592aa894583e72096d7b585ee0635eb39c36667caeeb4a3c79da6c4f7af
   - module: github.com/golang/groupcache
     version: v0.0.0-20241129210726-2c02b8208cf8
     sha256sum: 163367355442a630b12b0b452892cd98e99fcfdf7e40b68d358be73479cc1c23
@@ -364,8 +400,8 @@ sources:
     version: v0.4.3
     sha256sum: 9359ac98ff69ed2f3c51e3b2c9e3ab4cc16ca7d54dfe310fa5d258bd5decdfb5
   - module: github.com/google/osv-scalibr
-    version: v0.5.4-0.20261105012210-c80efcc25cd9
-    sha256sum: 83bcec8cfbc7c3d32139c98f47c2e0a5f5e482bf73a78081c297f0fd5d78c419
+    version: v0.5.5-0.20261215123619-5246807f6ff8
+    sha256sum: f2f07055056a661c4137c1457e3c87011671f3c0f92dc3b1685f0096eac8a814
   - module: github.com/google/pprof
     version: v0.0.0-20260802141513-ef3492d7dac3
     sha256sum: ac456417ec911aaa66b5440a85c39d7e5a649532e77fe9ba26c1d03112c5c35d
@@ -382,8 +418,8 @@ sources:
     version: v1.0.3
     sha256sum: a10c3942f09bc5132268d22d4bb9d0c1849122d533fe8cdf65ea69da05cebbaf
   - module: github.com/ianlancetaylor/demangle
-    version: v0.0.0-20261012173340-cbb8aaea4290
-    sha256sum: 4eefdde3995627dc93fdb9be8446c44cd371cf8077fb662ca41db2303555ef40
+    version: v0.0.0-20261130012334-e0087895d102
+    sha256sum: 3d4e30e363e77b92b538e4015b0a3b0b7e82b1de6f4e18bb382d47333aa35c9e
   - module: github.com/icholy/digest
     version: v1.2.0
     sha256sum: 5ff9d8b2a7dcae0d50b57060035258b3d85f6a8afff00d6bf9d0e3ab37137a06
@@ -391,8 +427,8 @@ sources:
     version: v0.0.0-20150711004518-d14ea06fba99
     sha256sum: 4cd0955abeea43dc4b5a08b8769e696109e0376f2a113a9b8eff13cc90cac1c7
   - module: github.com/jedib0t/go-pretty/v6
-    version: v6.8.3
-    sha256sum: f6dfe2ff3f738dd91ba406aaffebdeb81a1b85edb240aec33f64306551373358
+    version: v6.9.5
+    sha256sum: 87ae8d9d5d1b28f37dc3d7fe4d30eb4ec80a3485007ab4738f97e3a37fd255e0
   - module: github.com/kevinburke/ssh_config
     version: v1.6.0
     sha256sum: cb3e2a23c10382dac238ea51ed1162c75cb7e986532d1ce92a2051469ca24e44
@@ -408,9 +444,15 @@ sources:
   - module: github.com/kylelemons/godebug
     version: v1.1.0
     sha256sum: dbbd0ce8c2f4932bb03704d73026b21af12bd68d5b8f4798dbf10a487a2b6d13
+  - module: github.com/lib/pq
+    version: v1.11.2
+    sha256sum: 108e4a9974bbb750b5291e729d9f1f60cea56786080f1f347c7152c239def083
   - module: github.com/lucasb-eyer/go-colorful
     version: v1.4.1
     sha256sum: 399a71ecf3e3aaa0af96a779f1c106688b095dbfd0a85455a7c706d3d7ff9ebd
+  - module: github.com/lufia/plan9stats
+    version: v0.0.0-20211012122336-39d0f177ccd0
+    sha256sum: 94730432c565c238cb839bb4fa55bec3b3a19b592af0f7d1418a26a48f8359c6
   - module: github.com/lunixbochs/struc
     version: v0.0.0-20241101090106-8d528fa2c543
     sha256sum: c6ec6530e2046fba943d714e4ccf8dda6e842b5e7529fc7c4bdbd61f347b6911
@@ -439,11 +481,14 @@ sources:
     version: v1.0.27
     sha256sum: dbbc62b06600331e29a4d453b8b3e95b1ba48e50baddfd981a3825f8d0043011
   - module: github.com/micromdm/plist
-    version: v0.2.2
-    sha256sum: 84ccdf73b3b59bdfd665ebfe7da0ba64f03cdf2bbdd215206f7d1a4ede4dce64
+    version: v0.3.0
+    sha256sum: 513c0221a2122efccadab2e06213a150dd53fe993c6452662290268bb1a4ee43
+  - module: github.com/microsoft/go-mssqldb
+    version: v1.9.6
+    sha256sum: ac029fb8a992a77246aafe601f0c64cf7ceeac2c923c92588fd6d16b9acbb516
   - module: github.com/moby/buildkit
-    version: v0.32.2
-    sha256sum: b87028619779a42901292ee0664deb75838cbf7a6e28a8ed5045dcba1083c4ae
+    version: v0.33.1
+    sha256sum: f8c4fe92eed83eccb471b86c5972f55864ecfaf63f27534b3d499c5062de6183
   - module: github.com/moby/docker-image-spec
     version: v1.3.1
     sha256sum: e3fe212be410465c0cae032baa7e2c7282b9bb878f081f00549333edc260c306
@@ -451,17 +496,14 @@ sources:
     version: v1.0.1
     sha256sum: f07361346d12a24e168db7fb2f21281883bee6060f1aedf7507bccf20c4a793f
   - module: github.com/moby/moby/api
-    version: v1.55.0
-    sha256sum: 5e6428e58b17018a8e1ecffb176dbdffc7678b97f7bf4f50fd3f814747de4847
+    version: v1.56.1
+    sha256sum: de5d5f59f04bd5a3b531b85d99e25bdb81acc45c68ee23febcba2b93aef2af05
   - module: github.com/moby/moby/client
-    version: v0.5.1
-    sha256sum: 1fbfaea19d085d23f99d47352f0665713c11986b383b8209625abac6db2e04b2
+    version: v0.6.2
+    sha256sum: 47dcb0c5f386072be63eebd9d3a9ccb6977aab952edef42034bb79d7c9aeda69
   - module: github.com/moby/sys/mountinfo
     version: v0.7.2
     sha256sum: 94f79687bc3b72ca4cc60fafda851454fefc0ef04bdb4499e8c7c2b2e231b5d3
-  - module: github.com/moby/sys/sequential
-    version: v0.7.0
-    sha256sum: 7079b80c6b1ce943a924f1b6daa9fc05ba8ce1c6e37da354dca5aada6510291b
   - module: github.com/moby/sys/signal
     version: v0.7.1
     sha256sum: 8c3853bc4ba4f283f7fccde5c548e93c3613db46f5209394a60cdbbc3eaf4f42
@@ -469,11 +511,11 @@ sources:
     version: v0.4.1
     sha256sum: acfdb68bda18ee112adacf55e0b20752a1f5633c55fb020f2a10a9b2eeaec46a
   - module: github.com/moby/sys/userns
-    version: v0.1.0
-    sha256sum: 24c102bcc418dedc378fbcaa53b10251b35042f2e86bf088f773250064fe3080
+    version: v0.2.1
+    sha256sum: fd69e7793f9753dc0e5b6c6f600ebbbf3b613d5356fe862110fe811e6544f746
   - module: github.com/modelcontextprotocol/go-sdk
-    version: v1.8.0
-    sha256sum: f18a0f1664a13aa3f77208243f3e7d81c95c93c5714a76ba280c044cc2da0ec9
+    version: v1.9.0
+    sha256sum: 078908b76ec07cd821784b0b58dd99710db34c81572210368e1dd94a098d070d
   - module: github.com/mohae/deepcopy
     version: v0.0.0-20170929034955-c48cc78d4826
     sha256sum: 41ba726508a213f4af89e7d58937263ff778e352d591edd422d3a3dc3272585c
@@ -505,8 +547,8 @@ sources:
     version: v1.3.0
     sha256sum: 09e58e616eb70f2972ed19ada447dd661b298b39777adb0bbd35c94886bdbdf8
   - module: github.com/ossf/osv-schema/bindings/go
-    version: v0.0.0-20261026052736-6410c13304f9
-    sha256sum: b8e4c15345b4763f2ba097630b08794360ca2f642dad43f08adf203f9f8bbcf1
+    version: v0.0.0-20261204043741-55b2125a1ad8
+    sha256sum: 9ba92c3ef621e93725ca6fb6e63be927f3f566b53f6bb125fdb16f8cee06422b
   - module: github.com/owenrumney/go-sarif/v3
     version: v3.3.2
     sha256sum: 9052acd9ebf06ac674999c62b9c93c09eb509b2699ee01a3b28c1826925f2249
@@ -517,11 +559,14 @@ sources:
     version: v0.6.4
     sha256sum: 2c810021744da6d37335f1b467939180b4642db6e01dca1247d0168236d3fab7
   - module: github.com/pierrec/lz4/v4
-    version: v4.1.27
-    sha256sum: 702ad206ffeec8d3ac8bc1ce7e2d0b201fbc7683c8ab8758210172c54f03353f
+    version: v4.1.30
+    sha256sum: dc52bd874294d6575db90b25407e52259552a46b51f33bb58b39551fd9fb2221
   - module: github.com/pjbgf/sha1cd
-    version: v0.7.0
-    sha256sum: 5d641862b1f2ba4f19d99089a973663378dc446b1b42d6d381c5be8300fe5bd6
+    version: v0.8.0
+    sha256sum: 3e6ad3fbef30496e06ec3d04f3e8c5244ee944967308134a4f4df2aa81cb4933
+  - module: github.com/pkg/browser
+    version: v0.0.0-20240102092130-5ac0b6a4141c
+    sha256sum: 8524ae36d809564d1f218978593b5c565cf3ee8dccd035d66b336ad0c56e60d1
   - module: github.com/pkg/errors
     version: v0.9.1
     sha256sum: d4c36b8bcd0616290a3913215e0f53b931bd6e00670596f2960df1b44af2bd07
@@ -534,6 +579,12 @@ sources:
   - module: github.com/pmezard/go-difflib
     version: v1.0.0
     sha256sum: de04cecc1a4b8d53e4357051026794bcbc54f2e6a260cfac508ce69d5d6457a0
+  - module: github.com/power-devops/perfstat
+    version: v0.0.0-20210106213030-5aafc221ea8c
+    sha256sum: 3ef206586f26201742728d9ae351348179ae94bb8b0c7913aa1cdf0f13e24fd8
+  - module: github.com/rabbitmq/amqp091-go
+    version: v1.17.0
+    sha256sum: 467675ce9ad2df6c7f0736735dbe735c9fbb49cf53d8b79c8a2d170bd1b207b2
   - module: github.com/remyoudompheng/bigfft
     version: v0.0.0-20230129092748-24d4a6f8daec
     sha256sum: 9be16c32c384d55d0f7bd7b03f1ff1e9a4e4b91b000f0aa87a567a01b9b82398
@@ -567,12 +618,21 @@ sources:
   - module: github.com/sergi/go-diff
     version: v1.4.0
     sha256sum: 63aef1860b251af1421ba0a014a6bb08a60833f13f948f3d88d66754bb484f53
-  - module: github.com/shirou/gopsutil
-    version: v3.21.11+incompatible
-    sha256sum: 2079d749fb3bd347e9fd10418826ebf0d48ff5c171455060ef7d9bf842ccb8d9
+  - module: github.com/shirou/gopsutil/v3
+    version: v3.24.5
+    sha256sum: 95ae6f59bf23d3400d96bdd3b8c84117effbd59cfab6ab37bd667d4b0ed79518
+  - module: github.com/shoenig/go-m1cpu
+    version: v0.1.6
+    sha256sum: 0ceab2ec73ef7d1291bd7663dd39203ee7037ee9dccb6fc3381ad819bd8550d1
+  - module: github.com/shoenig/test
+    version: v0.6.4
+    sha256sum: c2f3912a0f4bb15e24d2c61beb63bd3093aafafb033c1ab71c0918c352df0781
+  - module: github.com/shopspring/decimal
+    version: v1.4.0
+    sha256sum: 751d4cd3460984afc72973d2a0df56ed9b10499c5cd0508d7f2207245d9e3315
   - module: github.com/sirupsen/logrus
-    version: v1.9.4
-    sha256sum: 3847d00c5ee6948f1ff0d0120bc343c55ce852becb7720f8f08f53eecfe9e437
+    version: v1.10.2
+    sha256sum: 73a40737da86682dd536ec2c87dff0f589eeeed81873362b08ed009818747b52
   - module: github.com/skeema/knownhosts
     version: v1.3.2
     sha256sum: b4bba0494171ccdbbebd46c4e2b494d284ea07c3719e85694f5bc7867513ddf2
@@ -582,6 +642,12 @@ sources:
   - module: github.com/spdx/tools-golang
     version: v0.5.7
     sha256sum: 32878e7a65f75f87dc89375504f0e5950c2a9881eeeee1ebcf4721bc5d4dc81c
+  - module: github.com/srwiley/oksvg
+    version: v0.0.0-20221011165216-be6e8873101c
+    sha256sum: d8e517dd8a48583bc32892a7c430dda165f79907b1fc9e3d49fe59a2894f587b
+  - module: github.com/srwiley/rasterx
+    version: v0.0.0-20220730225603-2ab79fcdd4ef
+    sha256sum: 4e76d6b2bd959c0ab7be2fbe1d9c454817e17d3d64ee49a7d78b1bddb7790a75
   - module: github.com/stretchr/testify
     version: v1.12.1
     sha256sum: 6874ed1c4b0b7e9feb27989b16c179b36590020633436ae260cefc5f5565589f
@@ -589,8 +655,8 @@ sources:
     version: v0.1.8
     sha256sum: 361eee7a38992790b3ed47e3b2748f17909c6a135c45681bf745bfbb82c6763f
   - module: github.com/tidwall/gjson
-    version: v1.20.0
-    sha256sum: 04ffbd1edb224bfe8c68ca083aaea06837c5e211bd047a238e01f9bd3ef69af7
+    version: v1.21.3
+    sha256sum: 8f679f7c97e6a905bf867c1ad2044a127812e2cabd1c0e77a7d9ef820dbc8ac3
   - module: github.com/tidwall/jsonc
     version: v0.3.3
     sha256sum: a50aed626a275151ba633b8108269ad46fd5858eeb3a81d298a26f423ad5960b
@@ -598,14 +664,14 @@ sources:
     version: v1.2.0
     sha256sum: f35502f3dd450fa84ddc7b028310f7fecc86c8112f2397fe7ff7941c5afbcbc1
   - module: github.com/tidwall/pretty
-    version: v1.2.2
-    sha256sum: 07b70a5fc342be8cb14a5287f961bb00225354509bee373cd6b2b0cd7697927e
+    version: v1.3.1
+    sha256sum: d28f17d1227569d51b3122e29991845780739b12a72109460258aecb090958a8
   - module: github.com/tidwall/sjson
-    version: v1.2.5
-    sha256sum: fc40fda87c7de55362f6386e069d674772f25c9d76411ee823acb9ac78b20565
+    version: v1.2.12
+    sha256sum: 2046e620f3986df4b4215db8413c0479c4b3ca804e444fb8624a25cab9488501
   - module: github.com/tink-crypto/tink-go/v2
-    version: v2.7.0
-    sha256sum: e9f6c777f7891fee58a7f700bb5b30d9ebc5d82f6a841020a9df08e425704fec
+    version: v2.9.0
+    sha256sum: 3667c89a2ba66b865233b791d8f093adaf441dedd37e528ff2207a07b322f25c
   - module: github.com/tklauser/go-sysconf
     version: v0.4.0
     sha256sum: 61e89253bc4d7091170601be12633dc02e94a3bc30470b081a2449944fa18784
@@ -654,30 +720,30 @@ sources:
   - module: go.etcd.io/bbolt
     version: v1.5.0
     sha256sum: 2c350ca36afba707b917529a8049b001c71915c99c152d5e2600ed4bac6fbc37
-  - module: go.opencensus.io
-    version: v0.24.0
-    sha256sum: 203a767d7f8e7c1ebe5588220ad168d1e15b14ae70a636de7ca9a4a88a7e0d0c
   - module: go.opentelemetry.io/auto/sdk
     version: v1.2.1
     sha256sum: a08a16fc0a7041cdb875f47a260a56000632212c85f65a302a043c76380c8335
   - module: go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
-    version: v0.70.0
-    sha256sum: 5afae012c182ed95c9068c4b4de772677fbfecb9fbe41605046f907abba8bc92
+    version: v0.71.0
+    sha256sum: f518d56b4e820f12904a4501b6c80c79a4d3955f39886b7ef43295f2361dc8e9
   - module: go.opentelemetry.io/otel
-    version: v1.45.0
-    sha256sum: 65b5fc93c93f4eaef740b4bba81fd2543f248d5df85cf4d1ddf9ab459b30f7a2
+    version: v1.47.0
+    sha256sum: 275ce19c11b3f26830a4b3d884e6a59f3e4ef51e519ef3fc3bcbcc5e71f9b37d
+  - module: go.opentelemetry.io/otel/log
+    version: v1.47.0
+    sha256sum: 6f99ff1e779241c778d62872f651ea7bafce80246b5cfac321aa133f196ad811
   - module: go.opentelemetry.io/otel/metric
-    version: v1.45.0
-    sha256sum: 8f30ef0039306bf3a4421b8c08e3fc8922d13503dce53b3438e860b3628faecd
+    version: v1.47.0
+    sha256sum: cfa35ad1f540114d39a381cf8773ba7d2aab47f0fa42040d409e86dee9ab27f6
   - module: go.opentelemetry.io/otel/sdk
-    version: v1.45.0
-    sha256sum: ad0e63fa1cfc01dffec2a90a8f2d2c1bc0f55d0462940176dc41b7ada0d03258
+    version: v1.46.0
+    sha256sum: 3b190b8bd3e596b4f8496a1842898207f21416345c3228ca133231199bbb3e05
   - module: go.opentelemetry.io/otel/sdk/metric
-    version: v1.45.0
-    sha256sum: 535731f380b12313c4ed5d7adb4b7d3a357609b212b03c8b7dc437809787be91
+    version: v1.46.0
+    sha256sum: df55dfb670650dc4e6ff2ac1e5e116e461bae85b4f11e3aff32c421fe492357c
   - module: go.opentelemetry.io/otel/trace
-    version: v1.45.0
-    sha256sum: 32d7d64ea5991378184b03a9ed7b7822b17691a239508a6905fdd73819cb6c6f
+    version: v1.47.0
+    sha256sum: dfffa6cb848954b5d3413007b6553ad3e508a9fc992a81ab4bd9026c236229be
   - module: go.uber.org/goleak
     version: v1.3.0
     sha256sum: 70edef0ce7d830d992f024e527fd3452069b884f94a27787a718bd68dd620702
@@ -694,38 +760,41 @@ sources:
     version: v3.0.5
     sha256sum: f2d70caa35f66283aec58b889af8c5f07c374c5934be27a738c1215263e19205
   - module: go.yaml.in/yaml/v4
-    version: v4.0.0-rc.7
-    sha256sum: 052a0e0b9671ba2026e5ed123575785c483ffadce2cdb083f33fd5104af48cb2
+    version: v4.0.0
+    sha256sum: 06fd129dc0c517aacd9d50d1dfafa2b9aea04017959786aa77edf3a21d00cb00
   - module: golang.org/x/crypto
-    version: v0.58.0
-    sha256sum: b0a45594cda20ddb4264d84aeff9b588b8570bf6a2833c51a0b821734a298d95
+    version: v0.60.0
+    sha256sum: 9e6c799df7d9d95a47ca1773ba0d141ca6068059c9169bc79c18fe0e5b5e27a1
   - module: golang.org/x/exp
     version: v0.0.0-20260603202125-055de637280b
     sha256sum: 58fe5c8604984923267e1cd7b9709fe37e1491c4a18df8f97adb38cc6d1b6cbf
+  - module: golang.org/x/image
+    version: v0.45.0
+    sha256sum: e6988c7fd5f3ec02ae27d07e6ae6542e0d9ed7a6844b4e6a952518eafc618d8e
   - module: golang.org/x/mod
     version: v0.42.0
     sha256sum: 2770e372e42c30dd498d63bb094fe257edfad6882c611f8e0d82925feac159f3
   - module: golang.org/x/net
-    version: v0.62.0
-    sha256sum: 50e869800f4921e910eb6550369f937c7187d130a7f7f78a26ef9b589a7071a6
+    version: v0.64.0
+    sha256sum: d6118fb0b4e314f520d73c7e3eed71f5442cdeeb49e6ef141b8826f95d5080d7
   - module: golang.org/x/oauth2
-    version: v0.36.0
-    sha256sum: 15bf65ff103e5dafc809d78cd037a1d1e88ccb8451824e851156002a13304504
+    version: v0.37.0
+    sha256sum: 82b0472ff31d57867bfb95e28c2906acd54764949a215b6a01bda40f4ae4c3bd
   - module: golang.org/x/sync
-    version: v0.24.0
-    sha256sum: ca3fcf3ea8259e75891f7947e1a816a5b89402c542d45d8bbbd9e061b0c58019
+    version: v0.25.0
+    sha256sum: c27da17d7e217dec0c2f8c715e5ce2b92815fa76fc08da13c41a73dd6a67dfe0
   - module: golang.org/x/sys
-    version: v0.49.0
-    sha256sum: e73a06591ca0d7016ce3ccb45c36a8ed7128468aecc1a357f94d815c760c6b31
+    version: v0.50.0
+    sha256sum: b115e8a144a7c9d1df3ffb8af20b283e162844b5b624a97ee342955cca69b9e6
   - module: golang.org/x/telemetry
     version: v0.0.0-20261009151841-97e8ea77aa2a
     sha256sum: d716edef11729767caecb52ed5d76bb0d7cf17c9f91cc5a57a698e9847d3f2ba
   - module: golang.org/x/term
-    version: v0.47.0
-    sha256sum: d990d5ab94dfa41ba980645b721bba7490064337a01bb03e6cacace70e8df0bf
+    version: v0.48.0
+    sha256sum: 3f6dfe1b6031005d556ad54027c191636299aa4496fd631d1b1dcd23ada8bec7
   - module: golang.org/x/text
-    version: v0.43.0
-    sha256sum: b75131f628f6e2e4892fd638d33127e952a5027775e0162b94ba069cb4e13863
+    version: v0.44.0
+    sha256sum: e51c60a7d121a493048b1638023983ce183bd5d70df1db495423ce1415663202
   - module: golang.org/x/time
     version: v0.15.0
     sha256sum: 8cfb20e915fa5d6c3fd264304233f8d71a3385e48a37819239c532ad9da27f84
@@ -748,11 +817,11 @@ sources:
     version: v0.17.0
     sha256sum: dadeb3d260548de27375f7188bdfd5a175110120fd8ee8085a63b0dff2cae501
   - module: google.golang.org/genproto/googleapis/api
-    version: v0.0.0-20260817212433-ac3dfec99bb1
-    sha256sum: 88da11db859222fdd0d2c8242c876c65f52e506254372bd6a437ff8ea8e1ab64
+    version: v0.0.0-20260825221802-da73d73af1c5
+    sha256sum: 3fd3154433fa2854341abb63f1bc4d834767e59e280dfa7a26fe2c951ea4a830
   - module: google.golang.org/genproto/googleapis/rpc
-    version: v0.0.0-20260817212433-ac3dfec99bb1
-    sha256sum: ea86b19385ad8a93819621cd90ed75db1e8ec364b6b3ada2061a601d785b7c11
+    version: v0.0.0-20260825221802-da73d73af1c5
+    sha256sum: fa524d4bd3d27a627e34b376c4f163b3d050142c85f92b4e42bdee988d8275a5
   - module: google.golang.org/grpc
     version: v1.85.0
     sha256sum: bd1ce651075f55e5bad492f9e1ee7cc013f1b96770981556d2a9cb5ee2c31e1e
@@ -763,8 +832,8 @@ sources:
     version: v1.0.0-20201130134442-10cb98267c6c
     sha256sum: f555684e5c5dacc2850dddb345fef1b8f93f546b72685589789da6d2b062710e
   - module: gopkg.in/dnaeon/go-vcr.v4
-    version: v4.0.7
-    sha256sum: b1d376e76f0520216d9cda0bf9ffbc0e79b282549f2d5d54163640ec6eab2ba4
+    version: v4.0.8
+    sha256sum: 4e1fa18df44396941080e249a2795c5070223ed7a76fa64a56e63c2fcf20324b
   - module: gopkg.in/ini.v1
     version: v1.67.3
     sha256sum: 20ab7e3150a9d0a098b5f642cc2a1ba1886da48ae0ec4080240bf33f7a7086c2
@@ -778,11 +847,11 @@ sources:
     version: v3.5.2
     sha256sum: d7c40ae135e4a34dee9ca4847ad18208f138847721e693647b897259287a1d4b
   - module: modernc.org/cc/v4
-    version: v4.29.1
-    sha256sum: 33131f21d7d8b4b8560ebc6494b21a7cd224ad7e5f0fe794b8968895a78022ec
+    version: v4.29.2
+    sha256sum: ba23b3585790902507e11151480d8b2984c0afd211a5a5a135eba685ad960405
   - module: modernc.org/ccgo/v4
-    version: v4.34.6
-    sha256sum: 04b683a9cb7ccb3120d246f1b511a17fc1c9121de642bf65a8fa6ee2019b3b6f
+    version: v4.35.0
+    sha256sum: 0f8f3cdff85dfc887fc6d023a2a3ecef2ae2e817ee602065b04d554f11dccdb3
   - module: modernc.org/fileutil
     version: v1.4.0
     sha256sum: 521c4c8778420b7cf8e72cc3e7dea296989bf651fde511e6919939af8424b6c3
@@ -790,20 +859,20 @@ sources:
     version: v2.6.5
     sha256sum: 81acefe8212e783eaca4d33554acce0ee60b3ce060071f96047b922e1214e2f5
   - module: modernc.org/gc/v3
-    version: v3.1.4
-    sha256sum: 58f628c7387e3639aa06d590223969c6fad5767ac6c49f497eb835bbb0c734a0
+    version: v3.1.5
+    sha256sum: 5be870b95b633ddbc163a0d4b99b96f5a9ff6e8bbfcb4c040971b354248cb4f7
   - module: modernc.org/goabi0
     version: v0.2.0
     sha256sum: b6f4bb78a21d826d1c4933a3ea4c8b9939a61391c289aeb45f5f53929ab9827a
   - module: modernc.org/libc
-    version: v1.74.4
-    sha256sum: e68439e5374517936f0f8f13c87ab1e565632099537f13ed3238c24900cfa72f
+    version: v1.75.7
+    sha256sum: 12e6cd838631923dcc4ca4a40dd7f4f66b9f1ef58c322f861545182defa84bb6
   - module: modernc.org/mathutil
     version: v1.7.1
     sha256sum: 5be0da18eb557a1198bfe370e37022f2dbdb9cdc5d63130fc8e8330ab240bd2e
   - module: modernc.org/memory
-    version: v1.11.0
-    sha256sum: 4930b81d10818a6d11497204fe06b2edc359136a7881586363caa694c8607d0c
+    version: v1.12.1
+    sha256sum: e25588f100d976fb75ff91edb8b4ea6ed837d67ff5aa5d42e6a8893fb30790ac
   - module: modernc.org/opt
     version: v0.2.0
     sha256sum: e8629d448ebc94f7143c5ff3fb981a099a5ea173958770f4b9a36b27c27eec43
@@ -811,8 +880,8 @@ sources:
     version: v1.2.1
     sha256sum: 9e1de659d552156ce018f31eb88ff879d82c406fd4746b9a1131e0f89c6d1ee1
   - module: modernc.org/sqlite
-    version: v1.56.0
-    sha256sum: 6321abf675769662cda07d8cd922eac3eb42e37877a0da3c1b5d7227b2c2417b
+    version: v1.59.0
+    sha256sum: 8e646f84246e4abdc01aa27fa13f94e6aac2786f4fe4d395901407166d7ac4a9
   - module: modernc.org/strutil
     version: v1.2.1
     sha256sum: 5b8fa61ca4141c5fd82183fad4bc7a45af8237b6fb1dfca65ce7960a03c483c4
@@ -820,8 +889,8 @@ sources:
     version: v1.1.0
     sha256sum: 3efaa49e9fb10569da9e09e785fa230cd5c0f50fcf605f3b5439dfcd61577c58
   - module: osv.dev/bindings/go
-    version: v0.0.0-20261007022941-648e046ef8ee
-    sha256sum: f403289355044e8acb169778b1a05cd132bee5dc56c75153f02364880d7ca7bd
+    version: v0.0.0-20261104004344-f40ffd96500c
+    sha256sum: da568be496240e4c9986859dc973475bbad4ef9ddbf93a24620f4f762a3f81c3
   - module: pgregory.net/rapid
     version: v1.2.0
     sha256sum: c48fcf01d3621eb8fde71a0cfa46c3c1bb12cc5a038951bbef903b16916ae64a
