@@ -20,4 +20,4 @@ sources:
 - kind: git_repo
   url: github:tox-dev/python-sbom
   track: '*.*.*'
-  ref: 0.7.0-0-gada45619b2ee5cdcbc49cd3804e6b8a98935aa32
+  ref: 0.7.1-0-g4ce1cfd9b2ab021c6deb5fb17a0162dcdf34734c
