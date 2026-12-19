@@ -39,4 +39,4 @@ sources:
   track: xwayland-*
   exclude:
   - '*.99.*'
-  ref: xwayland-24.1.15-0-g6423fffd52b4ace2c8a4a064224cf5ab3821b3ea
+  ref: xwayland-26.1.0-0-g582cdc638ac7d8dc8075d3114f06fd39a95b8e63
