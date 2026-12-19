@@ -54,6 +54,8 @@ build-depends:
 - components/bpf-maybe.bst
 - components/libbpf.bst
 - components/llvm.bst
+- components/rust-bindgen.bst
+- components/rust.bst
 - components/_private/git-minimal.bst
 
 variables:
@@ -114,6 +116,7 @@ variables:
     -Dselinux=disabled
     -Dsysupdated=enabled
     -Dtime-epoch=$(git log --no-show-signature -1 --format=%at $(git describe --abbrev=0 --tags))
+    -Defi-secondary-arch=disabled
 
 config:
   install-commands:
