@@ -15,4 +15,4 @@ sources:
 - kind: git_repo
   url: github:nodejs/gyp-next.git
   track: v*
-  ref: v0.22.4-0-gb5b1525b5b834559d9b84d4eb48117adc3dedb23
+  ref: v0.23.0-0-g224b14751802438ac0de98661418fbde4066dae6
