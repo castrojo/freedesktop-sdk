@@ -16,5 +16,5 @@ sources:
 - kind: pypi
   name: docutils
   ref:
-    sha256sum: 8a83ac8810e41228b6f20e96a183abd2460a1757f78e2603e3d4b31fe7d29622
-    suffix: aa/ff/f2b6db8d41a56842f480de6ee43f5112f5b40981d99327d3733731b1c376/docutils-0.23.1.tar.gz
+    sha256sum: fec9e0c783ddf63dd47727924e28382f5ba2ceae089eb68f150781cd8c4a8bee
+    suffix: 7b/23/ea3a45c92502f5ce03735e02bbd9ce2f140817a0768f728cfa7307f7acc5/docutils-0.23.2.tar.gz
