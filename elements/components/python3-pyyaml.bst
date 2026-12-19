@@ -18,4 +18,4 @@ sources:
   exclude:
   - "*rc*"
   - "*b*"
-  ref: 6.0.4-0-g575f0e87bcc3b95f4df8da4aaddb0bef4e4553fc
+  ref: 6.0.5-0-g49e3d3a50246d84656b8670c10a5256119be9de8
