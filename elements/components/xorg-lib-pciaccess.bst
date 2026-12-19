@@ -22,4 +22,4 @@ sources:
 - kind: git_repo
   url: freedesktop:xorg/lib/libpciaccess.git
   track: libpciaccess-*
-  ref: libpciaccess-0.19-0-g38e6f15f839fba2c49982e7ad61cde681fd5d4d6
+  ref: libpciaccess-0.19.1-0-g242f9f1c03d41e6537478c47b106c751bb0a2077
