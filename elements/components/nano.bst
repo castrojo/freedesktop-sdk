@@ -30,7 +30,7 @@ sources:
 - kind: git_repo
   url: savannah:nano.git
   track: v*
-  ref: v9.3-0-ga30a7ec25ed7230f438f08af3affe233de7a33bc
+  ref: v9.4-0-g4998d2b821667b38e5ae705649a2d9fa226e741d
 - kind: git_repo
   url: savannah:gnulib.git
   directory: gnulib
