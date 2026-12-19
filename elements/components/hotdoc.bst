@@ -45,7 +45,7 @@ sources:
 - kind: pypi
   name: hotdoc
   ref:
-    sha256sum: c4d5dff647f03aa87a1d2d06035d2819edd099b91635e3b2ee390829357ae9fc
-    suffix: 60/fd/32e24a747181e060ace04cd927698b2b5b3b90f6bf2c014e12df630c183a/hotdoc-0.17.4.tar.gz
+    sha256sum: 5c752cc34f88838038a20efda781ea30b1d6ee80ef0cabab8b1e666ed519f784
+    suffix: 36/73/36ee7626dc5c10cf644660203d08f03a35d2c4c103e461b142abf4fd5781/hotdoc-0.18.4.tar.gz
 - kind: patch_queue
   path: patches/hotdoc
