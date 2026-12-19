@@ -36,7 +36,7 @@ sources:
 - kind: git_repo
   url: gnome:pygobject.git
   track: '*.*[02468].*'
-  ref: 3.58.1-0-g85618f126d8aaa26dc88515b8f19ad8a8d570381
+  ref: 3.58.2-0-g31a6b9ce50370f150b8d5765e4ee2cada3ea19d4
 - kind: git_repo
   url: github:python/pythoncapi-compat.git
   directory: subprojects/pythoncapi-compat
