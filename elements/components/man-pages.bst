@@ -32,4 +32,4 @@ sources:
   exclude:
   - '*rc*'
   - '*-a*'
-  ref: man-pages-6.20-0-g1bffe43b9ff4a4d8f73d33f6bd24743f4c1254d6
+  ref: man-pages-6.21-0-gd117b6192dd48864a57777dd4a221eacccc0383c
