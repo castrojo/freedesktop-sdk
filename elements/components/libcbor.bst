@@ -26,4 +26,4 @@ sources:
 - kind: git_repo
   url: github:PJK/libcbor.git
   track: v*
-  ref: v0.15.1-0-gc93dd003c7460b19cef70404e466b236927934c3
+  ref: v0.15.2-0-g159421e6d116eec67e0eb7150940c27767298f37
