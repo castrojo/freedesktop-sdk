@@ -27,7 +27,7 @@ sources:
 - kind: git_repo
   url: github:ngtcp2/nghttp3.git
   track: v*
-  ref: v1.19.0-0-gdc83309ca5fd2beb91cc5c030a2d30525e9f2a00
+  ref: v1.20.0-0-ge06a4e9d4e40880e396484c29db30413ac0ffaba
 - kind: git_module
   path: lib/sfparse
   url: github:ngtcp2/sfparse.git
