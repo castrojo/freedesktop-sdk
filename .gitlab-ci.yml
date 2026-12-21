@@ -233,7 +233,8 @@ prune_releases:
   variables:
     GIT_SUBMODULE_STRATEGY: none
   script:
-    - flat-manager-client prune "$RELEASES_SERVER_ADDRESS" "$RELEASE_CHANNEL"
+    - export REPO_TOKEN="${RELEASES_PRUNE_TOKEN:-$REPO_TOKEN}"
+    - flat-manager-client -v prune "$RELEASES_SERVER_ADDRESS" "$RELEASE_CHANNEL"
   rules:
   - if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULE_TASK == "weekly"'
 
