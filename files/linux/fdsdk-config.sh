@@ -936,7 +936,6 @@ module MMC_TIFM_SD
 module MMC_TOSHIBA_PCI
 module MMC_USHC
 module MMC_VIA_SDMMC
-module MMC_VUB300
 if has ISA_DMA_API; then
     module MMC_WBSD
 fi
@@ -2133,7 +2132,7 @@ module HID_EZKEY
 module HID_GOODIX_SPI
 module HID_GOOGLE_HAMMER
 module HID_GOOGLE_STADIA_FF
-module HID_KYSONA
+module HID_PULSAR
 module HID_VRC2
 module HID_XIAOMI
 module HID_ITE
@@ -2411,7 +2410,9 @@ if has HAS_IOMEM; then
     enable SPI_MASTER
     enable SPI_MEM
     enable SPI
-    module SPI_AMD
+    if has X86; then
+        module SPI_AMD
+    fi
 fi
 
 # TPM
