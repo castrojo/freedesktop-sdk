@@ -4,7 +4,7 @@ sources:
   track: v*
   exclude:
   - '*-rc*'
-  ref: v7.3.10-0-gea5adf2e9e933a41805de530979d773340ee0cc0
+  ref: v7.4-0-g87b69755cfd30f028f8f8822a7f1ea88036f7d88
 - kind: patch_queue
   path: patches/linux
 
