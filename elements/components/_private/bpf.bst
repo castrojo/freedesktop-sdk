@@ -33,5 +33,6 @@ config:
   install-commands:
     (>):
     - |
+      install -d -m 0755 "%{install-root}%{bindir}"
       mv "%{install-root}%{prefix}/sbin"/* "%{install-root}%{bindir}/"
       rmdir "%{install-root}%{prefix}/sbin"
